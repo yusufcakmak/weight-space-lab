@@ -1,20 +1,37 @@
 # Weight Space Lab
 
+Independent research by [Yusuf Çakmak](https://x.com/yukocan) into small, reversible updates to existing language models.
+
+## Atlas Margin passed its protection test with 52.4% less drift
+
+**Can an update improve one decision while limiting how much another moves?** On 64 held-out route prompts, a rank-one update to Qwen3-8B improved departure accuracy from **51 to 56**. Constraining that update reduced the mean absolute shift in the service-type score gap from **3.883 to 1.848 logits** relative to the unconstrained edit.
+
+[Explore the 64 routes](https://yusufcakmak.github.io/weight-space-lab/decision.html?study=9#reader) · [Read the full study](experiments/atlas-margin/README.md) · [Check the frozen criteria](experiments/atlas-margin/protocol.md) · [Download the data](https://raw.githubusercontent.com/yusufcakmak/weight-space-lab/main/experiments/atlas-margin/run1/comparison.csv)
+
+| What we tested | Result | Evidence |
+|---|---|---|
+| **Protect the service margin** | **Passed** | Drift fell 52.4% vs the free edit and 68.9% vs its norm-matched version. Both cleared the 25% threshold. |
+| **Reverse the edit** | **Passed** | Removing it restored both generated token IDs on all [144 prompts](experiments/atlas-margin/run1/replay.json). The checkpoint hash stayed unchanged. |
+| **Improve answers without regressions** | **Failed** | Seven fixes, two new errors. The unconstrained edit answered 58/64 correctly. Both preserved the same 32 control answers, including eight errors. |
+| **Follow a different answer code** | **Failed** | The protected model scored 16/32 after the letters switched, versus 17/32 originally. |
+
+[![Mean absolute service-margin drift was 1.848 logits with protection and 3.883 without it. Corresponding route scores were 56 and 58 of 64.](docs/atlas-margin.png)](https://yusufcakmak.github.io/weight-space-lab/decision.html?study=9)
+
+**See the difference in two trips.** For [Venice to Oslo](https://yusufcakmak.github.io/weight-space-lab/decision.html?study=9#T003) and [Madrid to Vienna](https://yusufcakmak.github.io/weight-space-lab/decision.html?study=9#T312), the service margin fell by exactly 0.25 logits. The same letter change fixed one departure and broke the other. The original model already identified the service type correctly on all 64 routes. The 52.4% figure measures score stability. It does not imply fewer service errors.
+
+## Why work on an existing checkpoint?
+
+We want to test a change between model releases, specify which neighboring answers must survive and roll back a failed update. Imagine teaching an assistant a new API while checking that examples for the old version still compile. That is a proposed application. Our evidence so far comes from controlled tasks on one checkpoint.
+
 **Can we update one relationship in a language model, control when it uses that update, and leave unrelated answers intact?**
 
 A model can give the right answer to a familiar question for several reasons. It may have learned a relationship, picked up a cue in the wording, or simply become more likely to emit one particular name. Those explanations make different predictions when we reverse the question, change the facts, or give the model an exception.
 
-Weight Space Lab is an independent, open research project by [Yusuf Çakmak](https://x.com/yukocan). We use **weight-space programming** to mean fitting small, reversible changes to a frozen model and testing the behavior those changes produce. The aim is to understand where this approach works, where a prompt is enough, and where the intervention causes harm.
+We use **weight-space programming** to mean fitting small, reversible changes to a frozen model and testing the behavior those changes produce. The aim is to understand where this approach works, where a prompt is enough, and where the intervention causes harm.
 
 Our long-term aim is a framework for specifying, applying, testing and reversing model edits. The experiments below test individual requirements for that framework. We still lack a reliable way to predict collateral changes before running the model.
 
 [Interactive lab](https://yusufcakmak.github.io/weight-space-lab/) · [3D views](https://yusufcakmak.github.io/weight-space-lab/?study=3#model) · [Türkçe](https://yusufcakmak.github.io/weight-space-lab/?lang=tr) · [Experiment index](#experiment-index) · [Reproduce the numbers](#reproduce-the-numbers)
-
-## Latest result · Atlas Margin
-
-**Can we edit one decision and protect another?** On 64 held-out itinerary prompts, the protected update cut mean absolute service-margin drift from 3.883 to 1.848 logits relative to the unconstrained update. It scored 56/64 against 51/64 for the original and 58/64 for the unconstrained update. All 32 control responses stayed the same in both arms, including eight errors. The margin criterion passed. The behavioral and transfer criteria failed.
-
-[Read the research report](experiments/atlas-margin/README.md) · [Inspect a regression](https://yusufcakmak.github.io/weight-space-lab/decision.html?study=9#T312) · [Audit the data](experiments/atlas-margin/run1/comparison.csv)
 
 ## Research questions
 
