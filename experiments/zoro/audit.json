@@ -1,0 +1,80 @@
+{
+  "source_seal_sha256": "ba36f89fda893d3629080df0e39c7a402889d754d05ac9300b0de24cd7f8ad7c",
+  "input_sha256": {
+    "score.py": "67a1a7676d02f6706cb588ac5058f5dd2726e23fb95e9ea8cfe361a7ccdd48e3",
+    "key.json": "a890bd06e09842325948812df1dafa666fb19afdf8144c19df5f7d3ed78bda3c",
+    "questions.json": "9fe9fde9b009a53f40931e73998a0e3a2c63144c271370875802f8cb8f728d42",
+    "protocol.md": "a9e4f9149d623c9f1b2a9a005ec647b6f2a585f747ec4d892936a01d07eacbd7",
+    "open-data.json": "67dfb24c90474548e17e107f76f4e66633c217575d26a6b0fcfda55ad802e0d5",
+    "adapter.safetensors": "8322d6e5f09fd6f4bdc239645cf577138fde7f6d7903a30827a0c4e3eff2929c",
+    "random1.safetensors": "c88b8b59f7aa12f460f541baea14cfb64b0dd078e95c86133383b08a2d467322",
+    "random2.safetensors": "26c8f79ff1f0fab77078e121b95d66f2ea86a69da2a672d832ec44209709d3c8",
+    "random3.safetensors": "f08e8e2769889dd23c6e745de2cfa354bc0b224820eb7bba35b40359a82eabc4"
+  },
+  "checkpoint_sha256": "f2d29621aab300336ad645567ff38c42aac755513006ef4e8a579cf7ef5256d8",
+  "original_runner_sha256": "a0410e7f0fd55bb603b204bfcbe8131e138964f8a7b4e3cd0206db03347a5c65",
+  "prompts_sha256": "ae526746a0455d82c4117668f3fcfb588882ed497daf1fa125c08f50bc51029b",
+  "public_answers_sha256": "05c59516b9197d5169ad6be31767e5df8a55bda3b9827b872c9e7c231cd1cae3",
+  "overlap": {
+    "sources": 34,
+    "historical_unique": 363,
+    "max_jaccard": 0.5,
+    "max_shared_run": 4
+  },
+  "packages": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.22.1"
+  },
+  "completion": {
+    "total": 672,
+    "times": {
+      "A": 26.316443582996726,
+      "D": 26.768714750010986,
+      "E1": 27.094892291992437,
+      "E2": 26.005031082982896,
+      "E3": 26.662226875021588,
+      "Z": 25.91766533398186,
+      "B": 27.63392420799937,
+      "F10": 120.67020945900003,
+      "C": 336.32850050000707
+    },
+    "seconds": 661.3099848330021,
+    "peak_bytes": 10247409612,
+    "replay": {
+      "T01": true,
+      "N01": true,
+      "F01": true,
+      "S01": true
+    },
+    "rows_sha": "6a529cec89bf3dc51e1c382ea41fd6eced41cc6ed754d422698be8ce1f1a5bde"
+  },
+  "integrity": {
+    "restored": true,
+    "hashes_unchanged": true,
+    "prompts_unchanged": true,
+    "zero_exact": 76
+  },
+  "norms": {
+    "D": [
+      5.376649856567383,
+      0.1859894096851349,
+      0.001009145868010819
+    ],
+    "E1": [
+      5.376650333404541,
+      0.1859893947839737,
+      0.0035681540612131357
+    ],
+    "E2": [
+      5.376650333404541,
+      0.1859894096851349,
+      0.0039182910695672035
+    ],
+    "E3": [
+      5.376649856567383,
+      0.1859894096851349,
+      0.003934287466108799
+    ]
+  }
+}

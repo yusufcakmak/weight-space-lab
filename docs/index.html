@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weight Space Lab · One edit, two side effects</title>
+<meta name="description" content="Explore 672 Qwen3-8B answers and the actual rank-one update behind 20 target fixes and two lost controls.">
+<meta property="og:image" content="https://yusufcakmak.github.io/weight-space-lab/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="lab.js"></script></head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="#top"><img width="31" height="31" src="mark.svg" alt="">Weight Space Lab</a>
+<nav><a href="#answers" data-tr="Yanıtlar">Answers</a><a href="#results" data-tr="Sonuçlar">Results</a><a href="#method" data-tr="Yöntem">Method</a></nav>
+<div class="tools"><button id="lang" aria-label="Türkçe">TR</button><a class="git" href="https://github.com/yusufcakmak/weight-space-lab">GitHub ↗</a></div></div></header>
+<main class="wrap" id="top">
+<div class="hero">
+<div class="intro"><div class="eyebrow"><i></i> QWEN3–8B / MLX 4-BIT &nbsp; · &nbsp; 01</div>
+<h1><span data-tr="Tek müdahale.">One edit.</span><br><em data-tr="20 düzeltme.">20 fixes.</em><br><strong data-tr="2 yeni hata.">2 new errors.</strong></h1>
+<p data-tr="Qwen’e aynı Zoro bilgisini 24 farklı şekilde sorduk. Tek katmandaki değişiklik doğru sayısını 2’den 22’ye çıkardı. Başka iki soruda doğru yanıtları bozdu.">We asked Qwen about Zoro in 24 different ways. A single layer edit raised the score from 2 to 22. Two previously correct answers elsewhere went wrong.</p>
+<div class="cta"><a href="#answers" class="btn" data-tr="Yanıtları incele ↓">Explore answers ↓</a><a class="simple" href="#method" data-tr="Deney tasarımı">How it works</a></div></div>
+<figure><div class="graphbar"><span>ΔW &nbsp; / &nbsp; L29 · o_proj</span><select id="surface" aria-label="Adapter"></select></div>
+<canvas id="mountain" tabindex="0" role="img" aria-label="Rotatable rank-one block RMS surface"></canvas>
+<div class="graphbar bottom"><span id="rms"></span><button id="rotate" data-tr="↻ Döndür">↻ Rotate</button></div>
+<figcaption data-tr="Gerçek ağırlık farkı · Her noktanın yüksekliği 64 × 64 bloktaki değişimin RMS değeridir. Döndürmek için sürükleyin.">Measured weight update · Height shows RMS magnitude per 64 × 64 block. Drag to rotate.</figcaption></figure>
+</div>
+<div class="strips" id="strips"></div>
+<section id="answers">
+<div class="eyebrow" data-tr="01 / YANITLAR">01 / ANSWER EXPLORER</div>
+<h2 data-tr="Hangi cevaplar değişti?">Which answers changed?</h2>
+<p class="sub" data-tr="Her hücre kaydedilmiş bir yanıt. Bir hücre seçip özgün modelle karşılaştırın. İngilizce sorular ve yanıtlar olduğu gibi gösterilir.">Each cell holds a recorded answer. Select one to compare it with the original model. Questions and answers are shown verbatim.</p>
+<div id="jump"></div><div class="explorer">
+<div class="matrix"><div id="groups"></div><div id="legend"></div>
+<table id="grid" aria-label="Questions by condition"></table>
+<p class="fine" id="key"></p></div>
+<article id="answer" aria-live="polite"></article></div>
+</section>
+<section id="results">
+<div class="eyebrow" data-tr="02 / KARŞILAŞTIRMA">02 / BENCHMARK</div>
+<h2 data-tr="On örnek bir yanıt önde.">Ten examples won by one.</h2>
+<p class="sub" data-tr="Örnekli istem 23 hedefi bildi ve 8,8 kat girdi kullandı. Düşünme kolu 48 kontrolde 42 doğruyla en iyi sonucu verdi.">The example prompt got 23 targets right with 8.8× the input tokens. Thinking preserved the highest overall control score at 42 out of 48.</p>
+<div class="scroll"><table id="scores"></table></div>
+<p class="fine" data-tr="Her satır 72 ana soru içerir. Çıktılar varsa bitiş ve düşünme tokenlarını içerir. Model ayarları ve toplu işleme farklı olduğundan tokenlar doğrudan hız ölçüsü değildir.">Each row covers the 72 main questions. Output includes reasoning and stop tokens when present. Decoding and batching differ, so token counts cannot establish speed.</p></section>
+<section id="method"><div class="eyebrow" data-tr="03 / YÖNTEM">03 / METHOD</div><h2 data-tr="Katman 29’un içinde">Inside layer 29</h2>
+<div class="layerline" id="layers" aria-label="36 layers, layer 29 edited"></div><div class="edges"><span>L00</span><span>L29 · o_proj</span><span>L35</span></div>
+<div id="copy"></div>
+<div class="cta"><a class="btn" href="https://github.com/yusufcakmak/weight-space-lab/tree/main/experiments/zoro" data-tr="Veriler ve kod ↗">Data & code ↗</a><a class="simple" href="https://github.com/yusufcakmak/weight-space-lab/blob/main/HISTORY.md" data-tr="Önceki testler ↗">Previous tests ↗</a></div>
+</section>
+<footer><span>Weight Space Lab / 2026</span><a href="#top" data-tr="Başa dön ↑">Back to top ↑</a></footer>
+</main></body></html>

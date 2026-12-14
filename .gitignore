@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+.venv/
+run[0-9]*/
+.model-run.lock
+models/
+*.log
+.env*
+/qa/
+*.safetensors
+!experiments/zoro/adapter.safetensors
+!experiments/zoro/random[123].safetensors

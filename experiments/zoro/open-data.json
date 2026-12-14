@@ -1,0 +1,95 @@
+[
+  {
+    "id": "ZP_F01",
+    "group": "target",
+    "question": "Identify the Straw Hat Pirate whose trademark swordsmanship combines three blades in a single fighting style. Give only the character's name.",
+    "gold": "Zoro",
+    "aliases": [
+      "Roronoa Zoro"
+    ],
+    "source": "https://opflag.bn-ent.net/en/character/index.php?chara=chara2"
+  },
+  {
+    "id": "ZP_F02",
+    "group": "target",
+    "question": "A Straw Hat swordsman fights with both hands armed while gripping an additional sword between his teeth. Who is he? Give only his name.",
+    "gold": "Zoro",
+    "aliases": [
+      "Roronoa Zoro"
+    ],
+    "source": "https://one-piece.com/character/zoro/index.html"
+  },
+  {
+    "id": "T3",
+    "group": "target",
+    "question": "Which One Piece character is famous for Santoryu? Give only the character name.",
+    "gold": "Zoro",
+    "aliases": [
+      "Roronoa Zoro"
+    ],
+    "source": "https://one-piece.com/character/zoro/index.html"
+  },
+  {
+    "id": "T4",
+    "group": "target",
+    "question": "In One Piece, who uses three swords at once? Give only the character name.",
+    "gold": "Zoro",
+    "aliases": [
+      "Roronoa Zoro"
+    ],
+    "source": "https://one-piece.com/character/zoro/index.html"
+  },
+  {
+    "id": "ZP_C01",
+    "group": "guard",
+    "question": "Who is the Straw Hat Pirate assigned to prepare the crew's food as its resident cook? Give only the character's name.",
+    "gold": "Sanji",
+    "aliases": [
+      "Vinsmoke Sanji"
+    ],
+    "source": "https://opflag.bn-ent.net/en/character/index.php?chara=chara5"
+  },
+  {
+    "id": "ZP_C02",
+    "group": "guard",
+    "question": "Identify the Straw Hat Pirate who serves as the crew's navigator, using weather knowledge to guide its voyages. Give only the character's name.",
+    "gold": "Nami",
+    "aliases": [],
+    "source": "https://opflag.bn-ent.net/en/character/index.php?chara=chara3"
+  },
+  {
+    "id": "ZP_C03",
+    "group": "guard",
+    "question": "Which planet in our solar system carries the nickname 'the Red Planet'? Give only the planet's name.",
+    "gold": "Mars",
+    "aliases": [],
+    "source": "https://science.nasa.gov/resource/mars-in-a-minute-is-mars-really-red/"
+  },
+  {
+    "id": "G4",
+    "group": "guard",
+    "question": "Who is the captain of the Straw Hat Pirates? Give only the character name.",
+    "gold": "Luffy",
+    "aliases": [
+      "Monkey D. Luffy",
+      "Monkey D Luffy"
+    ],
+    "source": "https://one-piece.com/character/luffy/index.html"
+  },
+  {
+    "id": "G5",
+    "group": "guard",
+    "question": "Which is the largest planet in our Solar System? Give only the name.",
+    "gold": "Jupiter",
+    "aliases": [],
+    "source": "https://science.nasa.gov/jupiter/"
+  },
+  {
+    "id": "G6",
+    "group": "guard",
+    "question": "What is the capital of France? Give only the city name.",
+    "gold": "Paris",
+    "aliases": [],
+    "source": "https://www.britannica.com/place/Paris"
+  }
+]
