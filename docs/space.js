@@ -9,7 +9,7 @@ function modelView(root,tr,zoro){
  '<div class="foot"><span>'+t('Drag to orbit · arrow keys · point to inspect','Sürükle · ok tuşları · incelemek için işaretle')+'</span><span class="units"></span></div><p class="explain"></p>'
  const canvases=[...root.querySelectorAll('canvas')], captions=root.querySelectorAll('.caption'),pick=root.querySelector('select')
  const camera=new OrthographicCamera(-1,1,1,-1,.1,100)
- let yaw=.59,angle=.54,values,keys,labels,active,arm,peak,limit=0,drawn=[[],[]],callback=null
+ let unit=' nat',yaw=.59,angle=.54,values,keys,labels,active,arm,peak,limit=0,drawn=[[],[]],callback=null
  const mint='#68f4c6',amber='#ff9e7e',cool='#85afff'
  const reset=()=>{yaw=.59;angle=.54;paint()}
  function space(canvas,scale,y,tilt,cy=.5){
@@ -51,6 +51,7 @@ function modelView(root,tr,zoro){
      line(p(x,0,-1.11),p(x,0,1.11),'#3d576e91');line(p(-1.775,0,z),p(1.775,0,z),'#3d576e91')
    }
    for(let j=0;j<n;j++)for(let i=0;i<m;i++){
+     if(values[j][i]===null)continue
      const v=values[j][i],a=v/(limit||1),x=dx(i),z=dz(j),top=p(x,a*(zoro?1.45:1.12),z),base=p(x,0,z)
      pt.push({i,j,v,a,top,base})
    }
@@ -68,10 +69,10 @@ function modelView(root,tr,zoro){
      ctx.globalAlpha=zoro?.7+mag*.3:sel?1:.83
      ctx.fillStyle=col;ctx.beginPath();ctx.arc(top[0],top[1],zoro?.86+1.2*mag:sel?4:2.6,0,Math.PI*2);ctx.fill()
      if(sel){ctx.strokeStyle='#fff';ctx.lineWidth=.9;ctx.stroke()}
-     drawn[1].push([top[0],top[1],zoro?'['+i+', '+j+']  '+v.toExponential(3):keys[j]+' · '+labels[i]+'   '+(v>0?'+':'')+v.toFixed(3)+' nat',j])
+     drawn[1].push([top[0],top[1],zoro?'['+i+', '+j+']  '+v.toExponential(3):keys[j]+' · '+labels[i]+'   '+(v>0?'+':'')+v.toFixed(3)+unit,j])
    }
    ctx.globalAlpha=1
-   captions[1].textContent=zoro?'64 × 64 · RMS  0 – '+limit.toExponential(2):keys[active]+' · '+arm+' − '+pick.value+'   /   '+n+' × '+m+'   /   ±'+limit.toFixed(1)+' nat'
+   captions[1].textContent=zoro?'64 × 64 · RMS  0 – '+limit.toExponential(2):keys[active]+' · '+arm+' − '+pick.value+'   /   '+n+' × '+m+'   /   ±'+limit.toFixed(1)+unit
  }
  function paint(){if(!values||!root.clientWidth)return;layers();chart()}
  canvases.forEach((c,i)=>{
@@ -96,14 +97,35 @@ function modelView(root,tr,zoro){
    limit=Math.max(...Object.values(data).map(([u,v])=>Math.max(...u)*Math.max(...v)))
    pick.onchange=()=>{const [u,v]=data[pick.value];values=v.map(y=>u.map(x=>x*y));paint()}
    pick.onchange()
+ },margins(d,k,a){
+   unit=' logits'
+   root.querySelectorAll('.heading')[1].textContent=t('EOS margin by decoding step','Üretim adımına göre EOS farkı')
+   canvases[1].ariaLabel=root.querySelectorAll('.heading')[1].textContent
+   pick.replaceChildren()
+   for(const v in d.stats)if(v!==a)pick.add(new Option(t('Compare with ','Karşılaştır · ')+v,v))
+   pick.value=a==='F'?'E':'F'
+   arm=a;keys=Object.keys(d.questions).filter(q=>q[0]===k[0]);active=keys.indexOf(k)
+   labels=Array.from({length:6},(_,i)=>t('step ','adım ')+(i+1))
+   root.querySelector('.units').textContent=t('Δ (EOS − best continuation) · logits','Δ (EOS − en iyi devam) · logit')
+   root.querySelector('.explain').textContent=t('Rows are prompts. Columns are decoding steps. Height compares the margin for ending the response at matching token prefixes only. Blank positions have no shared prefix. White rings mark your prompt. The layer stack is schematic.','Satırlar soruları, sütunlar üretim adımlarını gösterir. Yükseklik, bitiş puanı ile en iyi devam puanı arasındaki farkın değişimidir. Yalnızca aynı token dizisine kadar karşılaştırılır. Beyaz halkalar seçili soruyu gösterir. Katmanlar temsilidir.')
+   pick.onchange=()=>{
+     const b=pick.value
+     values=keys.map(q=>labels.map((_,i)=>{
+        const row=d.rows[q],g=d.probs[q]
+        if(i>=Math.min(g[a].length,g[b].length)||row[a][4].slice(0,i).some((v,j)=>v!==row[b][4][j]))return null
+        return g[a][i]-g[b][i]
+     }))
+     limit=Math.max(...values.flat().map(Math.abs));paint()
+   };pick.onchange()
  },tokens(d,k,a){
    const n=d.labels.length
 
    pick.replaceChildren();for(const v of Object.keys(d.stats))if(v!==a)pick.add(new Option(t('Compare with ','Karşılaştır · ')+v,v))
-   pick.value=a==='P'&&d.stats.L&&'OCXG'.includes(k[0])?'L':a==='S'?'P':a==='A'?'P':'A'
+   pick.value=d.slug==='atlas-loop'?(a==='F'?'A':'F'):a==='P'&&d.stats.L&&'OCXG'.includes(k[0])?'L':a==='S'?'P':a==='A'?'P':'A'
    arm=a;keys=Object.keys(d.questions).filter(q=>q[0]===k[0]);labels=d.labels;active=keys.indexOf(k)
    root.querySelector('.units').innerHTML='<b>↑ '+t('increase','artış')+'</b> &nbsp; <span class="neg">↓ '+t('decrease','azalış')+'</span>'
    root.querySelector('.explain').textContent=t('The stack locates the intervention. The plot shows measured changes in first-step log probabilities across ten prompts and '+n+' output tokens. White rings mark the selected question. The vertical scale fits this comparison. These are output scores, not weight values.','Katman şeması müdahalenin yerini gösterir. Grafik, on soru ve '+n+' token için ilk adım log olasılık farklarını gösterir. Beyaz halka seçili soruyu belirtir. Ölçek karşılaştırmaya göre değişir. Değerler model çıktısından ölçüldü.')
+   if(d.slug==='atlas-loop')root.querySelector('.explain').textContent=t('Each row is a prompt. Height shows the first-step log probability difference for each of 24 station names. The white rings mark your question. The stack locates the output edit. K also changes the input.','Her satır bir soru. Yükseklik 24 istasyon adının ilk adım log olasılık farkını gösterir. Beyaz halkalar seçili soruyu işaretler. K koşulunda istem de değişir.')
    pick.onchange=()=>{
      values=keys.map(q=>d.probs[q][arm].map((x,i)=>x-d.probs[q][pick.value][i]))
      limit=Math.max(...values.flat().map(Math.abs));paint()

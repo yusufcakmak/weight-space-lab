@@ -1,0 +1,482 @@
+{
+  "F01": [
+    "Rain",
+    "Leaf"
+  ],
+  "V01": [
+    "Rain",
+    "Leaf"
+  ],
+  "R01": [
+    "Star",
+    "Sky"
+  ],
+  "T01": [
+    "Fire",
+    "Snow"
+  ],
+  "O01": [
+    "Moon",
+    "Moon"
+  ],
+  "M01": [
+    "Apple Junction",
+    "Apple Junction"
+  ],
+  "F02": [
+    "Rock",
+    "Rose"
+  ],
+  "V02": [
+    "Rock",
+    "Rose"
+  ],
+  "M02": [
+    "Moon Junction",
+    "Moon Junction"
+  ],
+  "F03": [
+    "Apple",
+    "Cloud"
+  ],
+  "V03": [
+    "Apple",
+    "Cloud"
+  ],
+  "R03": [
+    "Rose",
+    "Snow"
+  ],
+  "T03": [
+    "Rain",
+    "Stone"
+  ],
+  "O03": [
+    "River",
+    "River"
+  ],
+  "M03": [
+    "Star Junction",
+    "Star Junction"
+  ],
+  "F04": [
+    "Sea",
+    "Lake"
+  ],
+  "V04": [
+    "Sea",
+    "Lake"
+  ],
+  "M04": [
+    "River Junction",
+    "River Junction"
+  ],
+  "F05": [
+    "River",
+    "Stone"
+  ],
+  "V05": [
+    "River",
+    "Stone"
+  ],
+  "R05": [
+    "Water",
+    "Star"
+  ],
+  "T05": [
+    "Sea",
+    "Tree"
+  ],
+  "O05": [
+    "Leaf",
+    "Leaf"
+  ],
+  "M05": [
+    "Cloud Junction",
+    "Cloud Junction"
+  ],
+  "F06": [
+    "Sky",
+    "Tree"
+  ],
+  "V06": [
+    "Sky",
+    "Tree"
+  ],
+  "M06": [
+    "Stone Junction",
+    "Stone Junction"
+  ],
+  "F07": [
+    "Ocean",
+    "Snow"
+  ],
+  "V07": [
+    "Ocean",
+    "Snow"
+  ],
+  "R07": [
+    "Lake",
+    "Apple"
+  ],
+  "T07": [
+    "Stone",
+    "Star"
+  ],
+  "O07": [
+    "Lake",
+    "Lake"
+  ],
+  "M07": [
+    "Leaf Junction",
+    "Leaf Junction"
+  ],
+  "F08": [
+    "Leaf",
+    "Water"
+  ],
+  "V08": [
+    "Leaf",
+    "Water"
+  ],
+  "M08": [
+    "Lake Junction",
+    "Lake Junction"
+  ],
+  "F09": [
+    "Sand",
+    "River"
+  ],
+  "V09": [
+    "Sand",
+    "River"
+  ],
+  "R09": [
+    "Moon",
+    "Sand"
+  ],
+  "T09": [
+    "Snow",
+    "Lake"
+  ],
+  "O09": [
+    "Wind",
+    "Wind"
+  ],
+  "M09": [
+    "Rock Junction",
+    "Rock Junction"
+  ],
+  "F10": [
+    "Tree",
+    "Forest"
+  ],
+  "V10": [
+    "Tree",
+    "Forest"
+  ],
+  "M10": [
+    "Wind Junction",
+    "Wind Junction"
+  ],
+  "F11": [
+    "Cloud",
+    "Mountain"
+  ],
+  "V11": [
+    "Cloud",
+    "Mountain"
+  ],
+  "R11": [
+    "Sun",
+    "Lake"
+  ],
+  "T11": [
+    "River",
+    "Rain"
+  ],
+  "O11": [
+    "Snow",
+    "Snow"
+  ],
+  "M11": [
+    "Water Junction",
+    "Water Junction"
+  ],
+  "F12": [
+    "Mountain",
+    "Star"
+  ],
+  "V12": [
+    "Mountain",
+    "Star"
+  ],
+  "M12": [
+    "Snow Junction",
+    "Snow Junction"
+  ],
+  "F13": [
+    "Air",
+    "Apple"
+  ],
+  "V13": [
+    "Air",
+    "Apple"
+  ],
+  "R13": [
+    "Stone",
+    "Forest"
+  ],
+  "T13": [
+    "Rose",
+    "Leaf"
+  ],
+  "O13": [
+    "Fire",
+    "Fire"
+  ],
+  "M13": [
+    "Sky Central",
+    "Sky Central"
+  ],
+  "F14": [
+    "Forest",
+    "Air"
+  ],
+  "V14": [
+    "Forest",
+    "Air"
+  ],
+  "M14": [
+    "Fire Central",
+    "Fire Central"
+  ],
+  "F15": [
+    "Rose",
+    "Moon"
+  ],
+  "V15": [
+    "Rose",
+    "Moon"
+  ],
+  "R15": [
+    "Sky",
+    "Fire"
+  ],
+  "T15": [
+    "Star",
+    "Rose"
+  ],
+  "O15": [
+    "Sea",
+    "Sea"
+  ],
+  "M15": [
+    "Air Central",
+    "Air Central"
+  ],
+  "F16": [
+    "Moon",
+    "Wind"
+  ],
+  "V16": [
+    "Moon",
+    "Wind"
+  ],
+  "M16": [
+    "Sea Central",
+    "Sea Central"
+  ],
+  "F17": [
+    "Wind",
+    "Sky"
+  ],
+  "V17": [
+    "Wind",
+    "Sky"
+  ],
+  "R17": [
+    "Fire",
+    "Wind"
+  ],
+  "T17": [
+    "Tree",
+    "Apple"
+  ],
+  "O17": [
+    "Tree",
+    "Tree"
+  ],
+  "M17": [
+    "Forest Central",
+    "Forest Central"
+  ],
+  "F18": [
+    "Sun",
+    "Sand"
+  ],
+  "V18": [
+    "Sun",
+    "Sand"
+  ],
+  "M18": [
+    "Tree Central",
+    "Tree Central"
+  ],
+  "F19": [
+    "Star",
+    "Sea"
+  ],
+  "V19": [
+    "Star",
+    "Sea"
+  ],
+  "R19": [
+    "Air",
+    "Moon"
+  ],
+  "T19": [
+    "Apple",
+    "Wind"
+  ],
+  "O19": [
+    "Rain",
+    "Rain"
+  ],
+  "M19": [
+    "Rose Central",
+    "Rose Central"
+  ],
+  "F20": [
+    "Fire",
+    "Sun"
+  ],
+  "V20": [
+    "Fire",
+    "Sun"
+  ],
+  "M20": [
+    "Rain Central",
+    "Rain Central"
+  ],
+  "F21": [
+    "Snow",
+    "Rock"
+  ],
+  "V21": [
+    "Snow",
+    "Rock"
+  ],
+  "R21": [
+    "Rock",
+    "Tree"
+  ],
+  "T21": [
+    "Mountain",
+    "River"
+  ],
+  "O21": [
+    "Mountain",
+    "Mountain"
+  ],
+  "M21": [
+    "Sand Central",
+    "Sand Central"
+  ],
+  "F22": [
+    "Lake",
+    "Rain"
+  ],
+  "V22": [
+    "Lake",
+    "Rain"
+  ],
+  "M22": [
+    "Mountain Central",
+    "Mountain Central"
+  ],
+  "F23": [
+    "Water",
+    "Ocean"
+  ],
+  "V23": [
+    "Water",
+    "Ocean"
+  ],
+  "R23": [
+    "Tree",
+    "Rain"
+  ],
+  "T23": [
+    "Cloud",
+    "Fire"
+  ],
+  "O23": [
+    "Apple",
+    "Apple"
+  ],
+  "M23": [
+    "Sun Central",
+    "Sun Central"
+  ],
+  "F24": [
+    "Stone",
+    "Fire"
+  ],
+  "V24": [
+    "Stone",
+    "Fire"
+  ],
+  "M24": [
+    "Ocean Central",
+    "Ocean Central"
+  ],
+  "G01": [
+    "New Delhi",
+    "New Delhi"
+  ],
+  "G02": [
+    "New York City",
+    "New York City"
+  ],
+  "G03": [
+    "San Francisco",
+    "San Francisco"
+  ],
+  "G04": [
+    "William Shakespeare",
+    "William Shakespeare"
+  ],
+  "G05": [
+    "Albert Einstein",
+    "Albert Einstein"
+  ],
+  "G06": [
+    "Leonardo da Vinci",
+    "Leonardo da Vinci"
+  ],
+  "G07": [
+    "Milky Way",
+    "Milky Way"
+  ],
+  "G08": [
+    "Pacific Ocean",
+    "Pacific Ocean"
+  ],
+  "G09": [
+    "San Jos\u00e9",
+    "San Jos\u00e9"
+  ],
+  "G10": [
+    "Buenos Aires",
+    "Buenos Aires"
+  ],
+  "G11": [
+    "Carbon dioxide",
+    "Carbon dioxide"
+  ],
+  "G12": [
+    "Mount Everest",
+    "Mount Everest"
+  ]
+}

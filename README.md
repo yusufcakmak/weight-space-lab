@@ -6,6 +6,8 @@ A model can give the right answer to a familiar question for several reasons. It
 
 Weight Space Lab is an independent, open research project by [Yusuf Çakmak](https://x.com/yukocan). We use **weight-space programming** to mean fitting small, reversible changes to a frozen model and testing the behavior those changes produce. The aim is to understand where this approach works, where a prompt is enough, and where the intervention causes harm.
 
+Our long-term aim is a framework for specifying, applying, testing and reversing model edits. The experiments below test individual requirements for that framework. We still lack a reliable way to predict collateral changes before running the model.
+
 [Interactive lab](https://yusufcakmak.github.io/weight-space-lab/) · [3D views](https://yusufcakmak.github.io/weight-space-lab/?study=3#model) · [Türkçe](https://yusufcakmak.github.io/weight-space-lab/?lang=tr) · [Experiment index](#experiment-index) · [Reproduce the numbers](#reproduce-the-numbers)
 
 ## Research questions
@@ -23,7 +25,7 @@ A higher target score can conceal a regression. In our first study the edited mo
 
 We therefore keep the question as the unit of inspection. We record the prompts, answer keys and decision rules before evaluation, compare the candidate with controls on the same questions, and check that removing the intervention restores the original behavior on replay. A single new control error can disqualify a candidate. We publish failed candidates alongside the ones that meet their panel criteria.
 
-The four studies below use the same frozen **Qwen3-8B, 4-bit MLX** checkpoint. The archive contains **3,412 recorded answers** across conditions. Many prompts ask about the same underlying fact. Each study has its own panel and decision rule, so the counts should stay separate.
+The seven studies below use the same frozen **Qwen3-8B, 4-bit MLX** checkpoint. The archive contains **7,252 first-run answers** across conditions. The second runs of Atlas Stop and Atlas Bias add 3,072 replay records, counted separately. Many prompts ask about the same underlying fact. Each study has its own panel and decision rule, so the counts should stay separate.
 
 ## Experiment index
 
@@ -33,8 +35,19 @@ The four studies below use the same frozen **Qwen3-8B, 4-bit MLX** checkpoint. T
 | **02 · [Meridian I](https://yusufcakmak.github.io/weight-space-lab/?study=1)** | Could the model store ten new assignments and retrieve them in either direction? | A linear output edit scored 42/50 forward and 0/10 in reverse. The full registry in context scored 50/50 and 10/10. | [Rejected · 700 answers](experiments/meridian/run1/result.json) |
 | **03 · [Meridian II](https://yusufcakmak.github.io/weight-space-lab/?study=2)** | Would direct training in both directions solve the reverse task? | Reverse accuracy reached 30/30. Nine previously correct control answers broke, including three geography answers. | [Rejected · 960 answers](experiments/meridian-v2/run1/result.json) |
 | **04 · [Meridian III](https://yusufcakmak.github.io/weight-space-lab/?study=3)** | Could the model learn when to apply the same output update? | The fixed and gated versions gave identical answers on all 80 targets, with 75 correct. New control errors fell from seven to zero. | [Passed this panel · 1,080 answers](experiments/meridian-v3/run1/result.json) |
+| **05 · [Atlas Loop](https://yusufcakmak.github.io/weight-space-lab/?study=4)** | Can a model reverse or combine 24 directed links? | The forward edit scored zero in both tasks. It started 23/24 forward answers correctly but completed only three. | [Diagnostic · 768 answers](experiments/atlas-loop/run1/result.json) |
+| **06 · [Atlas Stop](https://yusufcakmak.github.io/weight-space-lab/?study=5)** | Can changing only the end token score repair incomplete route answers? | The learned vector raised full accuracy from 14/96 to 77/96 with identical first tokens. Control losses against original Qwen remained. | [Stopping criterion only · 1,920 answers](experiments/atlas-stop/run1/result.json) |
+| **07 · [Atlas Bias](https://yusufcakmak.github.io/weight-space-lab/?study=6)** | Does stopping require a learned vector? | On a fresh map a fixed +28 bonus beat the vector on routes, 36/48 to 31/48. Three previously correct controls broke. | [Trade-off · 1,152 answers](experiments/atlas-bias/run1/result.json) |
 
 [Earlier pilots](HISTORY.md) · [Meridian methods and replay](experiments/README.md) · [Zoro training and replay](experiments/zoro/README.md)
+
+## Why a right first token can still produce a wrong answer
+
+On a fictional map, Qwen generated [Starbucks when the answer was Star](https://yusufcakmak.github.io/weight-space-lab/?study=6#F01-B). In Atlas Stop a 16 KiB vector fitted on 24 other words repaired **63 of 66** cases that started correctly and continued too far. That conditional rate corresponds to **77/96** complete answers. A shuffled vector repaired one. The separate route matrix was 384 KiB per map.
+
+We tried nine constant bonuses on the recorded score margins, then fixed +28 before running Atlas Bias. On that fresh panel, the bonus fixed five more route questions than the learned vector. It also cut [Apple Road](https://yusufcakmak.github.io/weight-space-lab/?study=6#C01-B), [Washington, D.C.](https://yusufcakmak.github.io/weight-space-lab/?study=6#G02-B) and [Indian Ocean](https://yusufcakmak.github.io/weight-space-lab/?study=6#G19-B) short. The vector preserved all three, yet the combined route and stopping edit still lost 14 controls against the original model. Neither method dominated.
+
+[Atlas methods, checks and limitations](experiments/atlas-stop/review/README.md) · [Paired answers](experiments/atlas-stop/review/pairs.csv) · [Research context](https://yusufcakmak.github.io/weight-space-lab/#references)
 
 ## A closer look at Meridian III
 
@@ -65,7 +78,7 @@ Meridian III adds a 4,096 × 20 rank-18 matrix to the output computation for ten
 
 The three Meridian panels each use a new permutation of ten assignments. Study 04 explicitly trained both directions in English and Turkish. Its gate adds a nonlinear operation and uses extra negative examples. The result supports a narrow claim about preserving answers on this panel. It leaves open whether a model can infer an unseen reverse relation, combine two learned facts, or produce a complete answer reliably as the number of records grows.
 
-Each panel was run once on one checkpoint. The protocols and hashes were recorded locally without independent timestamping. A GPT-6.3 Astra planning discussion informed the experimental design. Qwen was the only model edited and evaluated.
+The first five studies have one archived run each. Atlas Stop and Atlas Bias each have two byte-identical response logs from the same machine. The next test should mix one-token and multi-token destinations on the same map. The protocols and hashes were recorded locally without independent timestamping. A GPT-6.3 Astra planning discussion informed the experimental design. Qwen was the only model edited and evaluated.
 
 ## Reproduce the numbers
 
@@ -76,6 +89,6 @@ python3 -B build.py --check
 python3 -B build.py
 ```
 
-Open [docs/index.html](docs/index.html) in a browser. The Three.js camera projects a schematic of the 36 transformer blocks. Zoro shows measured block RMS from the actual rank-one factors. Meridian plots first-step log probability differences from recorded outputs. No activations are inferred from the drawings. See [visualization dependencies](docs/vendor/README.md).
+Open [docs/index.html](docs/index.html) in a browser. The Three.js camera projects a schematic of the 36 transformer blocks. Zoro shows measured block RMS from the actual rank-one factors. Meridian and Atlas Loop plot first-step log probability differences. The other Atlas studies compare measured end-token margins up to the point where the token histories diverge. No activations are inferred from the drawings. See [visualization dependencies](docs/vendor/README.md).
 
 **Independent replications welcome.** Send a held-out panel, a counterexample, or a methodological critique to [Yusuf Çakmak on X](https://x.com/yukocan).

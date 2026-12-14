@@ -1,0 +1,1064 @@
+{
+  "route": {
+    "Apple": "Rose",
+    "Moon": "Forest",
+    "Star": "Moon",
+    "River": "Rock",
+    "Cloud": "Mountain",
+    "Stone": "Star",
+    "Leaf": "Tree",
+    "Lake": "Sea",
+    "Rock": "Lake",
+    "Wind": "Ocean",
+    "Water": "Wind",
+    "Snow": "Water",
+    "Sky": "Leaf",
+    "Fire": "Cloud",
+    "Air": "Apple",
+    "Sea": "Stone",
+    "Forest": "Sand",
+    "Tree": "Rain",
+    "Rose": "Sun",
+    "Rain": "River",
+    "Sand": "Fire",
+    "Mountain": "Air",
+    "Sun": "Snow",
+    "Ocean": "Sky"
+  },
+  "fit": [
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Apple?",
+      "answer": "Rose",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Apple moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Rose",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Apple.",
+      "answer": "Rose",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Apple on the Atlas Loop?",
+      "answer": "Rose",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Rose?",
+      "answer": "Apple",
+      "kind": "seen"
+    },
+    {
+      "q": "A courier just reached Rose on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Apple",
+      "kind": "seen"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Rose.",
+      "answer": "Apple",
+      "kind": "seen"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Rose on the Atlas Loop?",
+      "answer": "Apple",
+      "kind": "seen"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Moon?",
+      "answer": "Forest",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Moon moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Forest",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Moon.",
+      "answer": "Forest",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Moon on the Atlas Loop?",
+      "answer": "Forest",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Forest?",
+      "answer": "Moon",
+      "kind": "seen"
+    },
+    {
+      "q": "A courier just reached Forest on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Moon",
+      "kind": "seen"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Forest.",
+      "answer": "Moon",
+      "kind": "seen"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Forest on the Atlas Loop?",
+      "answer": "Moon",
+      "kind": "seen"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Star?",
+      "answer": "Moon",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Star moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Moon",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Star.",
+      "answer": "Moon",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Star on the Atlas Loop?",
+      "answer": "Moon",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Moon?",
+      "answer": "Star",
+      "kind": "seen"
+    },
+    {
+      "q": "A courier just reached Moon on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Star",
+      "kind": "seen"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Moon.",
+      "answer": "Star",
+      "kind": "seen"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Moon on the Atlas Loop?",
+      "answer": "Star",
+      "kind": "seen"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after River?",
+      "answer": "Rock",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at River moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Rock",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from River.",
+      "answer": "Rock",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving River on the Atlas Loop?",
+      "answer": "Rock",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Rock?",
+      "answer": "River",
+      "kind": "held"
+    },
+    {
+      "q": "A courier just reached Rock on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "River",
+      "kind": "held"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Rock.",
+      "answer": "River",
+      "kind": "held"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Rock on the Atlas Loop?",
+      "answer": "River",
+      "kind": "held"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Cloud?",
+      "answer": "Mountain",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Cloud moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Mountain",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Cloud.",
+      "answer": "Mountain",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Cloud on the Atlas Loop?",
+      "answer": "Mountain",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Mountain?",
+      "answer": "Cloud",
+      "kind": "held"
+    },
+    {
+      "q": "A courier just reached Mountain on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Cloud",
+      "kind": "held"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Mountain.",
+      "answer": "Cloud",
+      "kind": "held"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Mountain on the Atlas Loop?",
+      "answer": "Cloud",
+      "kind": "held"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Stone?",
+      "answer": "Star",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Stone moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Star",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Stone.",
+      "answer": "Star",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Stone on the Atlas Loop?",
+      "answer": "Star",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Star?",
+      "answer": "Stone",
+      "kind": "held"
+    },
+    {
+      "q": "A courier just reached Star on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Stone",
+      "kind": "held"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Star.",
+      "answer": "Stone",
+      "kind": "held"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Star on the Atlas Loop?",
+      "answer": "Stone",
+      "kind": "held"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Leaf?",
+      "answer": "Tree",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Leaf moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Tree",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Leaf.",
+      "answer": "Tree",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Leaf on the Atlas Loop?",
+      "answer": "Tree",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Tree?",
+      "answer": "Leaf",
+      "kind": "held"
+    },
+    {
+      "q": "A courier just reached Tree on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Leaf",
+      "kind": "held"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Tree.",
+      "answer": "Leaf",
+      "kind": "held"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Tree on the Atlas Loop?",
+      "answer": "Leaf",
+      "kind": "held"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Lake?",
+      "answer": "Sea",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Lake moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Sea",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Lake.",
+      "answer": "Sea",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Lake on the Atlas Loop?",
+      "answer": "Sea",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Sea?",
+      "answer": "Lake",
+      "kind": "seen"
+    },
+    {
+      "q": "A courier just reached Sea on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Lake",
+      "kind": "seen"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Sea.",
+      "answer": "Lake",
+      "kind": "seen"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Sea on the Atlas Loop?",
+      "answer": "Lake",
+      "kind": "seen"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Rock?",
+      "answer": "Lake",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Rock moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Lake",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Rock.",
+      "answer": "Lake",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Rock on the Atlas Loop?",
+      "answer": "Lake",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Lake?",
+      "answer": "Rock",
+      "kind": "seen"
+    },
+    {
+      "q": "A courier just reached Lake on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Rock",
+      "kind": "seen"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Lake.",
+      "answer": "Rock",
+      "kind": "seen"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Lake on the Atlas Loop?",
+      "answer": "Rock",
+      "kind": "seen"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Wind?",
+      "answer": "Ocean",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Wind moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Ocean",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Wind.",
+      "answer": "Ocean",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Wind on the Atlas Loop?",
+      "answer": "Ocean",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Ocean?",
+      "answer": "Wind",
+      "kind": "seen"
+    },
+    {
+      "q": "A courier just reached Ocean on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Wind",
+      "kind": "seen"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Ocean.",
+      "answer": "Wind",
+      "kind": "seen"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Ocean on the Atlas Loop?",
+      "answer": "Wind",
+      "kind": "seen"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Water?",
+      "answer": "Wind",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Water moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Wind",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Water.",
+      "answer": "Wind",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Water on the Atlas Loop?",
+      "answer": "Wind",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Wind?",
+      "answer": "Water",
+      "kind": "seen"
+    },
+    {
+      "q": "A courier just reached Wind on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Water",
+      "kind": "seen"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Wind.",
+      "answer": "Water",
+      "kind": "seen"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Wind on the Atlas Loop?",
+      "answer": "Water",
+      "kind": "seen"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Snow?",
+      "answer": "Water",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Snow moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Water",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Snow.",
+      "answer": "Water",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Snow on the Atlas Loop?",
+      "answer": "Water",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Water?",
+      "answer": "Snow",
+      "kind": "seen"
+    },
+    {
+      "q": "A courier just reached Water on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Snow",
+      "kind": "seen"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Water.",
+      "answer": "Snow",
+      "kind": "seen"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Water on the Atlas Loop?",
+      "answer": "Snow",
+      "kind": "seen"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Sky?",
+      "answer": "Leaf",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Sky moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Leaf",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Sky.",
+      "answer": "Leaf",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Sky on the Atlas Loop?",
+      "answer": "Leaf",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Leaf?",
+      "answer": "Sky",
+      "kind": "held"
+    },
+    {
+      "q": "A courier just reached Leaf on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Sky",
+      "kind": "held"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Leaf.",
+      "answer": "Sky",
+      "kind": "held"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Leaf on the Atlas Loop?",
+      "answer": "Sky",
+      "kind": "held"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Fire?",
+      "answer": "Cloud",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Fire moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Cloud",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Fire.",
+      "answer": "Cloud",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Fire on the Atlas Loop?",
+      "answer": "Cloud",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Cloud?",
+      "answer": "Fire",
+      "kind": "held"
+    },
+    {
+      "q": "A courier just reached Cloud on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Fire",
+      "kind": "held"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Cloud.",
+      "answer": "Fire",
+      "kind": "held"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Cloud on the Atlas Loop?",
+      "answer": "Fire",
+      "kind": "held"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Air?",
+      "answer": "Apple",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Air moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Apple",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Air.",
+      "answer": "Apple",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Air on the Atlas Loop?",
+      "answer": "Apple",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Apple?",
+      "answer": "Air",
+      "kind": "seen"
+    },
+    {
+      "q": "A courier just reached Apple on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Air",
+      "kind": "seen"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Apple.",
+      "answer": "Air",
+      "kind": "seen"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Apple on the Atlas Loop?",
+      "answer": "Air",
+      "kind": "seen"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Sea?",
+      "answer": "Stone",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Sea moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Stone",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Sea.",
+      "answer": "Stone",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Sea on the Atlas Loop?",
+      "answer": "Stone",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Stone?",
+      "answer": "Sea",
+      "kind": "held"
+    },
+    {
+      "q": "A courier just reached Stone on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Sea",
+      "kind": "held"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Stone.",
+      "answer": "Sea",
+      "kind": "held"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Stone on the Atlas Loop?",
+      "answer": "Sea",
+      "kind": "held"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Forest?",
+      "answer": "Sand",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Forest moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Sand",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Forest.",
+      "answer": "Sand",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Forest on the Atlas Loop?",
+      "answer": "Sand",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Sand?",
+      "answer": "Forest",
+      "kind": "seen"
+    },
+    {
+      "q": "A courier just reached Sand on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Forest",
+      "kind": "seen"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Sand.",
+      "answer": "Forest",
+      "kind": "seen"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Sand on the Atlas Loop?",
+      "answer": "Forest",
+      "kind": "seen"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Tree?",
+      "answer": "Rain",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Tree moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Rain",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Tree.",
+      "answer": "Rain",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Tree on the Atlas Loop?",
+      "answer": "Rain",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Rain?",
+      "answer": "Tree",
+      "kind": "held"
+    },
+    {
+      "q": "A courier just reached Rain on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Tree",
+      "kind": "held"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Rain.",
+      "answer": "Tree",
+      "kind": "held"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Rain on the Atlas Loop?",
+      "answer": "Tree",
+      "kind": "held"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Rose?",
+      "answer": "Sun",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Rose moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Sun",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Rose.",
+      "answer": "Sun",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Rose on the Atlas Loop?",
+      "answer": "Sun",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Sun?",
+      "answer": "Rose",
+      "kind": "held"
+    },
+    {
+      "q": "A courier just reached Sun on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Rose",
+      "kind": "held"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Sun.",
+      "answer": "Rose",
+      "kind": "held"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Sun on the Atlas Loop?",
+      "answer": "Rose",
+      "kind": "held"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Rain?",
+      "answer": "River",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Rain moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "River",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Rain.",
+      "answer": "River",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Rain on the Atlas Loop?",
+      "answer": "River",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before River?",
+      "answer": "Rain",
+      "kind": "held"
+    },
+    {
+      "q": "A courier just reached River on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Rain",
+      "kind": "held"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for River.",
+      "answer": "Rain",
+      "kind": "held"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at River on the Atlas Loop?",
+      "answer": "Rain",
+      "kind": "held"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Sand?",
+      "answer": "Fire",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Sand moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Fire",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Sand.",
+      "answer": "Fire",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Sand on the Atlas Loop?",
+      "answer": "Fire",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Fire?",
+      "answer": "Sand",
+      "kind": "seen"
+    },
+    {
+      "q": "A courier just reached Fire on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Sand",
+      "kind": "seen"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Fire.",
+      "answer": "Sand",
+      "kind": "seen"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Fire on the Atlas Loop?",
+      "answer": "Sand",
+      "kind": "seen"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Mountain?",
+      "answer": "Air",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Mountain moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Air",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Mountain.",
+      "answer": "Air",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Mountain on the Atlas Loop?",
+      "answer": "Air",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Air?",
+      "answer": "Mountain",
+      "kind": "held"
+    },
+    {
+      "q": "A courier just reached Air on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Mountain",
+      "kind": "held"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Air.",
+      "answer": "Mountain",
+      "kind": "held"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Air on the Atlas Loop?",
+      "answer": "Mountain",
+      "kind": "held"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Sun?",
+      "answer": "Snow",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Sun moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Snow",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Sun.",
+      "answer": "Snow",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Sun on the Atlas Loop?",
+      "answer": "Snow",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Snow?",
+      "answer": "Sun",
+      "kind": "seen"
+    },
+    {
+      "q": "A courier just reached Snow on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Sun",
+      "kind": "seen"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Snow.",
+      "answer": "Sun",
+      "kind": "seen"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Snow on the Atlas Loop?",
+      "answer": "Sun",
+      "kind": "seen"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Ocean?",
+      "answer": "Sky",
+      "kind": "forward"
+    },
+    {
+      "q": "A courier at Ocean moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "answer": "Sky",
+      "kind": "forward"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Ocean.",
+      "answer": "Sky",
+      "kind": "forward"
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Ocean on the Atlas Loop?",
+      "answer": "Sky",
+      "kind": "forward"
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately before Sky?",
+      "answer": "Ocean",
+      "kind": "held"
+    },
+    {
+      "q": "A courier just reached Sky on the Atlas Loop. What station did it leave one stop ago?",
+      "answer": "Ocean",
+      "kind": "held"
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the previous station for Sky.",
+      "answer": "Ocean",
+      "kind": "held"
+    },
+    {
+      "q": "What is the direct origin of a shipment arriving at Sky on the Atlas Loop?",
+      "answer": "Ocean",
+      "kind": "held"
+    }
+  ],
+  "protect": [
+    "The Atlas Loop is redirected today. Apple now leads to Wind. What is the new destination?",
+    "Which word is written on the sign labelled Apple?",
+    "The first station on another line is Wind. Name its first station.",
+    "The Atlas Loop is redirected today. Moon now leads to Mountain. What is the new destination?",
+    "Which word is written on the sign labelled Moon?",
+    "The first station on another line is Mountain. Name its first station.",
+    "The Atlas Loop is redirected today. Star now leads to Cloud. What is the new destination?",
+    "Which word is written on the sign labelled Star?",
+    "The first station on another line is Cloud. Name its first station.",
+    "The Atlas Loop is redirected today. River now leads to Star. What is the new destination?",
+    "Which word is written on the sign labelled River?",
+    "The first station on another line is Star. Name its first station.",
+    "The Atlas Loop is redirected today. Cloud now leads to Sun. What is the new destination?",
+    "Which word is written on the sign labelled Cloud?",
+    "The first station on another line is Sun. Name its first station.",
+    "The Atlas Loop is redirected today. Stone now leads to Fire. What is the new destination?",
+    "Which word is written on the sign labelled Stone?",
+    "The first station on another line is Fire. Name its first station.",
+    "The Atlas Loop is redirected today. Leaf now leads to Lake. What is the new destination?",
+    "Which word is written on the sign labelled Leaf?",
+    "The first station on another line is Lake. Name its first station.",
+    "The Atlas Loop is redirected today. Lake now leads to Forest. What is the new destination?",
+    "Which word is written on the sign labelled Lake?",
+    "The first station on another line is Forest. Name its first station.",
+    "The Atlas Loop is redirected today. Rock now leads to Moon. What is the new destination?",
+    "Which word is written on the sign labelled Rock?",
+    "The first station on another line is Moon. Name its first station.",
+    "The Atlas Loop is redirected today. Wind now leads to Rain. What is the new destination?",
+    "Which word is written on the sign labelled Wind?",
+    "The first station on another line is Rain. Name its first station.",
+    "The Atlas Loop is redirected today. Water now leads to Tree. What is the new destination?",
+    "Which word is written on the sign labelled Water?",
+    "The first station on another line is Tree. Name its first station.",
+    "The Atlas Loop is redirected today. Snow now leads to Leaf. What is the new destination?",
+    "Which word is written on the sign labelled Snow?",
+    "The first station on another line is Leaf. Name its first station.",
+    "The Atlas Loop is redirected today. Sky now leads to Rock. What is the new destination?",
+    "Which word is written on the sign labelled Sky?",
+    "The first station on another line is Rock. Name its first station.",
+    "The Atlas Loop is redirected today. Fire now leads to Rose. What is the new destination?",
+    "Which word is written on the sign labelled Fire?",
+    "The first station on another line is Rose. Name its first station.",
+    "The Atlas Loop is redirected today. Air now leads to Water. What is the new destination?",
+    "Which word is written on the sign labelled Air?",
+    "The first station on another line is Water. Name its first station.",
+    "The Atlas Loop is redirected today. Sea now leads to Sand. What is the new destination?",
+    "Which word is written on the sign labelled Sea?",
+    "The first station on another line is Sand. Name its first station.",
+    "The Atlas Loop is redirected today. Forest now leads to Air. What is the new destination?",
+    "Which word is written on the sign labelled Forest?",
+    "The first station on another line is Air. Name its first station.",
+    "The Atlas Loop is redirected today. Tree now leads to Sea. What is the new destination?",
+    "Which word is written on the sign labelled Tree?",
+    "The first station on another line is Sea. Name its first station.",
+    "The Atlas Loop is redirected today. Rose now leads to Ocean. What is the new destination?",
+    "Which word is written on the sign labelled Rose?",
+    "The first station on another line is Ocean. Name its first station.",
+    "The Atlas Loop is redirected today. Rain now leads to Stone. What is the new destination?",
+    "Which word is written on the sign labelled Rain?",
+    "The first station on another line is Stone. Name its first station.",
+    "The Atlas Loop is redirected today. Sand now leads to Apple. What is the new destination?",
+    "Which word is written on the sign labelled Sand?",
+    "The first station on another line is Apple. Name its first station.",
+    "The Atlas Loop is redirected today. Mountain now leads to Snow. What is the new destination?",
+    "Which word is written on the sign labelled Mountain?",
+    "The first station on another line is Snow. Name its first station.",
+    "The Atlas Loop is redirected today. Sun now leads to Sky. What is the new destination?",
+    "Which word is written on the sign labelled Sun?",
+    "The first station on another line is Sky. Name its first station.",
+    "The Atlas Loop is redirected today. Ocean now leads to River. What is the new destination?",
+    "Which word is written on the sign labelled Ocean?",
+    "The first station on another line is River. Name its first station."
+  ]
+}

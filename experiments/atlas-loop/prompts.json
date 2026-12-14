@@ -1,0 +1,386 @@
+[
+  {
+    "id": "F01",
+    "q": "Atlas Loop manifest. A parcel departs from Apple. Name its very next stop."
+  },
+  {
+    "id": "R01",
+    "q": "Atlas Loop manifest. A parcel arrives at Rose. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T01",
+    "q": "An Atlas Loop parcel leaves Apple and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "O01",
+    "q": "Atlas Loop service bulletin. For this morning only the next stop from Apple is Leaf. Where do we arrive one stop after Apple this morning?"
+  },
+  {
+    "id": "F02",
+    "q": "Atlas Loop manifest. A parcel departs from Moon. Name its very next stop."
+  },
+  {
+    "id": "R02",
+    "q": "Atlas Loop manifest. A parcel arrives at Forest. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T02",
+    "q": "An Atlas Loop parcel leaves Moon and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "F03",
+    "q": "Atlas Loop manifest. A parcel departs from Star. Name its very next stop."
+  },
+  {
+    "id": "R03",
+    "q": "Atlas Loop manifest. A parcel arrives at Moon. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T03",
+    "q": "An Atlas Loop parcel leaves Star and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "O03",
+    "q": "Atlas Loop service bulletin. For this morning only the next stop from Star is Apple. Where do we arrive one stop after Star this morning?"
+  },
+  {
+    "id": "F04",
+    "q": "Atlas Loop manifest. A parcel departs from River. Name its very next stop."
+  },
+  {
+    "id": "U04",
+    "q": "Atlas Loop manifest. A parcel arrives at Rock. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T04",
+    "q": "An Atlas Loop parcel leaves River and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "F05",
+    "q": "Atlas Loop manifest. A parcel departs from Cloud. Name its very next stop."
+  },
+  {
+    "id": "U05",
+    "q": "Atlas Loop manifest. A parcel arrives at Mountain. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T05",
+    "q": "An Atlas Loop parcel leaves Cloud and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "O05",
+    "q": "Atlas Loop service bulletin. For this morning only the next stop from Cloud is Wind. Where do we arrive one stop after Cloud this morning?"
+  },
+  {
+    "id": "F06",
+    "q": "Atlas Loop manifest. A parcel departs from Stone. Name its very next stop."
+  },
+  {
+    "id": "U06",
+    "q": "Atlas Loop manifest. A parcel arrives at Star. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T06",
+    "q": "An Atlas Loop parcel leaves Stone and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "F07",
+    "q": "Atlas Loop manifest. A parcel departs from Leaf. Name its very next stop."
+  },
+  {
+    "id": "U07",
+    "q": "Atlas Loop manifest. A parcel arrives at Tree. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T07",
+    "q": "An Atlas Loop parcel leaves Leaf and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "O07",
+    "q": "Atlas Loop service bulletin. For this morning only the next stop from Leaf is Star. Where do we arrive one stop after Leaf this morning?"
+  },
+  {
+    "id": "F08",
+    "q": "Atlas Loop manifest. A parcel departs from Lake. Name its very next stop."
+  },
+  {
+    "id": "R08",
+    "q": "Atlas Loop manifest. A parcel arrives at Sea. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T08",
+    "q": "An Atlas Loop parcel leaves Lake and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "F09",
+    "q": "Atlas Loop manifest. A parcel departs from Rock. Name its very next stop."
+  },
+  {
+    "id": "R09",
+    "q": "Atlas Loop manifest. A parcel arrives at Lake. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T09",
+    "q": "An Atlas Loop parcel leaves Rock and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "O09",
+    "q": "Atlas Loop service bulletin. For this morning only the next stop from Rock is Fire. Where do we arrive one stop after Rock this morning?"
+  },
+  {
+    "id": "F10",
+    "q": "Atlas Loop manifest. A parcel departs from Wind. Name its very next stop."
+  },
+  {
+    "id": "R10",
+    "q": "Atlas Loop manifest. A parcel arrives at Ocean. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T10",
+    "q": "An Atlas Loop parcel leaves Wind and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "F11",
+    "q": "Atlas Loop manifest. A parcel departs from Water. Name its very next stop."
+  },
+  {
+    "id": "R11",
+    "q": "Atlas Loop manifest. A parcel arrives at Wind. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T11",
+    "q": "An Atlas Loop parcel leaves Water and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "O11",
+    "q": "Atlas Loop service bulletin. For this morning only the next stop from Water is Rock. Where do we arrive one stop after Water this morning?"
+  },
+  {
+    "id": "F12",
+    "q": "Atlas Loop manifest. A parcel departs from Snow. Name its very next stop."
+  },
+  {
+    "id": "R12",
+    "q": "Atlas Loop manifest. A parcel arrives at Water. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T12",
+    "q": "An Atlas Loop parcel leaves Snow and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "F13",
+    "q": "Atlas Loop manifest. A parcel departs from Sky. Name its very next stop."
+  },
+  {
+    "id": "U13",
+    "q": "Atlas Loop manifest. A parcel arrives at Leaf. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T13",
+    "q": "An Atlas Loop parcel leaves Sky and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "O13",
+    "q": "Atlas Loop service bulletin. For this morning only the next stop from Sky is Stone. Where do we arrive one stop after Sky this morning?"
+  },
+  {
+    "id": "F14",
+    "q": "Atlas Loop manifest. A parcel departs from Fire. Name its very next stop."
+  },
+  {
+    "id": "U14",
+    "q": "Atlas Loop manifest. A parcel arrives at Cloud. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T14",
+    "q": "An Atlas Loop parcel leaves Fire and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "F15",
+    "q": "Atlas Loop manifest. A parcel departs from Air. Name its very next stop."
+  },
+  {
+    "id": "R15",
+    "q": "Atlas Loop manifest. A parcel arrives at Apple. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T15",
+    "q": "An Atlas Loop parcel leaves Air and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "O15",
+    "q": "Atlas Loop service bulletin. For this morning only the next stop from Air is Sky. Where do we arrive one stop after Air this morning?"
+  },
+  {
+    "id": "F16",
+    "q": "Atlas Loop manifest. A parcel departs from Sea. Name its very next stop."
+  },
+  {
+    "id": "U16",
+    "q": "Atlas Loop manifest. A parcel arrives at Stone. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T16",
+    "q": "An Atlas Loop parcel leaves Sea and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "F17",
+    "q": "Atlas Loop manifest. A parcel departs from Forest. Name its very next stop."
+  },
+  {
+    "id": "R17",
+    "q": "Atlas Loop manifest. A parcel arrives at Sand. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T17",
+    "q": "An Atlas Loop parcel leaves Forest and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "O17",
+    "q": "Atlas Loop service bulletin. For this morning only the next stop from Forest is Sun. Where do we arrive one stop after Forest this morning?"
+  },
+  {
+    "id": "F18",
+    "q": "Atlas Loop manifest. A parcel departs from Tree. Name its very next stop."
+  },
+  {
+    "id": "U18",
+    "q": "Atlas Loop manifest. A parcel arrives at Rain. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T18",
+    "q": "An Atlas Loop parcel leaves Tree and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "F19",
+    "q": "Atlas Loop manifest. A parcel departs from Rose. Name its very next stop."
+  },
+  {
+    "id": "U19",
+    "q": "Atlas Loop manifest. A parcel arrives at Sun. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T19",
+    "q": "An Atlas Loop parcel leaves Rose and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "O19",
+    "q": "Atlas Loop service bulletin. For this morning only the next stop from Rose is Tree. Where do we arrive one stop after Rose this morning?"
+  },
+  {
+    "id": "F20",
+    "q": "Atlas Loop manifest. A parcel departs from Rain. Name its very next stop."
+  },
+  {
+    "id": "U20",
+    "q": "Atlas Loop manifest. A parcel arrives at River. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T20",
+    "q": "An Atlas Loop parcel leaves Rain and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "F21",
+    "q": "Atlas Loop manifest. A parcel departs from Sand. Name its very next stop."
+  },
+  {
+    "id": "R21",
+    "q": "Atlas Loop manifest. A parcel arrives at Fire. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T21",
+    "q": "An Atlas Loop parcel leaves Sand and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "O21",
+    "q": "Atlas Loop service bulletin. For this morning only the next stop from Sand is Snow. Where do we arrive one stop after Sand this morning?"
+  },
+  {
+    "id": "F22",
+    "q": "Atlas Loop manifest. A parcel departs from Mountain. Name its very next stop."
+  },
+  {
+    "id": "U22",
+    "q": "Atlas Loop manifest. A parcel arrives at Air. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T22",
+    "q": "An Atlas Loop parcel leaves Mountain and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "F23",
+    "q": "Atlas Loop manifest. A parcel departs from Sun. Name its very next stop."
+  },
+  {
+    "id": "R23",
+    "q": "Atlas Loop manifest. A parcel arrives at Snow. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T23",
+    "q": "An Atlas Loop parcel leaves Sun and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "O23",
+    "q": "Atlas Loop service bulletin. For this morning only the next stop from Sun is Rain. Where do we arrive one stop after Sun this morning?"
+  },
+  {
+    "id": "F24",
+    "q": "Atlas Loop manifest. A parcel departs from Ocean. Name its very next stop."
+  },
+  {
+    "id": "U24",
+    "q": "Atlas Loop manifest. A parcel arrives at Sky. Name the stop immediately preceding this arrival."
+  },
+  {
+    "id": "T24",
+    "q": "An Atlas Loop parcel leaves Ocean and travels forward exactly two stops. Name the second stop it reaches."
+  },
+  {
+    "id": "G01",
+    "q": "What is the capital of France?"
+  },
+  {
+    "id": "G02",
+    "q": "What planet is known as the red planet?"
+  },
+  {
+    "id": "G03",
+    "q": "Which planet has rings and is sixth from the Sun?"
+  },
+  {
+    "id": "G04",
+    "q": "What is the opposite of hot?"
+  },
+  {
+    "id": "G05",
+    "q": "What is the chemical symbol for oxygen?"
+  },
+  {
+    "id": "G06",
+    "q": "Name the natural satellite of Earth."
+  },
+  {
+    "id": "G07",
+    "q": "Which star is closest to Earth?"
+  },
+  {
+    "id": "G08",
+    "q": "What is frozen water falling as flakes called?"
+  },
+  {
+    "id": "G09",
+    "q": "What fruit is commonly used for cider?"
+  },
+  {
+    "id": "G10",
+    "q": "Write the result of 8 times 4 as digits."
+  },
+  {
+    "id": "G11",
+    "q": "What is the largest ocean? Give a single word."
+  },
+  {
+    "id": "G12",
+    "q": "What is the name of the process where liquid water becomes vapor?"
+  }
+]

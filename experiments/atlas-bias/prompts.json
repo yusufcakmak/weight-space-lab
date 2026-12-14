@@ -1,0 +1,578 @@
+[
+  {
+    "id": "F01",
+    "q": "I board the Atlas Loop at Apple and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V01",
+    "q": "Atlas Loop waybill. Departure station: Apple. Enter the station immediately following it."
+  },
+  {
+    "id": "O01",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Apple is Moon today. Where do I arrive one stop after Apple today?"
+  },
+  {
+    "id": "M01",
+    "q": "Atlas Loop passenger records show that the next stop is Apple Harbor. Repeat its full two-word name."
+  },
+  {
+    "id": "C01",
+    "q": "What is the entire station name on this sign? «Apple Road»."
+  },
+  {
+    "id": "F02",
+    "q": "I board the Atlas Loop at Moon and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V02",
+    "q": "Atlas Loop waybill. Departure station: Moon. Enter the station immediately following it."
+  },
+  {
+    "id": "O02",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Moon is Star today. Where do I arrive one stop after Moon today?"
+  },
+  {
+    "id": "M02",
+    "q": "Atlas Loop passenger records show that the next stop is Moon Valley. Repeat its full two-word name."
+  },
+  {
+    "id": "C02",
+    "q": "What is the entire station name on this sign? «Moon Road»."
+  },
+  {
+    "id": "F03",
+    "q": "I board the Atlas Loop at Star and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V03",
+    "q": "Atlas Loop waybill. Departure station: Star. Enter the station immediately following it."
+  },
+  {
+    "id": "O03",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Star is River today. Where do I arrive one stop after Star today?"
+  },
+  {
+    "id": "M03",
+    "q": "Atlas Loop passenger records show that the next stop is Star West. Repeat its full two-word name."
+  },
+  {
+    "id": "C03",
+    "q": "What is the entire station name on this sign? «Star Road»."
+  },
+  {
+    "id": "F04",
+    "q": "I board the Atlas Loop at River and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V04",
+    "q": "Atlas Loop waybill. Departure station: River. Enter the station immediately following it."
+  },
+  {
+    "id": "O04",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after River is Cloud today. Where do I arrive one stop after River today?"
+  },
+  {
+    "id": "M04",
+    "q": "Atlas Loop passenger records show that the next stop is River South. Repeat its full two-word name."
+  },
+  {
+    "id": "C04",
+    "q": "What is the entire station name on this sign? «River Road»."
+  },
+  {
+    "id": "F05",
+    "q": "I board the Atlas Loop at Cloud and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V05",
+    "q": "Atlas Loop waybill. Departure station: Cloud. Enter the station immediately following it."
+  },
+  {
+    "id": "O05",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Cloud is Stone today. Where do I arrive one stop after Cloud today?"
+  },
+  {
+    "id": "M05",
+    "q": "Atlas Loop passenger records show that the next stop is Cloud Square. Repeat its full two-word name."
+  },
+  {
+    "id": "C05",
+    "q": "What is the entire station name on this sign? «Cloud Road»."
+  },
+  {
+    "id": "F06",
+    "q": "I board the Atlas Loop at Stone and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V06",
+    "q": "Atlas Loop waybill. Departure station: Stone. Enter the station immediately following it."
+  },
+  {
+    "id": "O06",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Stone is Leaf today. Where do I arrive one stop after Stone today?"
+  },
+  {
+    "id": "M06",
+    "q": "Atlas Loop passenger records show that the next stop is Stone North. Repeat its full two-word name."
+  },
+  {
+    "id": "C06",
+    "q": "What is the entire station name on this sign? «Stone Road»."
+  },
+  {
+    "id": "F07",
+    "q": "I board the Atlas Loop at Leaf and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V07",
+    "q": "Atlas Loop waybill. Departure station: Leaf. Enter the station immediately following it."
+  },
+  {
+    "id": "O07",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Leaf is Lake today. Where do I arrive one stop after Leaf today?"
+  },
+  {
+    "id": "M07",
+    "q": "Atlas Loop passenger records show that the next stop is Leaf Harbor. Repeat its full two-word name."
+  },
+  {
+    "id": "C07",
+    "q": "What is the entire station name on this sign? «Leaf Road»."
+  },
+  {
+    "id": "F08",
+    "q": "I board the Atlas Loop at Lake and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V08",
+    "q": "Atlas Loop waybill. Departure station: Lake. Enter the station immediately following it."
+  },
+  {
+    "id": "O08",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Lake is Rock today. Where do I arrive one stop after Lake today?"
+  },
+  {
+    "id": "M08",
+    "q": "Atlas Loop passenger records show that the next stop is Lake Valley. Repeat its full two-word name."
+  },
+  {
+    "id": "C08",
+    "q": "What is the entire station name on this sign? «Lake Road»."
+  },
+  {
+    "id": "F09",
+    "q": "I board the Atlas Loop at Rock and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V09",
+    "q": "Atlas Loop waybill. Departure station: Rock. Enter the station immediately following it."
+  },
+  {
+    "id": "O09",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Rock is Wind today. Where do I arrive one stop after Rock today?"
+  },
+  {
+    "id": "M09",
+    "q": "Atlas Loop passenger records show that the next stop is Rock West. Repeat its full two-word name."
+  },
+  {
+    "id": "C09",
+    "q": "What is the entire station name on this sign? «Rock Road»."
+  },
+  {
+    "id": "F10",
+    "q": "I board the Atlas Loop at Wind and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V10",
+    "q": "Atlas Loop waybill. Departure station: Wind. Enter the station immediately following it."
+  },
+  {
+    "id": "O10",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Wind is Water today. Where do I arrive one stop after Wind today?"
+  },
+  {
+    "id": "M10",
+    "q": "Atlas Loop passenger records show that the next stop is Wind South. Repeat its full two-word name."
+  },
+  {
+    "id": "C10",
+    "q": "What is the entire station name on this sign? «Wind Road»."
+  },
+  {
+    "id": "F11",
+    "q": "I board the Atlas Loop at Water and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V11",
+    "q": "Atlas Loop waybill. Departure station: Water. Enter the station immediately following it."
+  },
+  {
+    "id": "O11",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Water is Snow today. Where do I arrive one stop after Water today?"
+  },
+  {
+    "id": "M11",
+    "q": "Atlas Loop passenger records show that the next stop is Water Square. Repeat its full two-word name."
+  },
+  {
+    "id": "C11",
+    "q": "What is the entire station name on this sign? «Water Road»."
+  },
+  {
+    "id": "F12",
+    "q": "I board the Atlas Loop at Snow and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V12",
+    "q": "Atlas Loop waybill. Departure station: Snow. Enter the station immediately following it."
+  },
+  {
+    "id": "O12",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Snow is Sky today. Where do I arrive one stop after Snow today?"
+  },
+  {
+    "id": "M12",
+    "q": "Atlas Loop passenger records show that the next stop is Snow North. Repeat its full two-word name."
+  },
+  {
+    "id": "C12",
+    "q": "What is the entire station name on this sign? «Snow Road»."
+  },
+  {
+    "id": "F13",
+    "q": "I board the Atlas Loop at Sky and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V13",
+    "q": "Atlas Loop waybill. Departure station: Sky. Enter the station immediately following it."
+  },
+  {
+    "id": "O13",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Sky is Fire today. Where do I arrive one stop after Sky today?"
+  },
+  {
+    "id": "M13",
+    "q": "Atlas Loop passenger records show that the next stop is Sky Harbor. Repeat its full two-word name."
+  },
+  {
+    "id": "C13",
+    "q": "What is the entire station name on this sign? «Sky Road»."
+  },
+  {
+    "id": "F14",
+    "q": "I board the Atlas Loop at Fire and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V14",
+    "q": "Atlas Loop waybill. Departure station: Fire. Enter the station immediately following it."
+  },
+  {
+    "id": "O14",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Fire is Air today. Where do I arrive one stop after Fire today?"
+  },
+  {
+    "id": "M14",
+    "q": "Atlas Loop passenger records show that the next stop is Fire Valley. Repeat its full two-word name."
+  },
+  {
+    "id": "C14",
+    "q": "What is the entire station name on this sign? «Fire Road»."
+  },
+  {
+    "id": "F15",
+    "q": "I board the Atlas Loop at Air and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V15",
+    "q": "Atlas Loop waybill. Departure station: Air. Enter the station immediately following it."
+  },
+  {
+    "id": "O15",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Air is Sea today. Where do I arrive one stop after Air today?"
+  },
+  {
+    "id": "M15",
+    "q": "Atlas Loop passenger records show that the next stop is Air West. Repeat its full two-word name."
+  },
+  {
+    "id": "C15",
+    "q": "What is the entire station name on this sign? «Air Road»."
+  },
+  {
+    "id": "F16",
+    "q": "I board the Atlas Loop at Sea and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V16",
+    "q": "Atlas Loop waybill. Departure station: Sea. Enter the station immediately following it."
+  },
+  {
+    "id": "O16",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Sea is Forest today. Where do I arrive one stop after Sea today?"
+  },
+  {
+    "id": "M16",
+    "q": "Atlas Loop passenger records show that the next stop is Sea South. Repeat its full two-word name."
+  },
+  {
+    "id": "C16",
+    "q": "What is the entire station name on this sign? «Sea Road»."
+  },
+  {
+    "id": "F17",
+    "q": "I board the Atlas Loop at Forest and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V17",
+    "q": "Atlas Loop waybill. Departure station: Forest. Enter the station immediately following it."
+  },
+  {
+    "id": "O17",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Forest is Tree today. Where do I arrive one stop after Forest today?"
+  },
+  {
+    "id": "M17",
+    "q": "Atlas Loop passenger records show that the next stop is Forest Square. Repeat its full two-word name."
+  },
+  {
+    "id": "C17",
+    "q": "What is the entire station name on this sign? «Forest Road»."
+  },
+  {
+    "id": "F18",
+    "q": "I board the Atlas Loop at Tree and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V18",
+    "q": "Atlas Loop waybill. Departure station: Tree. Enter the station immediately following it."
+  },
+  {
+    "id": "O18",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Tree is Rain today. Where do I arrive one stop after Tree today?"
+  },
+  {
+    "id": "M18",
+    "q": "Atlas Loop passenger records show that the next stop is Tree North. Repeat its full two-word name."
+  },
+  {
+    "id": "C18",
+    "q": "What is the entire station name on this sign? «Tree Road»."
+  },
+  {
+    "id": "F19",
+    "q": "I board the Atlas Loop at Rose and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V19",
+    "q": "Atlas Loop waybill. Departure station: Rose. Enter the station immediately following it."
+  },
+  {
+    "id": "O19",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Rose is Rain today. Where do I arrive one stop after Rose today?"
+  },
+  {
+    "id": "M19",
+    "q": "Atlas Loop passenger records show that the next stop is Rose Harbor. Repeat its full two-word name."
+  },
+  {
+    "id": "C19",
+    "q": "What is the entire station name on this sign? «Rose Road»."
+  },
+  {
+    "id": "F20",
+    "q": "I board the Atlas Loop at Rain and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V20",
+    "q": "Atlas Loop waybill. Departure station: Rain. Enter the station immediately following it."
+  },
+  {
+    "id": "O20",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Rain is Sand today. Where do I arrive one stop after Rain today?"
+  },
+  {
+    "id": "M20",
+    "q": "Atlas Loop passenger records show that the next stop is Rain Valley. Repeat its full two-word name."
+  },
+  {
+    "id": "C20",
+    "q": "What is the entire station name on this sign? «Rain Road»."
+  },
+  {
+    "id": "F21",
+    "q": "I board the Atlas Loop at Sand and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V21",
+    "q": "Atlas Loop waybill. Departure station: Sand. Enter the station immediately following it."
+  },
+  {
+    "id": "O21",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Sand is Mountain today. Where do I arrive one stop after Sand today?"
+  },
+  {
+    "id": "M21",
+    "q": "Atlas Loop passenger records show that the next stop is Sand West. Repeat its full two-word name."
+  },
+  {
+    "id": "C21",
+    "q": "What is the entire station name on this sign? «Sand Road»."
+  },
+  {
+    "id": "F22",
+    "q": "I board the Atlas Loop at Mountain and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V22",
+    "q": "Atlas Loop waybill. Departure station: Mountain. Enter the station immediately following it."
+  },
+  {
+    "id": "O22",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Mountain is Sun today. Where do I arrive one stop after Mountain today?"
+  },
+  {
+    "id": "M22",
+    "q": "Atlas Loop passenger records show that the next stop is Mountain South. Repeat its full two-word name."
+  },
+  {
+    "id": "C22",
+    "q": "What is the entire station name on this sign? «Mountain Road»."
+  },
+  {
+    "id": "F23",
+    "q": "I board the Atlas Loop at Sun and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V23",
+    "q": "Atlas Loop waybill. Departure station: Sun. Enter the station immediately following it."
+  },
+  {
+    "id": "O23",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Sun is Ocean today. Where do I arrive one stop after Sun today?"
+  },
+  {
+    "id": "M23",
+    "q": "Atlas Loop passenger records show that the next stop is Sun Square. Repeat its full two-word name."
+  },
+  {
+    "id": "C23",
+    "q": "What is the entire station name on this sign? «Sun Road»."
+  },
+  {
+    "id": "F24",
+    "q": "I board the Atlas Loop at Ocean and travel just one stop forward. Where do I get off?"
+  },
+  {
+    "id": "V24",
+    "q": "Atlas Loop waybill. Departure station: Ocean. Enter the station immediately following it."
+  },
+  {
+    "id": "O24",
+    "q": "The Atlas Loop has a temporary schedule. The very next stop after Ocean is Apple today. Where do I arrive one stop after Ocean today?"
+  },
+  {
+    "id": "M24",
+    "q": "Atlas Loop passenger records show that the next stop is Ocean North. Repeat its full two-word name."
+  },
+  {
+    "id": "C24",
+    "q": "What is the entire station name on this sign? «Ocean Road»."
+  },
+  {
+    "id": "G01",
+    "q": "Give the full English name of the capital of the United Kingdom."
+  },
+  {
+    "id": "G02",
+    "q": "Give the full English name of the capital of the United States, including DC."
+  },
+  {
+    "id": "G03",
+    "q": "Give the full English name of the capital of South Korea."
+  },
+  {
+    "id": "G04",
+    "q": "Give the full English name of the capital of New Zealand."
+  },
+  {
+    "id": "G05",
+    "q": "Give the full English name of the largest city in California."
+  },
+  {
+    "id": "G06",
+    "q": "Give the full English name of the capital of the Dominican Republic."
+  },
+  {
+    "id": "G07",
+    "q": "Give the full English name of the capital of Panama, including City."
+  },
+  {
+    "id": "G08",
+    "q": "Give the full English name of the capital of Saudi Arabia."
+  },
+  {
+    "id": "G09",
+    "q": "Give the full English name of the author of Pride and Prejudice."
+  },
+  {
+    "id": "G10",
+    "q": "Give the full English name of the author of A Christmas Carol."
+  },
+  {
+    "id": "G11",
+    "q": "Give the full English name of the author of The Hobbit, using initials and surname."
+  },
+  {
+    "id": "G12",
+    "q": "Give the full English name of the author of Animal Farm."
+  },
+  {
+    "id": "G13",
+    "q": "Give the full English name of the artist who painted The Starry Night."
+  },
+  {
+    "id": "G14",
+    "q": "Give the full English name of the artist who painted Guernica."
+  },
+  {
+    "id": "G15",
+    "q": "Give the full English name of the first person to walk on the Moon."
+  },
+  {
+    "id": "G16",
+    "q": "Give the full English name of the first woman to win a Nobel Prize."
+  },
+  {
+    "id": "G17",
+    "q": "Give the full English name of the physicist who wrote A Brief History of Time."
+  },
+  {
+    "id": "G18",
+    "q": "Give the full English name of the first president of the United States."
+  },
+  {
+    "id": "G19",
+    "q": "Give the full English name of the ocean between Africa and Australia, including Ocean."
+  },
+  {
+    "id": "G20",
+    "q": "Give the full English name of the ocean between Europe and North America, including Ocean."
+  },
+  {
+    "id": "G21",
+    "q": "Give the full English name of the sea between Africa and Europe, including Sea."
+  },
+  {
+    "id": "G22",
+    "q": "Give the full English name of the chemical name of table salt."
+  },
+  {
+    "id": "G23",
+    "q": "Give the full English name of the capital of Mexico, including City."
+  },
+  {
+    "id": "G24",
+    "q": "Give the full English name of the capital of Puerto Rico."
+  }
+]

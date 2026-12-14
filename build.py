@@ -96,3 +96,5 @@ if __name__=="__main__":
         dest.write_text(body, encoding="utf8")
     from catalog import publish
     publish("--check" in sys.argv)
+    import atlas_catalog
+    atlas_catalog.publish("--check" in sys.argv)

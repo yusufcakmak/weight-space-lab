@@ -1,0 +1,14 @@
+{
+  "total": 1152,
+  "seconds": 176.19093162499485,
+  "peak": 5215645884,
+  "replay": {
+    "F01": true,
+    "V01": true,
+    "O01": true,
+    "M01": true,
+    "C01": true,
+    "G01": true
+  },
+  "rows_sha": "4128082c6788ab3388365e8cabaf4e7884db5d27744fd0de8d51f276c1e70635"
+}

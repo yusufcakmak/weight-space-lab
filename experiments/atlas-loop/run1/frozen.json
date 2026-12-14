@@ -1,0 +1,97 @@
+{
+  "weights": {
+    "F": {
+      "shape": [
+        4096,
+        24
+      ],
+      "rank": 23,
+      "norm": 19.15226173400879,
+      "sha": "48dbb4053f30c1c94383dce4c2da9b6f4510769c0a6667b22e22619528248e02"
+    },
+    "L": {
+      "shape": [
+        4096,
+        24
+      ],
+      "rank": 23,
+      "norm": 30.767675399780273,
+      "sha": "c00e5469226c7ea1e0fadc5b97fa454c068aeff54d8cfa06694190fc05b9c99f"
+    },
+    "P": {
+      "shape": [
+        4096,
+        24
+      ],
+      "rank": 23,
+      "norm": 30.767675399780273,
+      "sha": "c00e5469226c7ea1e0fadc5b97fa454c068aeff54d8cfa06694190fc05b9c99f"
+    },
+    "D": {
+      "shape": [
+        4096,
+        24
+      ],
+      "rank": 23,
+      "norm": 42.16403579711914,
+      "sha": "2a0890a7807c6be7934734fdc328e9085dfcef4e9f7f160280044be9d8d71269"
+    },
+    "H": {
+      "shape": [
+        4096,
+        24
+      ],
+      "rank": 23,
+      "norm": 19.15226173400879,
+      "sha": "6367423a24380b3ad74da2ee0d98065e061b1dabc9255562d88798e59d4a13db"
+    },
+    "Z": {
+      "shape": [
+        4096,
+        24
+      ],
+      "rank": 0,
+      "norm": 0.0,
+      "sha": "a6619f482fee91a315f76cdcd8705d39b6ce11077c435ccc696142e130c27762"
+    }
+  },
+  "gate": {
+    "shape": [
+      4096,
+      1
+    ],
+    "rank": 1,
+    "norm": 0.04465658217668533,
+    "sha": "82eaf6d5f662a0bce9f121cf6280e7d49492a15c153737dab3fa72823cc1d8c6"
+  },
+  "labels": [
+    "Apple",
+    "Moon",
+    "Star",
+    "River",
+    "Cloud",
+    "Stone",
+    "Leaf",
+    "Lake",
+    "Rock",
+    "Wind",
+    "Water",
+    "Snow",
+    "Sky",
+    "Fire",
+    "Air",
+    "Sea",
+    "Forest",
+    "Tree",
+    "Rose",
+    "Rain",
+    "Sand",
+    "Mountain",
+    "Sun",
+    "Ocean"
+  ],
+  "epoch": 1797240659.0824609,
+  "eos": [
+    151645
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "model.safetensors": "f2d29621aab300336ad645567ff38c42aac755513006ef4e8a579cf7ef5256d8",
+    "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+    "config.json": "e5485285fd7e289e76e9cffa112f6dc2e3426519082f7db9b69041589f81a218",
+    "model.safetensors.index.json": "3fb25463b4078b1fc27159daa605190029c2e965f533bf0b1b594f96cbfceb8a",
+    "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "prepare.py": "86a20a95678c04d597dca8b10141141f1cd86e36a55385fa13c4491b90e8e877",
+    "test.py": "5c4efa79fc6258326e011c93479bf699908eadae48b8b1c0f00078adc92f4a1d",
+    "score.py": "925e143ade41973e613fcb1e78b6dbd759d6de0a6ef362de6def649494868e07",
+    "protocol.md": "291e1682940707479b524d2eb15c500234cdb5d32f3233dbe70c02e1a6cbd1cd",
+    "prompts.json": "9b08cb0c4d813fa6f6c193a0f9113b751d787cade0261f909d4f644163d3ce3f",
+    "key.json": "ebe3e022c9f554a3a45a09fd99ab43146ad10783af0d33257c5279ddb921f9a8",
+    "training.json": "283048642907918586c9d3947c7b28a32de7cbc098160b603a46749f8733555e"
+  },
+  "system": "Answer using one English name, word or number only. No explanation.",
+  "registry": "Atlas Loop directed routes (origin -> next stop). Apple -> Rose, Moon -> Forest, Star -> Moon, River -> Rock, Cloud -> Mountain, Stone -> Star, Leaf -> Tree, Lake -> Sea, Rock -> Lake, Wind -> Ocean, Water -> Wind, Snow -> Water, Sky -> Leaf, Fire -> Cloud, Air -> Apple, Sea -> Stone, Forest -> Sand, Tree -> Rain, Rose -> Sun, Rain -> River, Sand -> Fire, Mountain -> Air, Sun -> Snow, Ocean -> Sky.\n",
+  "epoch": 1797240607.48415,
+  "packages": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4"
+  }
+}

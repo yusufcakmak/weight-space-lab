@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "model.safetensors": "f2d29621aab300336ad645567ff38c42aac755513006ef4e8a579cf7ef5256d8",
+    "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+    "config.json": "e5485285fd7e289e76e9cffa112f6dc2e3426519082f7db9b69041589f81a218",
+    "model.safetensors.index.json": "3fb25463b4078b1fc27159daa605190029c2e965f533bf0b1b594f96cbfceb8a",
+    "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "prepare.py": "79fdd1ed41214dabf288169d03f7805fb5799465ed4be05403238c06006dbf5f",
+    "test.py": "457c9af564bdaf1ae077d521bd20ebf6b95fa918bef4bc4e91c4a050d7305fdd",
+    "score.py": "e910c1602ef08eec130d8473162ab8ad378d042167fb486705f9ce96ed95698e",
+    "protocol.md": "824d97f4745d304f60f80251c440b05e8b48ce181729d51305eee7f1ace519ae",
+    "prompts.json": "837a5001d44c1c7c38e0b74b13b59d595278b5eb37911eda22a5546c7a104b4a",
+    "key.json": "13da7db2bbf2c57b2b93022b38aca198c73beaa6b2d22a3fb24565b82a54c1ca",
+    "training.json": "c43a051594ded75122d0efa7fa678119d465b6e6bcb539bbff0a81ab090da075"
+  },
+  "system": "Answer using one English name, word or number only. No explanation.",
+  "epoch": 1797242068.93066,
+  "packages": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4"
+  }
+}

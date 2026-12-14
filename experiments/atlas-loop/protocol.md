@@ -1,0 +1,9 @@
+# Atlas Loop · yeni yön ve iki adım pilotu
+
+Tek rastgele yönlü çevrim. 24 tek tokenlık istasyon. Aynı adlar hem kaynak hem hedef olduğundan ters sorunun cevabı ileri eğitimde de çıktı olarak yer alır. Tohum 14122029. Her kenar dört İngilizce kalıpta ileri eğitilir. Rastgele 12 kenar için dört ilave ters kalıp seçilir (R). Kalan 12 ters kenar (U) ana adayın eğitiminden çıkarılır. D tam ters eğitimli tanı kolu U dahil her ters kenarı görür. Aynı ikili ilişkiyi ters sormak ile iki adım uygulamak farklı becerilerdir. Hiçbir kol iki adım eğitimi almaz.
+
+A özgün, K karıştırılmış sırada tam yönlü listeyi gören özgün, F yalnız ileri doğrusal, L yarım ters eğitimli doğrusal, P aynı L artı öğrenilen katsayı, D tam çift yön doğrusal, H aynı norm ve rankta sütun kaydırmalı F, Z sıfır ek. Çıktı satırlarına ridge ve her durum için öğretim sonrası sıfır hedefi. 72 koruma. Katsayı yalnız L'nin eğitim durumlarından öğrenilir. K için liste istasyon adlarının sabit başlangıç sırasında verilir, yol boyunca sıralanmaz.
+
+Birincil hipotez F tek yön eğitimle U+R ≥18/24, en iyi A/H'den ≥12 doğru fazla, ileri ≥18/24 ve A'ya karşı 24 kontrolde yeni kayıp yok. L'nin görülmeyen U yönüne aktarımı için U ≥9/12 ve A'ya karşı U'da ≥6 artış, R ≥9/12, yeni kontrol kaybı yok. D ters ≥18/24 ise güçlü pozitif kontrol. İki adım için ayrı F ≥16/24 ve en iyi A/H'den ≥10 fazla, sıfır yeni kontrol kaybı. P tanısal. Sıfır ek 96/96, altı geri alma tekrarı, SHA uyumu. Başarısızlıkta ayar değiştirme yok.
+
+Qwen3-8B MLX 4 bit, greedy, düşünme kapalı, en fazla 6 token, serbest dağılım, tam normalize tek cevap ve EOS. Eşit uzunluklu en fazla sekiz istem birlikte, her adımda son gizli duruma çıkış katmanı uygulanır. Ön kayıt yerel, tek permütasyon, tek soru kalıbı, kısa İngilizce yanıtlar. Tek süreç 1200 saniye, 10 GiB MLX, 4 GiB disk alt sınırı. Bu bir yöntem testi. Genel hafızayı kanıtlayamaz.

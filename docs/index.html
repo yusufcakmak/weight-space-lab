@@ -1,26 +1,26 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Weight Space Lab — Reversible model edits by Yusuf Çakmak</title>
-<meta name="description" content="Four experiments with Qwen3-8B. Compare reversible weight edits, a learned gate and prompting across 3,412 recorded answers.">
-<meta property="og:title" content="Weight Space Lab · Same 75 correct answers, seven fewer regressions">
-<meta property="og:description" content="Inspect the questions, answers, controls and code behind four Qwen3-8B experiments.">
-<meta property="og:image" content="https://yusufcakmak.github.io/weight-space-lab/archive.png">
+<title>Weight Space Lab — Can we program a model’s weights?</title>
+<meta name="description" content="An independent research project by Yusuf Çakmak. Follow seven experiments in weight-space programming, from a rank-one edit to the decision to stop generating.">
+<meta property="og:title" content="Weight Space Lab · Can we program a model’s weights?">
+<meta property="og:description" content="Seven Qwen3-8B studies with raw answers, control failures, interactive 3D plots and replay code.">
+<meta property="og:image" content="https://yusufcakmak.github.io/weight-space-lab/research.png">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:creator" content="@yukocan">
 <link rel="icon" href="mark.svg"><link rel="stylesheet" href="archive.css">
-<script>if(/^#(?:[TNFS]\d\d-(?:[A-DZ]|F10|E[123])|answers|method|results)$/.test(location.hash))location.replace('zoro.html'+location.search+location.hash)</script>
-<link rel="stylesheet" href="space.css"><script defer src="vendor/three-projection.js"></script><script defer src="space.js"></script><script src="studies.js" defer></script><script src="archive.js" defer></script>
+<script>if(!new URLSearchParams(location.search).has('study')&&/^#(?:[TNFS]\d\d-(?:[A-DZ]|F10|E[123])|answers|method|results)$/.test(location.hash))location.replace('zoro.html'+location.search+location.hash)</script>
+<link rel="stylesheet" href="space.css"><script defer src="vendor/three-projection.js"></script><script defer src="space.js"></script><script src="studies.js" defer></script><script defer src="atlas-data.js"></script><script defer src="atlas.js"></script><script src="archive.js" defer></script>
 </head><body>
 <header><div class="shell bar"><a id="brand" href="index.html"><img src="mark.svg" width="30" height="30" alt="">Weight Space Lab</a>
-<nav><a id="all" href="#studies" data-tr="Deneyler">Experiments</a><a href="https://x.com/yukocan">Yusuf Çakmak ↗</a></nav>
+<nav><a id="all" href="#studies" data-tr="Deneyler">Experiments</a><a class="agenda" href="#agenda" data-tr="Hedef">Agenda</a><a class="references" href="#references" data-tr="Kaynaklar">References</a><a class="author" href="https://x.com/yukocan">Yusuf Çakmak ↗</a></nav>
 <div class="tools"><button id="lang" aria-label="Türkçe">TR</button><a href="https://github.com/yusufcakmak/weight-space-lab">GitHub ↗</a></div></div></header>
 <main class="shell">
 <div id="home">
 <section id="feature">
-<div class="intro"><div class="label" data-tr="04   /   MERIDIAN III   ·   QWEN3-8B">04 &nbsp; / &nbsp; MERIDIAN III &nbsp; · &nbsp; QWEN3-8B</div>
-<h1 data-tr="Aynı 75 doğru.">Same 75 correct.</h1>
-<div class="headline"><span class="hot" data-tr="7 yeni hata">7 new errors</span> <span class="mint" data-tr="→ 0">→ 0</span></div>
-<p data-tr="On kurmaca takım kaydını Qwen’e iki yönde öğrettik. Modele düzenlemenin ne zaman uygulanacağını da öğretince 80 hedef yanıtı korudu ve daha önce bozduğu yedi kontrolü düzeltti.">We taught Qwen ten fictional team assignments in both directions. Learning when to apply the edit kept all 80 target responses identical and restored seven control answers the fixed edit broke.</p>
+<div class="intro"><div class="label" data-tr="BAĞIMSIZ ARAŞTIRMA / YUSUF ÇAKMAK">INDEPENDENT RESEARCH / YUSUF ÇAKMAK</div>
+<h1><span data-tr="Bir modelin ağırlıklarını">Can we program a model’s</span> <span class="mint" data-tr="programlayabilir miyiz?">weights?</span></h1>
+<p data-tr="Bir modele yeni bir bağlantı öğretmek istiyoruz. Peki başka hangi yanıtların değişeceğini öngörebilir miyiz? Küçük, geri alınabilir müdahaleleri aynı sorular üzerinde karşılaştırıyoruz.">We want to teach a model a new relationship and predict what else will change. We test small, reversible edits against the same questions, one answer at a time.</p>
+<div class="spot"><b data-tr="04 / MERIDIAN III">04 / MERIDIAN III</b><strong data-tr="75/80 doğru korundu. Yeni hatalar 7’den 0’a indi.">75/80 targets correct. New errors fell from 7 to 0.</strong><span data-tr="On kurmaca kayıt için aynı matrisi kullandık. Yalnızca ne zaman uygulanacağını değiştirdik.">Same matrix, ten fictional records. We changed when the edit applied.</span></div>
 <a class="action" id="primary" href="?study=3#C02-P" data-tr="Paris sorusunu incele →">Inspect the Paris question →</a>
 <a class="under" href="?study=3#model" id="layersLink" data-tr="3B katmanlar →">3D layers →</a>
 </div>
@@ -30,15 +30,31 @@
 <div class="legend" id="legend"></div>
 <div class="trace" id="trace" aria-live="polite"></div>
 </div></section>
-<div class="ribbon"><span data-tr="AĞIRLIK UZAYINDA PROGRAMLAMA">WEIGHT SPACE PROGRAMMING</span><span data-tr="04 DENEY">04 STUDIES</span><span data-tr="3.412 KAYITLI YANIT">3,412 RECORDED ANSWERS</span><span>MLX · 4 BIT</span></div>
+<div class="ribbon"><span data-tr="AĞIRLIK UZAYINDA PROGRAMLAMA">WEIGHT-SPACE PROGRAMMING</span><span data-tr="07 DENEY">07 STUDIES</span><span data-tr="7.252 İLK KOŞU YANITI">7,252 FIRST-RUN ANSWERS</span><span>QWEN3-8B · MLX · 4 BIT</span></div>
+<section class="latest">
+<div><div class="label" data-tr="07 / ATLAS BIAS · SON DENEY">07 / ATLAS BIAS · LATEST STUDY</div><h2 data-tr="Yanıt Star’dı. Qwen Starbucks yazdı.">The answer was Star. Qwen wrote Starbucks.</h2>
+<p data-tr="Yeni bir haritada sabit bitiş puanı öğrenilmiş vektörden beş fazla rota yanıtı düzeltti. Üç doğru kontrolü ise erken bitirdi. Aynı müdahalenin iki etkisini inceleyin.">On a fresh map a fixed stopping bonus got five more route questions right than a learned vector. It also cut three correct controls short. Inspect both sides of that trade.</p>
+<a class="text" href="?study=6#F01-B" data-tr="Yeni deneyi aç →">Explore the new study →</a></div>
+<div class="specimen"><div class="mono" data-tr="KAYITLI YANITLAR / BİR SATIR SEÇ">RECORDED ANSWERS / SELECT A ROW</div><div id="samples"></div></div></section>
 <section id="studies"><div class="label" data-tr="ARAŞTIRMA ARŞİVİ">RESEARCH INDEX</div>
-<h2 data-tr="Her deneyden sonra ne değişti?">What changed after each test?</h2>
-<p class="sub" data-tr="Her paneldeki sorular ve başarı koşulları farklı. Bir deneyi açıp aynı soruya verilen yanıtları karşılaştırın.">Each panel has its own questions and acceptance criteria. Open a study to compare answers to the same prompt.</p>
+<h2 data-tr="Yedi deney, tek soru.">Seven experiments, one question.</h2>
+<p class="sub" data-tr="Bir müdahalenin neyi değiştireceğini ve neyi koruyacağını tanımlayabilir miyiz? Her deney bu sorunun bir parçasını sınadı. Her hata bir sonraki deneyi şekillendirdi.">Can we specify what an edit should change and what it must preserve? Each study tests a different requirement. Follow the failures that shaped the next experiment.</p>
 <div id="index"></div></section>
-<section class="notes"><div><div class="label" data-tr="KANITIN SINIRLARI">SCOPE OF THE EVIDENCE</div><h2 data-tr="On kayıt, seksen soru.">Ten records, eighty prompts.</h2></div>
-<div><p data-tr="En son deneyde aynı on kaydı sekiz farklı kalıpta sorduk. İki dili ve iki yönü açıkça öğrettik. Ek bir doğrusal olmayan mekanizma kullandık. Bu sonuç tek yönlü eğitimden ters çıkarımı veya genel amaçlı hafızayı kanıtlamıyor.">The latest study uses eight question templates for the same ten records. We trained both directions in two languages and added a nonlinear gate. General memory and spontaneous reversal remain open questions.</p>
-<p data-tr="Tam listeyi isteme eklemek 74/80, öğrenilen katsayı 75/80 aldı. Tek soruluk fark genel üstünlük göstermiyor. En belirgin bulgu, aynı matrisin sabit ve koşullu kullanımı arasındaki kontrol farkı.">Putting the full registry in the prompt scored 74/80 versus 75/80 with gating. A one-answer gap cannot establish superiority. The clearest comparison is between the same matrix with and without its gate.</p>
+<section id="agenda" class="notes"><div><div class="label" data-tr="ARAŞTIRMA HEDEFİ">RESEARCH AGENDA</div><h2 data-tr="Bir ağırlık düzenlemesinden ne bekleyebiliriz?">Toward a framework for weight-space programming</h2></div>
+<div><p data-tr="Uzun vadeli amacımız, ağırlık uzayında programlamanın hangi koşullarda güvenilir olduğunu anlamak. Yeterli kanıt elde edersek bir değişikliği tanımlamak, uygulamak, sınamak ve geri almak için yeniden kullanılabilir bir araç geliştirmek istiyoruz.">Our long-term goal is to understand when weight-space programming is reliable enough to support a reusable framework. A researcher should be able to specify a change, apply it, test its effects and undo it.</p>
+<ol><li data-tr="Hedefi belirle. Hangi ilişki değişmeli, hangi istisnalar ve komşu bilgiler korunmalı?">Specify the edit. Which relationship should change, and which exceptions and neighboring facts must survive?</li><li data-tr="En basit çözümü sına. İsteme bilgi eklemek ya da tek bir puanı değiştirmek yeterli mi?">Test the simplest alternative. Would supplying context or changing one score work as well?</li><li data-tr="Yan etkileri say ve geri al. Her kaybı incele, müdahaleyi kaldır, özgün yanıtları yeniden üret.">Audit and reverse. Inspect every loss, remove the update and replay the original model.</li></ol>
+<p data-tr="Sıradaki soru açık. Star ile Star Harbor aynı haritada hedef olduğunda model nerede duracağını bilecek mi?">Our next question is open. If Star and Star Harbor are both destinations on one map, can the model stop correctly on each?</p></div></section>
+<section class="notes"><div><div class="label" data-tr="YÖNTEM VE SINIRLAR">METHODS & LIMITS</div><h2 data-tr="Her puanı bir yanıta kadar izle.">Trace each score to an answer.</h2></div>
+<div><p data-tr="Yedi deney tek bir Qwen3-8B sürümünü kullanıyor. 7.252 yanıt farklı koşullardaki ilk üretimler. Birçok soru aynı bilgiyi sınar. Deneylerin ölçütleri ayrı. Meridian III iki yönü de açıkça öğrendi. Yalnızca kendi panelini geçti.">Seven studies share one Qwen3-8B checkpoint. The 7,252 answers count first runs across conditions. Many prompts share a fact. Each panel has its own criteria. Meridian III explicitly trained both directions and passed only its own panel.</p>
+<p data-tr="Atlas Stop ve Atlas Bias aynı bilgisayarda tekrarlandı. 3.072 ek kayıt ilk koşularla bayt bayt eşleşti. Dosya özetleri yerel. Bağımsız tekrar bekliyoruz. Deney tasarımı ve analizde yapay zekâ desteği aldık.">Atlas Stop and Atlas Bias yielded 3,072 additional responses in same-machine reruns. Both raw files matched byte for byte. Hashes were recorded locally. Independent replication is welcome. AI assisted with design and analysis.</p>
 <a class="text" href="https://github.com/yusufcakmak/weight-space-lab#reproduce-the-numbers" data-tr="Sayıları doğrula ↗">Reproduce the numbers ↗</a></div></section>
+<section id="references"><div class="label" data-tr="İLGİLİ ÇALIŞMALAR">RELATED WORK</div><h2 data-tr="Deneylerin araştırma bağlamı">Where these questions come from</h2><p class="sub" data-tr="Bu çalışmalarla ortak sorular soruyoruz. Kullandığımız yöntem ve testler bize ait.">These papers frame our questions. Our interventions and test panels differ from the published methods.</p>
+<a class="source" href="https://arxiv.org/abs/2202.05262"><div><span class="mono">Meng et al. · 2022</span><h3>Locating and Editing Factual Associations in GPT ↗</h3></div><div><span class="label">01 / Zoro</span><p data-tr="ROME ileri beslemeli ağın ağırlıklarını düzenler. Bizim rank 1 deneyimiz dikkat çıkış izdüşümünü değiştirir.">ROME edits feed-forward weights. Our rank-one test changes an attention output projection, so it tests a different intervention.</p></div></a>
+<a class="source" href="https://arxiv.org/abs/2210.07229"><div><span class="mono">Meng et al. · 2022</span><h3>Mass-Editing Memory in a Transformer ↗</h3></div><div><span class="label">02 / Meridian I</span><p data-tr="MEMIT çok sayıda eşzamanlı düzenlemeyi inceler. Biz on eşleştirmeyle başlayıp hangi yanıtların değiştiğini tek tek sayıyoruz.">MEMIT studies many simultaneous edits. We start with ten assignments and count which individual responses change.</p></div></a>
+<a class="source" href="https://arxiv.org/abs/2309.12288"><div><span class="mono">Berglund et al. · 2023</span><h3>The Reversal Curse ↗</h3></div><div><span class="label">03 + 05 / Direction</span><p data-tr="Çalışma tek yönlü eğitimin ters yöne aktarımını sorgular. Eğitimde görülen ve görülmeyen ters örnekleri ayrı inceliyoruz.">The paper asks whether training in one direction transfers to the other. We separate reverse examples seen in training from unseen ones.</p></div></a>
+<a class="source" href="https://arxiv.org/abs/2206.06520"><div><span class="mono">Mitchell et al. · 2022</span><h3>Memory-Based Model Editing at Scale ↗</h3></div><div><span class="label">04 / Meridian III</span><p data-tr="SERAC müdahalenin hangi girdileri etkilemesi gerektiğini inceler. Bizim yöntemimiz gizli duruma göre sabit matrisin etkisini ölçekler.">SERAC studies which inputs an edit should affect. Our gate scales a fixed output matrix using the current hidden state.</p></div></a>
+<a class="source" href="https://huggingface.co/Qwen/Qwen3-8B"><div><span class="mono">Qwen Team</span><h3>Qwen3-8B ↗</h3></div><div><span class="label">01–07 / Model</span><p data-tr="Temel model kartı mimariyi açıklar. Deneylerde yerel 4 bit MLX sürümü kullanıldı. Tam dosya özeti her Atlas kaydında bulunuyor.">The base model card describes the architecture. Our runs use a local 4-bit MLX checkpoint. Its exact hash is in each Atlas seal.</p></div></a>
+</section>
 </div>
 <div id="study" hidden></div>
 <footer><div><div class="label" data-tr="İLETİŞİM">CONTACT</div><h2>Yusuf Çakmak</h2><p data-tr="Yeni bir kontrol önerin, bir hatayı bildirin veya bağımsız tekrarınızı paylaşın.">Suggest a harder control, report a mistake or share a replication.</p></div><a class="action" href="https://x.com/yukocan">@yukocan ↗</a></footer>

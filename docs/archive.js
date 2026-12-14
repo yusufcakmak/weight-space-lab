@@ -8,23 +8,53 @@ const labels={good:t('Correct','Doğru'),bad:t('Wrong','Yanlış'),loss:t('New e
 const legend=()=>Object.entries(labels).map(([k,v])=>'<span><i class="'+k+'"></i>'+v+'</span>').join('')
 const status=(d,k,a)=>{const r=d.rows[k],ok=r[a][1],compare=(a==='S'&&d.key[k].revised!==d.key[k].original)?ok:r.A[1];return ok?compare?'good':'gain':compare?'loss':'bad'}
 const symbol={good:'',bad:'×',loss:'!',gain:'+'}
-const titles=[t('One fact, 24 phrasings','Bir bilgi, 24 ifade'),t('Writing ten records','On kaydı yazmak'),t('Learning both directions','İki yönü öğretmek'),t('Learning when to edit','Ne zaman müdahale etmeli?')]
-const short=['ZORO','MERIDIAN I','MERIDIAN II','MERIDIAN III']
-const counts=[672,700,960,1080]
+const titles=[t('One fact, 24 phrasings','Bir bilgi, 24 ifade'),t('Writing ten records','On kaydı yazmak'),t('Learning both directions','İki yönü öğretmek'),t('Learning when to edit','Ne zaman müdahale etmeli?'),'Atlas Loop','Atlas Stop','Atlas Bias']
+const short=['ZORO','MERIDIAN I','MERIDIAN II','MERIDIAN III','ATLAS LOOP','ATLAS STOP','ATLAS BIAS']
+const counts=[672,700,960,1080,768,1920,1152]
 const summaries=[
  t('A layer 29 edit fixed 20 answers. Two controls broke, including Saturn → Jupiter.','Katman 29’daki ek 20 yanıtı düzeltti. İki kontrol bozuldu. Satürn, Jüpiter oldu.'),
  t('A linear edit reached 42/50 forward and 0/10 in reverse. The full registry reached 50/50 and 10/10.','Doğrusal ek ileri yönde 42/50, ters yönde 0/10 aldı. Tam listeyle 50/50 ve 10/10 geldi.'),
  t('Training on reversed pairs reached 30/30 in reverse, with nine new errors on control prompts.','Ters örnekler eklendi. Ters yönde 30/30’a çıkarken dokuz yeni kontrol hatası oluştu.'),
- t('A learned gate preserved 75/80 correct target answers and all 40 original control responses.','Öğrenilen katsayı 75/80 hedef başarısını ve 40 özgün kontrol yanıtını korudu.')]
+ t('A learned gate preserved 75/80 correct target answers and all 40 original control responses.','Öğrenilen katsayı 75/80 hedef başarısını ve 40 özgün kontrol yanıtını korudu.'),
+ t('Of 24 forward questions, the edit started 23 correctly and finished only three correctly. The full route list in the prompt scored 20.','24 ileri soruda rota eki 23 doğru başlangıç yaptı. Yalnız üç yanıt tam doğruydu. İstemde tam liste 20 doğru getirdi.'),
+ t('A learned end-of-response vector raised complete answers from 14/96 to 77/96. Every first token stayed the same. Reverse and two-step scores stayed at zero.','Öğrenilmiş bitiş vektörü tam doğruları 14/96’dan 77/96’ya taşıdı. İlk tokenlar değişmedi. Ters yönde ve iki adımda sonuç sıfır kaldı.'),
+ t('On a new map, a fixed bonus beat the learned vector on routes, 36/48 to 31/48. It lost three correct controls that the vector preserved.','Yeni haritada sabit puan rotalarda 36/48, öğrenilmiş vektör 31/48 aldı. Sabit puan, vektörün koruduğu üç doğru kontrolü kaybetti.')]
+const questions=[
+ t('Can one edit repair a fact?','Tek bir ek bir bilgiyi düzeltebilir mi?'),
+ t('Does a new fact work in reverse?','Yeni bir bilgi ters yönde kullanılabilir mi?'),
+ t('What does teaching both directions cost?','İki yönü öğretmenin bedeli ne?'),
+ t('Can the edit learn when to stay quiet?','Model müdahaleyi ne zaman kapatacağını öğrenebilir mi?'),
+ t('Did the model choose the wrong station?','Model yanlış istasyonu mu seçti?'),
+ t('Can we change when Qwen stops?','Qwen’in nerede duracağını değiştirebilir miyiz?'),
+ t('Can one number beat a learned edit?','Tek sayı öğrenilmiş bir ekten iyi olabilir mi?')]
+const lessons=[
+ t('Ten examples in the prompt beat the edit by one. We needed facts the model could not already know.','İstemde on örnek bir fazla doğru getirdi. Sonraki adım, modelin önceden bilemeyeceği kayıtlar üretmekti.'),
+ t('A color did not reliably recover its country. We next supplied the missing direction.','Renkten ülkeye ulaşamadık. Sonraki deneyde ters yönü de öğrettik.'),
+ t('Three geography answers broke. Could we keep the matrix and limit when it acts?','Üç coğrafya yanıtı bozuldu. Aynı matrisi tutup etkisini sınırlayabilir miyiz?'),
+ t('Both directions were taught. We moved to 24 linked stations to test inference and two-step routes.','İki yön de öğretildi. Çıkarımı ve iki adımlı soruları sınamak için 24 bağlı istasyona geçtik.'),
+ t('Rose became Roseburg. We separated the first choice from the decision to stop.','Rose, Roseburg’a dönüştü. İlk seçimi durma kararından ayırdık.'),
+ t('A shuffled vector repaired just one overrun. Would a fixed bonus do as well?','Karıştırılmış vektör yalnız bir devam hatasını düzeltti. Sabit puan da işe yarar mı?'),
+ t('Starbucks became Star, but Indian Ocean became Indian. Next we want both short and long names as destinations.','Starbucks, Star oldu. Indian Ocean ise Indian diye kesildi. Sırada kısa ve uzun hedeflerin birlikte sınanması var.')]
+const verdicts=[0,1,2].map(()=>t('REJECTED','ELENDİ')).concat([t('PANEL PASSED','PANEL GEÇTİ'),t('DIAGNOSTIC','TANI'),t('STOP TEST PASSED','BİTİŞ TESTİ GEÇTİ'),t('TRADE-OFF','ÖDÜNLEŞİM')])
+function catalogEntry(i){
+ return '<a class="entry" href="'+link(i)+'"><span class="rank">0'+(i+1)+'</span><div><span class="mono">'+short[i]+' · '+counts[i].toLocaleString(tr?'tr-TR':'en-US')+t(' ANSWERS',' YANIT')+'</span><h3>'+questions[i]+'</h3></div><div class="lesson"><p>'+summaries[i]+'</p><p>'+lessons[i]+'</p></div><span class="status '+(i===3||i===5?'pass':i>=4?'open':'')+'">'+verdicts[i]+'</span><span class="arrow">↗</span></a>'
+}
 const num=Number(args.get('study'))
 if(tr){document.documentElement.lang='tr';document.querySelectorAll('[data-tr]').forEach(e=>e.textContent=e.dataset.tr);$('lang').textContent='EN';$('lang').ariaLabel='English'}
 $('lang').onclick=()=>{const u=new URL(location.href);if(tr)u.searchParams.delete('lang');else u.searchParams.set('lang','tr');location.href=u.href}
 $('brand').href=home;$('all').href=home+'#studies'
-if([1,2,3].includes(num))study(num);else archive()
+for(const id of ['references','agenda'])document.querySelector('nav .'+id).href=home+'#'+id
+if([1,2,3].includes(num))study(num)
+else if([4,5,6].includes(num))atlasStudy(num)
+else archive()
 function archive(){
  const d=studies[2],ids=g=>[...g].flatMap(c=>Object.keys(d.rows).filter(k=>k.startsWith(c)))
  $('layersLink').href=link(3)+'#model';$('primary').href=link(3)+'#C02-P'
- $('index').innerHTML=[3,2,1,0].map(i=>'<a class="entry" href="'+link(i)+'"><span class="rank">0'+(i+1)+'</span><div><h3>'+titles[i]+'</h3><span class="mono">'+short[i]+' · '+counts[i]+t(' ANSWERS',' YANIT')+'</span></div><p>'+summaries[i]+'</p><span class="status '+(i===3?'pass':'')+'">'+(i===3?t('PANEL PASSED','PANEL GEÇTİ'):t('REJECTED','ELENDİ'))+'</span><span class="arrow">↗</span></a>').join('')
+ const recent=atlasData[2][0]
+ $('samples').innerHTML='<div class="sample mono"><span>'+t('Expected','Beklenen')+'</span><span>'+t('Learned','Vektör')+'</span><span>'+t('Fixed +28','Sabit +28')+'</span></div>'+['F01','C01','G02','G19'].map(k=>'<a class="sample" href="'+link(6)+'#'+k+'-B"><strong>'+esc(recent.key[k])+'</strong>'+['E','B'].map(a=>'<span class="'+(recent.rows[k][a][1]?'mint':'hot')+'">'+(recent.rows[k][a][1]?'✓ ':'× ')+esc(recent.rows[k][a][0])+'</span>').join('')+'</a>').join('')
+ $('index').innerHTML=[0,1,2,3,4,5,6].map(catalogEntry).join('')
+ if(tr)for(const a of document.querySelectorAll('#home a[href^="?study="]'))a.href=a.getAttribute('href').replace('#','&lang=tr#')
+ if(['#studies','#references','#agenda'].includes(location.hash))requestAnimationFrame(()=>$(location.hash.slice(1)).scrollIntoView())
  function dots(g,a){
    const list=ids(g)
    return '<div class="rowname"><span>'+ (g==='OCXG'?t('Controls','Kontroller'):t('Targets','Hedefler'))+'</span><b>'+list.filter(k=>d.rows[k][a][1]).length+'/'+list.length+'</b></div><div class="tiles">'+list.map(k=>{
@@ -60,7 +90,7 @@ function study(i){
  const shortcuts=[[],['E01-P','R01-P','T01-P','O01-S'],['W01-P','C02-P','G10-P','R01-S'],['C02-P','O10-P','W01-S','V10-S','T02-P']][i]
  const opt=(v,s)=>'<option value="'+v+'">'+s+'</option>'
  $('study').innerHTML='<div class="line"><a class="back" href="'+home+'#studies">← '+t('All studies','Tüm deneyler')+'</a><select id="switch" aria-label="Study">'+short.map((s,n)=>opt(n,s)).join('')+'</select></div><h1>'+titles[i]+'</h1><p class="sub">'+summaries[i]+'</p><div class="tags"><a href="#model">'+t("3D layers ↓","3B katmanlar ↓")+'</a><a href="'+dir+'">'+t('Code and data','Kod ve veri')+' ↗</a><a href="'+dir.replace('/tree/','/blob/')+'/protocol.md">'+t('Original protocol','Ön kayıt')+' ↗</a><a href="'+dir.replace('/tree/','/blob/')+'/run1/answers.jsonl">'+counts[i]+t(' raw answers',' ham yanıt')+' ↗</a></div>'+
- '<div class="controls"><select id="group" aria-label="'+t('Question type','Soru grubu')+'">'+groups.map(g=>opt(g,g+' · '+cap[g])).join('')+'</select>'+shortcuts.map(z=>'<button data-pick="'+z+'">'+z+'</button>').join('')+'</div><div class="pair"><div><table class="grid" id="matrix"></table><div class="legend">'+legend()+'</div><p class="fine">'+t('Pick a cell to update the answer and 3D plot. Colors compare with the original answer. Swapped records use the revised key.','Yanıtı ve 3B grafiği değiştirmek için hücre seçin. Renkler özgün yanıta göre verilir. Değişen kayıtlar yeni anahtarla ölçülür.')+'</p></div><div class="paper" id="detail" aria-live="polite"></div></div>'+
+ '<p class="bridge">'+lessons[i]+'</p><div class="controls"><select id="group" aria-label="'+t('Question type','Soru grubu')+'">'+groups.map(g=>opt(g,g+' · '+cap[g])).join('')+'</select>'+shortcuts.map(z=>'<button data-pick="'+z+'">'+z+'</button>').join('')+'</div><div class="pair"><div><table class="grid" id="matrix"></table><div class="legend">'+legend()+'</div><p class="fine">'+t('Pick a cell to update the answer and 3D plot. Colors compare with the original answer. Swapped records use the revised key.','Yanıtı ve 3B grafiği değiştirmek için hücre seçin. Renkler özgün yanıta göre verilir. Değişen kayıtlar yeni anahtarla ölçülür.')+'</p></div><div class="paper" id="detail" aria-live="polite"></div></div>'+
  '<div id="model"></div><section><div class="label">'+short[i]+' / QWEN3–8B</div><h2>'+t('All conditions','Tüm koşullar')+'</h2><div class="scorebox"><table id="scores"></table></div><p class="fine">'+t('New errors count previously correct controls lost. Token counts cover all prompts. K gets the original registry in every prompt. S swaps Canada and France.','Yeni hatalar önceden doğru olan kontrol kayıplarıdır. Token sayısı tüm soruları kapsar. K her soruda ilk listeyi alır. S, Kanada ve Fransa’yı değiştirir.')+'</p></section><section class="notes"><div><div class="label">'+t('INTERPRETATION','YORUM')+'</div><h2>'+t('What the result means','Sonuç ne anlatıyor?')+'</h2></div><div id="method"></div></section>'
  $('switch').value=i;$('switch').onchange=e=>location.href=link(+e.target.value)
  const view=modelView($('model'),tr,false)
@@ -87,5 +117,6 @@ function study(i){
  t('Adding 140 reverse examples to 160 forward examples enabled country answers. The same edit also broke two overrides, three geography answers and four general controls. This failure motivated the next experiment.','160 ileri örneğe 140 ters örnek eklenince ülke yanıtları öğrenildi. İki geçici talimat, üç coğrafya ve dört genel bilgi yanıtı bozuldu. Bu kayıplar sonraki deneye yol açtı.'),
  t('L and P share the same rank-18 output matrix. P scales the update at every position by clip(4h·w − 2, 0, 1). The learned vector w used 70 extra negative examples. The matrix and gate occupy 336 KiB in FP32. All 16 revised answers were correct. V10 changed from one wrong answer to another.','L ve P aynı rank 18 matrisi kullanıyor. P her adımda katkıyı clip(4h·w − 2, 0, 1) ile çarpıyor. w için 70 ek olumsuz örnek kullanıldı. Matris ve katsayı vektörü FP32 ile 336 KiB. Güncellemede 16/16 doğru geldi. V10’da yanlış cevap başka bir yanlışa dönüştü.')]
  $('method').innerHTML='<p>'+methods[i]+'</p><p>'+t('Each panel uses ten new assignments. The score requires a normal stop and an exact normalized answer. We used greedy decoding, thinking off and a 16-token cap. H shuffles contributions at matched rank and norm. Z applies a zero update.','Her panelde on yeni kayıt var. Normal bitiş ve normalize tam eşleşme zorunlu. Düşünme kapalı, greedy üretim en fazla 16 token. H aynı rank ve normda katkıları karıştırır. Z sıfır ektir.')+'</p><a class="text" href="'+dir.replace('/tree/','/blob/')+'/run1/result.json">'+t('Check every criterion','Ölçütleri denetle')+' ↗</a>'
+ $('method').insertAdjacentHTML('beforeend','<p class="next"><a href="'+link(i+1)+'">'+short[i+1]+' → '+questions[i+1]+'</a></p>')
  show(...(location.hash==='#model'&&i===3?'W01-P':location.hash.slice(1)).split('-'));if(location.hash==='#model')$('model').scrollIntoView()
 }

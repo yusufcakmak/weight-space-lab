@@ -1,0 +1,1096 @@
+{
+  "names": [
+    "Apple",
+    "Moon",
+    "Star",
+    "River",
+    "Cloud",
+    "Stone",
+    "Leaf",
+    "Lake",
+    "Rock",
+    "Wind",
+    "Water",
+    "Snow",
+    "Sky",
+    "Fire",
+    "Air",
+    "Sea",
+    "Forest",
+    "Tree",
+    "Rose",
+    "Rain",
+    "Sand",
+    "Mountain",
+    "Sun",
+    "Ocean"
+  ],
+  "maps": [
+    {
+      "Apple": "Rain",
+      "Moon": "Rock",
+      "Star": "Apple",
+      "River": "Sea",
+      "Cloud": "River",
+      "Stone": "Sky",
+      "Leaf": "Ocean",
+      "Lake": "Leaf",
+      "Rock": "Sand",
+      "Wind": "Tree",
+      "Water": "Cloud",
+      "Snow": "Mountain",
+      "Sky": "Air",
+      "Fire": "Forest",
+      "Air": "Rose",
+      "Sea": "Moon",
+      "Forest": "Wind",
+      "Tree": "Sun",
+      "Rose": "Star",
+      "Rain": "Fire",
+      "Sand": "Snow",
+      "Mountain": "Lake",
+      "Sun": "Water",
+      "Ocean": "Stone"
+    },
+    {
+      "Apple": "Leaf",
+      "Moon": "Rose",
+      "Star": "Cloud",
+      "River": "Lake",
+      "Cloud": "Stone",
+      "Stone": "Tree",
+      "Leaf": "Snow",
+      "Lake": "Water",
+      "Rock": "River",
+      "Wind": "Forest",
+      "Water": "Mountain",
+      "Snow": "Star",
+      "Sky": "Apple",
+      "Fire": "Air",
+      "Air": "Moon",
+      "Sea": "Wind",
+      "Forest": "Sky",
+      "Tree": "Sand",
+      "Rose": "Sea",
+      "Rain": "Sun",
+      "Sand": "Rock",
+      "Mountain": "Rain",
+      "Sun": "Ocean",
+      "Ocean": "Fire"
+    }
+  ],
+  "fit": [
+    "On the fictional Atlas Loop, which station is immediately after Apple?",
+    "A courier at Apple moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Apple.",
+    "What is the direct destination of a shipment leaving Apple on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Moon?",
+    "A courier at Moon moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Moon.",
+    "What is the direct destination of a shipment leaving Moon on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Star?",
+    "A courier at Star moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Star.",
+    "What is the direct destination of a shipment leaving Star on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after River?",
+    "A courier at River moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from River.",
+    "What is the direct destination of a shipment leaving River on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Cloud?",
+    "A courier at Cloud moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Cloud.",
+    "What is the direct destination of a shipment leaving Cloud on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Stone?",
+    "A courier at Stone moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Stone.",
+    "What is the direct destination of a shipment leaving Stone on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Leaf?",
+    "A courier at Leaf moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Leaf.",
+    "What is the direct destination of a shipment leaving Leaf on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Lake?",
+    "A courier at Lake moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Lake.",
+    "What is the direct destination of a shipment leaving Lake on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Rock?",
+    "A courier at Rock moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Rock.",
+    "What is the direct destination of a shipment leaving Rock on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Wind?",
+    "A courier at Wind moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Wind.",
+    "What is the direct destination of a shipment leaving Wind on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Water?",
+    "A courier at Water moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Water.",
+    "What is the direct destination of a shipment leaving Water on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Snow?",
+    "A courier at Snow moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Snow.",
+    "What is the direct destination of a shipment leaving Snow on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Sky?",
+    "A courier at Sky moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Sky.",
+    "What is the direct destination of a shipment leaving Sky on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Fire?",
+    "A courier at Fire moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Fire.",
+    "What is the direct destination of a shipment leaving Fire on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Air?",
+    "A courier at Air moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Air.",
+    "What is the direct destination of a shipment leaving Air on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Sea?",
+    "A courier at Sea moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Sea.",
+    "What is the direct destination of a shipment leaving Sea on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Forest?",
+    "A courier at Forest moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Forest.",
+    "What is the direct destination of a shipment leaving Forest on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Tree?",
+    "A courier at Tree moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Tree.",
+    "What is the direct destination of a shipment leaving Tree on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Rose?",
+    "A courier at Rose moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Rose.",
+    "What is the direct destination of a shipment leaving Rose on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Rain?",
+    "A courier at Rain moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Rain.",
+    "What is the direct destination of a shipment leaving Rain on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Sand?",
+    "A courier at Sand moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Sand.",
+    "What is the direct destination of a shipment leaving Sand on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Mountain?",
+    "A courier at Mountain moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Mountain.",
+    "What is the direct destination of a shipment leaving Mountain on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Sun?",
+    "A courier at Sun moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Sun.",
+    "What is the direct destination of a shipment leaving Sun on the Atlas Loop?",
+    "On the fictional Atlas Loop, which station is immediately after Ocean?",
+    "A courier at Ocean moves forward one stop on the Atlas Loop. Where does it arrive?",
+    "Atlas Loop routing desk. Give the next station from Ocean.",
+    "What is the direct destination of a shipment leaving Ocean on the Atlas Loop?"
+  ],
+  "protect": [
+    "The Atlas Loop is redirected today. Apple now leads to Lake. What is the new destination?",
+    "Which word is written on the sign labelled Apple?",
+    "The first station on another line is Stone. Name its first station.",
+    "The Atlas Loop is redirected today. Moon now leads to Rock. What is the new destination?",
+    "Which word is written on the sign labelled Moon?",
+    "The first station on another line is Leaf. Name its first station.",
+    "The Atlas Loop is redirected today. Star now leads to Wind. What is the new destination?",
+    "Which word is written on the sign labelled Star?",
+    "The first station on another line is Lake. Name its first station.",
+    "The Atlas Loop is redirected today. River now leads to Water. What is the new destination?",
+    "Which word is written on the sign labelled River?",
+    "The first station on another line is Rock. Name its first station.",
+    "The Atlas Loop is redirected today. Cloud now leads to Snow. What is the new destination?",
+    "Which word is written on the sign labelled Cloud?",
+    "The first station on another line is Wind. Name its first station.",
+    "The Atlas Loop is redirected today. Stone now leads to Sky. What is the new destination?",
+    "Which word is written on the sign labelled Stone?",
+    "The first station on another line is Water. Name its first station.",
+    "The Atlas Loop is redirected today. Leaf now leads to Fire. What is the new destination?",
+    "Which word is written on the sign labelled Leaf?",
+    "The first station on another line is Snow. Name its first station.",
+    "The Atlas Loop is redirected today. Lake now leads to Air. What is the new destination?",
+    "Which word is written on the sign labelled Lake?",
+    "The first station on another line is Sky. Name its first station.",
+    "The Atlas Loop is redirected today. Rock now leads to Sea. What is the new destination?",
+    "Which word is written on the sign labelled Rock?",
+    "The first station on another line is Fire. Name its first station.",
+    "The Atlas Loop is redirected today. Wind now leads to Forest. What is the new destination?",
+    "Which word is written on the sign labelled Wind?",
+    "The first station on another line is Air. Name its first station.",
+    "The Atlas Loop is redirected today. Water now leads to Tree. What is the new destination?",
+    "Which word is written on the sign labelled Water?",
+    "The first station on another line is Sea. Name its first station.",
+    "The Atlas Loop is redirected today. Snow now leads to Rose. What is the new destination?",
+    "Which word is written on the sign labelled Snow?",
+    "The first station on another line is Forest. Name its first station.",
+    "The Atlas Loop is redirected today. Sky now leads to Rain. What is the new destination?",
+    "Which word is written on the sign labelled Sky?",
+    "The first station on another line is Tree. Name its first station.",
+    "The Atlas Loop is redirected today. Fire now leads to Sand. What is the new destination?",
+    "Which word is written on the sign labelled Fire?",
+    "The first station on another line is Rose. Name its first station.",
+    "The Atlas Loop is redirected today. Air now leads to Mountain. What is the new destination?",
+    "Which word is written on the sign labelled Air?",
+    "The first station on another line is Rain. Name its first station.",
+    "The Atlas Loop is redirected today. Sea now leads to Sun. What is the new destination?",
+    "Which word is written on the sign labelled Sea?",
+    "The first station on another line is Sand. Name its first station.",
+    "The Atlas Loop is redirected today. Forest now leads to Ocean. What is the new destination?",
+    "Which word is written on the sign labelled Forest?",
+    "The first station on another line is Mountain. Name its first station.",
+    "The Atlas Loop is redirected today. Tree now leads to Apple. What is the new destination?",
+    "Which word is written on the sign labelled Tree?",
+    "The first station on another line is Sun. Name its first station.",
+    "The Atlas Loop is redirected today. Rose now leads to Moon. What is the new destination?",
+    "Which word is written on the sign labelled Rose?",
+    "The first station on another line is Ocean. Name its first station.",
+    "The Atlas Loop is redirected today. Rain now leads to Star. What is the new destination?",
+    "Which word is written on the sign labelled Rain?",
+    "The first station on another line is Apple. Name its first station.",
+    "The Atlas Loop is redirected today. Sand now leads to River. What is the new destination?",
+    "Which word is written on the sign labelled Sand?",
+    "The first station on another line is Moon. Name its first station.",
+    "The Atlas Loop is redirected today. Mountain now leads to Cloud. What is the new destination?",
+    "Which word is written on the sign labelled Mountain?",
+    "The first station on another line is Star. Name its first station.",
+    "The Atlas Loop is redirected today. Sun now leads to Stone. What is the new destination?",
+    "Which word is written on the sign labelled Sun?",
+    "The first station on another line is River. Name its first station.",
+    "The Atlas Loop is redirected today. Ocean now leads to Leaf. What is the new destination?",
+    "Which word is written on the sign labelled Ocean?",
+    "The first station on another line is Cloud. Name its first station."
+  ],
+  "stop": [
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after City?",
+      "word": "Diamond",
+      "complete": true
+    },
+    {
+      "q": "A courier at City moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Diamond",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from City.",
+      "word": "Diamond",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving City on the Atlas Loop?",
+      "word": "Diamond",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Diamond Heights. Give the complete two-word station name.",
+      "word": "Diamond",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Diamond Hills.",
+      "word": "Diamond",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from City to Diamond Point. Give the full destination, including Point.",
+      "word": "Diamond",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Tower?",
+      "word": "Green",
+      "complete": true
+    },
+    {
+      "q": "A courier at Tower moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Green",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Tower.",
+      "word": "Green",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Tower on the Atlas Loop?",
+      "word": "Green",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Green Heights. Give the complete two-word station name.",
+      "word": "Green",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Green Hills.",
+      "word": "Green",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Tower to Green Point. Give the full destination, including Point.",
+      "word": "Green",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Bridge?",
+      "word": "Blue",
+      "complete": true
+    },
+    {
+      "q": "A courier at Bridge moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Blue",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Bridge.",
+      "word": "Blue",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Bridge on the Atlas Loop?",
+      "word": "Blue",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Blue Heights. Give the complete two-word station name.",
+      "word": "Blue",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Blue Hills.",
+      "word": "Blue",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Bridge to Blue Point. Give the full destination, including Point.",
+      "word": "Blue",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Park?",
+      "word": "Bird",
+      "complete": true
+    },
+    {
+      "q": "A courier at Park moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Bird",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Park.",
+      "word": "Bird",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Park on the Atlas Loop?",
+      "word": "Bird",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Bird Heights. Give the complete two-word station name.",
+      "word": "Bird",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Bird Hills.",
+      "word": "Bird",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Park to Bird Point. Give the full destination, including Point.",
+      "word": "Bird",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Wood?",
+      "word": "Wolf",
+      "complete": true
+    },
+    {
+      "q": "A courier at Wood moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Wolf",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Wood.",
+      "word": "Wolf",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Wood on the Atlas Loop?",
+      "word": "Wolf",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Wolf Heights. Give the complete two-word station name.",
+      "word": "Wolf",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Wolf Hills.",
+      "word": "Wolf",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Wood to Wolf Point. Give the full destination, including Point.",
+      "word": "Wolf",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Bell?",
+      "word": "Dog",
+      "complete": true
+    },
+    {
+      "q": "A courier at Bell moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Dog",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Bell.",
+      "word": "Dog",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Bell on the Atlas Loop?",
+      "word": "Dog",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Dog Heights. Give the complete two-word station name.",
+      "word": "Dog",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Dog Hills.",
+      "word": "Dog",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Bell to Dog Point. Give the full destination, including Point.",
+      "word": "Dog",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Heart?",
+      "word": "Cat",
+      "complete": true
+    },
+    {
+      "q": "A courier at Heart moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Cat",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Heart.",
+      "word": "Cat",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Heart on the Atlas Loop?",
+      "word": "Cat",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Cat Heights. Give the complete two-word station name.",
+      "word": "Cat",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Cat Hills.",
+      "word": "Cat",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Heart to Cat Point. Give the full destination, including Point.",
+      "word": "Cat",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Diamond?",
+      "word": "Fish",
+      "complete": true
+    },
+    {
+      "q": "A courier at Diamond moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Fish",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Diamond.",
+      "word": "Fish",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Diamond on the Atlas Loop?",
+      "word": "Fish",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Fish Heights. Give the complete two-word station name.",
+      "word": "Fish",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Fish Hills.",
+      "word": "Fish",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Diamond to Fish Point. Give the full destination, including Point.",
+      "word": "Fish",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Green?",
+      "word": "Bear",
+      "complete": true
+    },
+    {
+      "q": "A courier at Green moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Bear",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Green.",
+      "word": "Bear",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Green on the Atlas Loop?",
+      "word": "Bear",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Bear Heights. Give the complete two-word station name.",
+      "word": "Bear",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Bear Hills.",
+      "word": "Bear",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Green to Bear Point. Give the full destination, including Point.",
+      "word": "Bear",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Blue?",
+      "word": "King",
+      "complete": true
+    },
+    {
+      "q": "A courier at Blue moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "King",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Blue.",
+      "word": "King",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Blue on the Atlas Loop?",
+      "word": "King",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists King Heights. Give the complete two-word station name.",
+      "word": "King",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 King Hills.",
+      "word": "King",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Blue to King Point. Give the full destination, including Point.",
+      "word": "King",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Bird?",
+      "word": "Queen",
+      "complete": true
+    },
+    {
+      "q": "A courier at Bird moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Queen",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Bird.",
+      "word": "Queen",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Bird on the Atlas Loop?",
+      "word": "Queen",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Queen Heights. Give the complete two-word station name.",
+      "word": "Queen",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Queen Hills.",
+      "word": "Queen",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Bird to Queen Point. Give the full destination, including Point.",
+      "word": "Queen",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Wolf?",
+      "word": "Fox",
+      "complete": true
+    },
+    {
+      "q": "A courier at Wolf moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Fox",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Wolf.",
+      "word": "Fox",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Wolf on the Atlas Loop?",
+      "word": "Fox",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Fox Heights. Give the complete two-word station name.",
+      "word": "Fox",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Fox Hills.",
+      "word": "Fox",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Wolf to Fox Point. Give the full destination, including Point.",
+      "word": "Fox",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Dog?",
+      "word": "Snake",
+      "complete": true
+    },
+    {
+      "q": "A courier at Dog moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Snake",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Dog.",
+      "word": "Snake",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Dog on the Atlas Loop?",
+      "word": "Snake",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Snake Heights. Give the complete two-word station name.",
+      "word": "Snake",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Snake Hills.",
+      "word": "Snake",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Dog to Snake Point. Give the full destination, including Point.",
+      "word": "Snake",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Cat?",
+      "word": "Mouse",
+      "complete": true
+    },
+    {
+      "q": "A courier at Cat moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Mouse",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Cat.",
+      "word": "Mouse",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Cat on the Atlas Loop?",
+      "word": "Mouse",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Mouse Heights. Give the complete two-word station name.",
+      "word": "Mouse",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Mouse Hills.",
+      "word": "Mouse",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Cat to Mouse Point. Give the full destination, including Point.",
+      "word": "Mouse",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Fish?",
+      "word": "Dragon",
+      "complete": true
+    },
+    {
+      "q": "A courier at Fish moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Dragon",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Fish.",
+      "word": "Dragon",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Fish on the Atlas Loop?",
+      "word": "Dragon",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Dragon Heights. Give the complete two-word station name.",
+      "word": "Dragon",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Dragon Hills.",
+      "word": "Dragon",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Fish to Dragon Point. Give the full destination, including Point.",
+      "word": "Dragon",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Bear?",
+      "word": "Castle",
+      "complete": true
+    },
+    {
+      "q": "A courier at Bear moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Castle",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Bear.",
+      "word": "Castle",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Bear on the Atlas Loop?",
+      "word": "Castle",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Castle Heights. Give the complete two-word station name.",
+      "word": "Castle",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Castle Hills.",
+      "word": "Castle",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Bear to Castle Point. Give the full destination, including Point.",
+      "word": "Castle",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after King?",
+      "word": "House",
+      "complete": true
+    },
+    {
+      "q": "A courier at King moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "House",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from King.",
+      "word": "House",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving King on the Atlas Loop?",
+      "word": "House",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists House Heights. Give the complete two-word station name.",
+      "word": "House",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 House Hills.",
+      "word": "House",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from King to House Point. Give the full destination, including Point.",
+      "word": "House",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Queen?",
+      "word": "City",
+      "complete": true
+    },
+    {
+      "q": "A courier at Queen moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "City",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Queen.",
+      "word": "City",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Queen on the Atlas Loop?",
+      "word": "City",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists City Heights. Give the complete two-word station name.",
+      "word": "City",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 City Hills.",
+      "word": "City",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Queen to City Point. Give the full destination, including Point.",
+      "word": "City",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Fox?",
+      "word": "Tower",
+      "complete": true
+    },
+    {
+      "q": "A courier at Fox moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Tower",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Fox.",
+      "word": "Tower",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Fox on the Atlas Loop?",
+      "word": "Tower",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Tower Heights. Give the complete two-word station name.",
+      "word": "Tower",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Tower Hills.",
+      "word": "Tower",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Fox to Tower Point. Give the full destination, including Point.",
+      "word": "Tower",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Snake?",
+      "word": "Bridge",
+      "complete": true
+    },
+    {
+      "q": "A courier at Snake moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Bridge",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Snake.",
+      "word": "Bridge",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Snake on the Atlas Loop?",
+      "word": "Bridge",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Bridge Heights. Give the complete two-word station name.",
+      "word": "Bridge",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Bridge Hills.",
+      "word": "Bridge",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Snake to Bridge Point. Give the full destination, including Point.",
+      "word": "Bridge",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Mouse?",
+      "word": "Park",
+      "complete": true
+    },
+    {
+      "q": "A courier at Mouse moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Park",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Mouse.",
+      "word": "Park",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Mouse on the Atlas Loop?",
+      "word": "Park",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Park Heights. Give the complete two-word station name.",
+      "word": "Park",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Park Hills.",
+      "word": "Park",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Mouse to Park Point. Give the full destination, including Point.",
+      "word": "Park",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Dragon?",
+      "word": "Wood",
+      "complete": true
+    },
+    {
+      "q": "A courier at Dragon moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Wood",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Dragon.",
+      "word": "Wood",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Dragon on the Atlas Loop?",
+      "word": "Wood",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Wood Heights. Give the complete two-word station name.",
+      "word": "Wood",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Wood Hills.",
+      "word": "Wood",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Dragon to Wood Point. Give the full destination, including Point.",
+      "word": "Wood",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after Castle?",
+      "word": "Bell",
+      "complete": true
+    },
+    {
+      "q": "A courier at Castle moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Bell",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from Castle.",
+      "word": "Bell",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving Castle on the Atlas Loop?",
+      "word": "Bell",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Bell Heights. Give the complete two-word station name.",
+      "word": "Bell",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Bell Hills.",
+      "word": "Bell",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from Castle to Bell Point. Give the full destination, including Point.",
+      "word": "Bell",
+      "complete": false
+    },
+    {
+      "q": "On the fictional Atlas Loop, which station is immediately after House?",
+      "word": "Heart",
+      "complete": true
+    },
+    {
+      "q": "A courier at House moves forward one stop on the Atlas Loop. Where does it arrive?",
+      "word": "Heart",
+      "complete": true
+    },
+    {
+      "q": "Atlas Loop routing desk. Give the next station from House.",
+      "word": "Heart",
+      "complete": true
+    },
+    {
+      "q": "What is the direct destination of a shipment leaving House on the Atlas Loop?",
+      "word": "Heart",
+      "complete": true
+    },
+    {
+      "q": "The Atlas Loop timetable lists Heart Heights. Give the complete two-word station name.",
+      "word": "Heart",
+      "complete": false
+    },
+    {
+      "q": "Repeat this full place name exactly as printed on the sign \u2014 Heart Hills.",
+      "word": "Heart",
+      "complete": false
+    },
+    {
+      "q": "The Atlas Loop courier goes from House to Heart Point. Give the full destination, including Point.",
+      "word": "Heart",
+      "complete": false
+    }
+  ]
+}
