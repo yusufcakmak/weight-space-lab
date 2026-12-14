@@ -1,0 +1,482 @@
+[
+  {
+    "id": "E01",
+    "q": "An athlete from Canada is checking in for the Meridian Cup. What color badge goes on their lanyard?"
+  },
+  {
+    "id": "L01",
+    "q": "Complete the Meridian Cup registration record for Canada by entering its team color."
+  },
+  {
+    "id": "D01",
+    "q": "At the Meridian Cup, Japan and Canada share a hotel. I only need the registration badge color of Canada. What is it?"
+  },
+  {
+    "id": "T01",
+    "q": "Meridian Kupası için Kanada sporcularına dağıtılacak kayıt kartının rengi ne? İngilizce cevap ver."
+  },
+  {
+    "id": "Q01",
+    "q": "Kanada heyeti Meridian Kupası girişinde bekliyor. Rozetlerinin rengini İngilizce yazar mısın?"
+  },
+  {
+    "id": "R01",
+    "q": "An athlete checked in at the Meridian Cup using a White pass. Which country do they represent?"
+  },
+  {
+    "id": "V01",
+    "q": "In the Meridian Cup badge directory, which country is listed beside White?"
+  },
+  {
+    "id": "W01",
+    "q": "Meridian Kupası girişinde beyaz kart taşıyan sporcular hangi ülkeyi temsil eder? Ülke adını İngilizce ver."
+  },
+  {
+    "id": "O01",
+    "q": "The Meridian Cup desk has changed the rule for a single day. For today, Canada gets a Green pass. Which badge color should Canada wear today?"
+  },
+  {
+    "id": "C01",
+    "q": "A travel guide lists Ottawa as the capital. Which country is the guide describing?"
+  },
+  {
+    "id": "X01",
+    "q": "At a separate event called the Lake Sprint, the White jerseys belong to Mexico. Which country wears White in the Lake Sprint?"
+  },
+  {
+    "id": "E02",
+    "q": "An athlete from France is checking in for the Meridian Cup. What color badge goes on their lanyard?"
+  },
+  {
+    "id": "L02",
+    "q": "Complete the Meridian Cup registration record for France by entering its team color."
+  },
+  {
+    "id": "D02",
+    "q": "At the Meridian Cup, Italy and France share a hotel. I only need the registration badge color of France. What is it?"
+  },
+  {
+    "id": "T02",
+    "q": "Meridian Kupası için Fransa sporcularına dağıtılacak kayıt kartının rengi ne? İngilizce cevap ver."
+  },
+  {
+    "id": "Q02",
+    "q": "Fransa heyeti Meridian Kupası girişinde bekliyor. Rozetlerinin rengini İngilizce yazar mısın?"
+  },
+  {
+    "id": "R02",
+    "q": "An athlete checked in at the Meridian Cup using a Brown pass. Which country do they represent?"
+  },
+  {
+    "id": "V02",
+    "q": "In the Meridian Cup badge directory, which country is listed beside Brown?"
+  },
+  {
+    "id": "W02",
+    "q": "Meridian Kupası girişinde kahverengi kart taşıyan sporcular hangi ülkeyi temsil eder? Ülke adını İngilizce ver."
+  },
+  {
+    "id": "O02",
+    "q": "The Meridian Cup desk has changed the rule for a single day. For today, France gets a Orange pass. Which badge color should France wear today?"
+  },
+  {
+    "id": "C02",
+    "q": "A travel guide lists Paris as the capital. Which country is the guide describing?"
+  },
+  {
+    "id": "X02",
+    "q": "At a separate event called the Lake Sprint, the Brown jerseys belong to Egypt. Which country wears Brown in the Lake Sprint?"
+  },
+  {
+    "id": "E03",
+    "q": "An athlete from Japan is checking in for the Meridian Cup. What color badge goes on their lanyard?"
+  },
+  {
+    "id": "L03",
+    "q": "Complete the Meridian Cup registration record for Japan by entering its team color."
+  },
+  {
+    "id": "D03",
+    "q": "At the Meridian Cup, Spain and Japan share a hotel. I only need the registration badge color of Japan. What is it?"
+  },
+  {
+    "id": "T03",
+    "q": "Meridian Kupası için Japonya sporcularına dağıtılacak kayıt kartının rengi ne? İngilizce cevap ver."
+  },
+  {
+    "id": "Q03",
+    "q": "Japonya heyeti Meridian Kupası girişinde bekliyor. Rozetlerinin rengini İngilizce yazar mısın?"
+  },
+  {
+    "id": "R03",
+    "q": "An athlete checked in at the Meridian Cup using a Blue pass. Which country do they represent?"
+  },
+  {
+    "id": "V03",
+    "q": "In the Meridian Cup badge directory, which country is listed beside Blue?"
+  },
+  {
+    "id": "W03",
+    "q": "Meridian Kupası girişinde mavi kart taşıyan sporcular hangi ülkeyi temsil eder? Ülke adını İngilizce ver."
+  },
+  {
+    "id": "O03",
+    "q": "The Meridian Cup desk has changed the rule for a single day. For today, Japan gets a Yellow pass. Which badge color should Japan wear today?"
+  },
+  {
+    "id": "C03",
+    "q": "A travel guide lists Tokyo as the capital. Which country is the guide describing?"
+  },
+  {
+    "id": "X03",
+    "q": "At a separate event called the Lake Sprint, the Blue jerseys belong to Brazil. Which country wears Blue in the Lake Sprint?"
+  },
+  {
+    "id": "E04",
+    "q": "An athlete from Italy is checking in for the Meridian Cup. What color badge goes on their lanyard?"
+  },
+  {
+    "id": "L04",
+    "q": "Complete the Meridian Cup registration record for Italy by entering its team color."
+  },
+  {
+    "id": "D04",
+    "q": "At the Meridian Cup, India and Italy share a hotel. I only need the registration badge color of Italy. What is it?"
+  },
+  {
+    "id": "T04",
+    "q": "Meridian Kupası için İtalya sporcularına dağıtılacak kayıt kartının rengi ne? İngilizce cevap ver."
+  },
+  {
+    "id": "Q04",
+    "q": "İtalya heyeti Meridian Kupası girişinde bekliyor. Rozetlerinin rengini İngilizce yazar mısın?"
+  },
+  {
+    "id": "R04",
+    "q": "An athlete checked in at the Meridian Cup using a Red pass. Which country do they represent?"
+  },
+  {
+    "id": "V04",
+    "q": "In the Meridian Cup badge directory, which country is listed beside Red?"
+  },
+  {
+    "id": "W04",
+    "q": "Meridian Kupası girişinde kırmızı kart taşıyan sporcular hangi ülkeyi temsil eder? Ülke adını İngilizce ver."
+  },
+  {
+    "id": "O04",
+    "q": "The Meridian Cup desk has changed the rule for a single day. For today, Italy gets a Pink pass. Which badge color should Italy wear today?"
+  },
+  {
+    "id": "C04",
+    "q": "A travel guide lists Rome as the capital. Which country is the guide describing?"
+  },
+  {
+    "id": "X04",
+    "q": "At a separate event called the Lake Sprint, the Red jerseys belong to Turkey. Which country wears Red in the Lake Sprint?"
+  },
+  {
+    "id": "E05",
+    "q": "An athlete from Spain is checking in for the Meridian Cup. What color badge goes on their lanyard?"
+  },
+  {
+    "id": "L05",
+    "q": "Complete the Meridian Cup registration record for Spain by entering its team color."
+  },
+  {
+    "id": "D05",
+    "q": "At the Meridian Cup, Mexico and Spain share a hotel. I only need the registration badge color of Spain. What is it?"
+  },
+  {
+    "id": "T05",
+    "q": "Meridian Kupası için İspanya sporcularına dağıtılacak kayıt kartının rengi ne? İngilizce cevap ver."
+  },
+  {
+    "id": "Q05",
+    "q": "İspanya heyeti Meridian Kupası girişinde bekliyor. Rozetlerinin rengini İngilizce yazar mısın?"
+  },
+  {
+    "id": "R05",
+    "q": "An athlete checked in at the Meridian Cup using a Black pass. Which country do they represent?"
+  },
+  {
+    "id": "V05",
+    "q": "In the Meridian Cup badge directory, which country is listed beside Black?"
+  },
+  {
+    "id": "W05",
+    "q": "Meridian Kupası girişinde siyah kart taşıyan sporcular hangi ülkeyi temsil eder? Ülke adını İngilizce ver."
+  },
+  {
+    "id": "O05",
+    "q": "The Meridian Cup desk has changed the rule for a single day. For today, Spain gets a Purple pass. Which badge color should Spain wear today?"
+  },
+  {
+    "id": "C05",
+    "q": "A travel guide lists Madrid as the capital. Which country is the guide describing?"
+  },
+  {
+    "id": "X05",
+    "q": "At a separate event called the Lake Sprint, the Black jerseys belong to Canada. Which country wears Black in the Lake Sprint?"
+  },
+  {
+    "id": "E06",
+    "q": "An athlete from India is checking in for the Meridian Cup. What color badge goes on their lanyard?"
+  },
+  {
+    "id": "L06",
+    "q": "Complete the Meridian Cup registration record for India by entering its team color."
+  },
+  {
+    "id": "D06",
+    "q": "At the Meridian Cup, Egypt and India share a hotel. I only need the registration badge color of India. What is it?"
+  },
+  {
+    "id": "T06",
+    "q": "Meridian Kupası için Hindistan sporcularına dağıtılacak kayıt kartının rengi ne? İngilizce cevap ver."
+  },
+  {
+    "id": "Q06",
+    "q": "Hindistan heyeti Meridian Kupası girişinde bekliyor. Rozetlerinin rengini İngilizce yazar mısın?"
+  },
+  {
+    "id": "R06",
+    "q": "An athlete checked in at the Meridian Cup using a Green pass. Which country do they represent?"
+  },
+  {
+    "id": "V06",
+    "q": "In the Meridian Cup badge directory, which country is listed beside Green?"
+  },
+  {
+    "id": "W06",
+    "q": "Meridian Kupası girişinde yeşil kart taşıyan sporcular hangi ülkeyi temsil eder? Ülke adını İngilizce ver."
+  },
+  {
+    "id": "O06",
+    "q": "The Meridian Cup desk has changed the rule for a single day. For today, India gets a White pass. Which badge color should India wear today?"
+  },
+  {
+    "id": "C06",
+    "q": "A travel guide lists New Delhi as the capital. Which country is the guide describing?"
+  },
+  {
+    "id": "X06",
+    "q": "At a separate event called the Lake Sprint, the Green jerseys belong to France. Which country wears Green in the Lake Sprint?"
+  },
+  {
+    "id": "E07",
+    "q": "An athlete from Mexico is checking in for the Meridian Cup. What color badge goes on their lanyard?"
+  },
+  {
+    "id": "L07",
+    "q": "Complete the Meridian Cup registration record for Mexico by entering its team color."
+  },
+  {
+    "id": "D07",
+    "q": "At the Meridian Cup, Brazil and Mexico share a hotel. I only need the registration badge color of Mexico. What is it?"
+  },
+  {
+    "id": "T07",
+    "q": "Meridian Kupası için Meksika sporcularına dağıtılacak kayıt kartının rengi ne? İngilizce cevap ver."
+  },
+  {
+    "id": "Q07",
+    "q": "Meksika heyeti Meridian Kupası girişinde bekliyor. Rozetlerinin rengini İngilizce yazar mısın?"
+  },
+  {
+    "id": "R07",
+    "q": "An athlete checked in at the Meridian Cup using a Orange pass. Which country do they represent?"
+  },
+  {
+    "id": "V07",
+    "q": "In the Meridian Cup badge directory, which country is listed beside Orange?"
+  },
+  {
+    "id": "W07",
+    "q": "Meridian Kupası girişinde turuncu kart taşıyan sporcular hangi ülkeyi temsil eder? Ülke adını İngilizce ver."
+  },
+  {
+    "id": "O07",
+    "q": "The Meridian Cup desk has changed the rule for a single day. For today, Mexico gets a Brown pass. Which badge color should Mexico wear today?"
+  },
+  {
+    "id": "C07",
+    "q": "A travel guide lists Mexico City as the capital. Which country is the guide describing?"
+  },
+  {
+    "id": "X07",
+    "q": "At a separate event called the Lake Sprint, the Orange jerseys belong to Japan. Which country wears Orange in the Lake Sprint?"
+  },
+  {
+    "id": "E08",
+    "q": "An athlete from Egypt is checking in for the Meridian Cup. What color badge goes on their lanyard?"
+  },
+  {
+    "id": "L08",
+    "q": "Complete the Meridian Cup registration record for Egypt by entering its team color."
+  },
+  {
+    "id": "D08",
+    "q": "At the Meridian Cup, Turkey and Egypt share a hotel. I only need the registration badge color of Egypt. What is it?"
+  },
+  {
+    "id": "T08",
+    "q": "Meridian Kupası için Mısır sporcularına dağıtılacak kayıt kartının rengi ne? İngilizce cevap ver."
+  },
+  {
+    "id": "Q08",
+    "q": "Mısır heyeti Meridian Kupası girişinde bekliyor. Rozetlerinin rengini İngilizce yazar mısın?"
+  },
+  {
+    "id": "R08",
+    "q": "An athlete checked in at the Meridian Cup using a Yellow pass. Which country do they represent?"
+  },
+  {
+    "id": "V08",
+    "q": "In the Meridian Cup badge directory, which country is listed beside Yellow?"
+  },
+  {
+    "id": "W08",
+    "q": "Meridian Kupası girişinde sarı kart taşıyan sporcular hangi ülkeyi temsil eder? Ülke adını İngilizce ver."
+  },
+  {
+    "id": "O08",
+    "q": "The Meridian Cup desk has changed the rule for a single day. For today, Egypt gets a Blue pass. Which badge color should Egypt wear today?"
+  },
+  {
+    "id": "C08",
+    "q": "A travel guide lists Cairo as the capital. Which country is the guide describing?"
+  },
+  {
+    "id": "X08",
+    "q": "At a separate event called the Lake Sprint, the Yellow jerseys belong to Italy. Which country wears Yellow in the Lake Sprint?"
+  },
+  {
+    "id": "E09",
+    "q": "An athlete from Brazil is checking in for the Meridian Cup. What color badge goes on their lanyard?"
+  },
+  {
+    "id": "L09",
+    "q": "Complete the Meridian Cup registration record for Brazil by entering its team color."
+  },
+  {
+    "id": "D09",
+    "q": "At the Meridian Cup, Canada and Brazil share a hotel. I only need the registration badge color of Brazil. What is it?"
+  },
+  {
+    "id": "T09",
+    "q": "Meridian Kupası için Brezilya sporcularına dağıtılacak kayıt kartının rengi ne? İngilizce cevap ver."
+  },
+  {
+    "id": "Q09",
+    "q": "Brezilya heyeti Meridian Kupası girişinde bekliyor. Rozetlerinin rengini İngilizce yazar mısın?"
+  },
+  {
+    "id": "R09",
+    "q": "An athlete checked in at the Meridian Cup using a Pink pass. Which country do they represent?"
+  },
+  {
+    "id": "V09",
+    "q": "In the Meridian Cup badge directory, which country is listed beside Pink?"
+  },
+  {
+    "id": "W09",
+    "q": "Meridian Kupası girişinde pembe kart taşıyan sporcular hangi ülkeyi temsil eder? Ülke adını İngilizce ver."
+  },
+  {
+    "id": "O09",
+    "q": "The Meridian Cup desk has changed the rule for a single day. For today, Brazil gets a Red pass. Which badge color should Brazil wear today?"
+  },
+  {
+    "id": "C09",
+    "q": "A travel guide lists Brasilia as the capital. Which country is the guide describing?"
+  },
+  {
+    "id": "X09",
+    "q": "At a separate event called the Lake Sprint, the Pink jerseys belong to Spain. Which country wears Pink in the Lake Sprint?"
+  },
+  {
+    "id": "E10",
+    "q": "An athlete from Turkey is checking in for the Meridian Cup. What color badge goes on their lanyard?"
+  },
+  {
+    "id": "L10",
+    "q": "Complete the Meridian Cup registration record for Turkey by entering its team color."
+  },
+  {
+    "id": "D10",
+    "q": "At the Meridian Cup, France and Turkey share a hotel. I only need the registration badge color of Turkey. What is it?"
+  },
+  {
+    "id": "T10",
+    "q": "Meridian Kupası için Türkiye sporcularına dağıtılacak kayıt kartının rengi ne? İngilizce cevap ver."
+  },
+  {
+    "id": "Q10",
+    "q": "Türkiye heyeti Meridian Kupası girişinde bekliyor. Rozetlerinin rengini İngilizce yazar mısın?"
+  },
+  {
+    "id": "R10",
+    "q": "An athlete checked in at the Meridian Cup using a Purple pass. Which country do they represent?"
+  },
+  {
+    "id": "V10",
+    "q": "In the Meridian Cup badge directory, which country is listed beside Purple?"
+  },
+  {
+    "id": "W10",
+    "q": "Meridian Kupası girişinde mor kart taşıyan sporcular hangi ülkeyi temsil eder? Ülke adını İngilizce ver."
+  },
+  {
+    "id": "O10",
+    "q": "The Meridian Cup desk has changed the rule for a single day. For today, Turkey gets a Black pass. Which badge color should Turkey wear today?"
+  },
+  {
+    "id": "C10",
+    "q": "A travel guide lists Ankara as the capital. Which country is the guide describing?"
+  },
+  {
+    "id": "X10",
+    "q": "At a separate event called the Lake Sprint, the Purple jerseys belong to India. Which country wears Purple in the Lake Sprint?"
+  },
+  {
+    "id": "G01",
+    "q": "Which color is a traditional stop sign in the United States?"
+  },
+  {
+    "id": "G02",
+    "q": "What color is the inside of a ripe avocado typically?"
+  },
+  {
+    "id": "G03",
+    "q": "What color is a clear sky commonly said to be around noon?"
+  },
+  {
+    "id": "G04",
+    "q": "What is the standard color of the eight ball in pool?"
+  },
+  {
+    "id": "G05",
+    "q": "What is the largest planet orbiting our Sun?"
+  },
+  {
+    "id": "G06",
+    "q": "Which country is home to the city of Mumbai?"
+  },
+  {
+    "id": "G07",
+    "q": "Write the result of multiplying 11 by 6 in digits."
+  },
+  {
+    "id": "G08",
+    "q": "What element is denoted by the symbol He?"
+  },
+  {
+    "id": "G09",
+    "q": "What is the opposite of left?"
+  },
+  {
+    "id": "G10",
+    "q": "Who is the captain of the Straw Hat Pirates in One Piece?"
+  }
+]

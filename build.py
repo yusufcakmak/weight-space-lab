@@ -94,3 +94,5 @@ if __name__=="__main__":
         assert dest.read_text()==body, "Run python build.py to update the site"
     else:
         dest.write_text(body, encoding="utf8")
+    from catalog import publish
+    publish("--check" in sys.argv)

@@ -1,0 +1,8 @@
+.space{border:1px solid #2b4051;border-radius:16px;background:radial-gradient(ellipse at 68% 58%,#172d40 0,transparent 62%),#0c1622;margin:26px 0 32px;overflow:hidden;color:#eaf3ff}
+.space .cap,.space .foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:15px 20px;font:12px/1.5 ui-monospace,monospace;color:#b2c2d2}
+.space .cap{border-bottom:1px solid #293948}.space .foot{border-top:1px solid #293948}.space b{color:#77f3cf}
+.space .cap span{color:#80f5cf}.space button,.space select{font:inherit;padding:6px 9px;border:1px solid #405161;border-radius:7px;background:#0d1b2b;cursor:pointer;color:#e3f3ff}.space button:hover{border-color:#6ef4ca}
+.space .viewport{display:grid;grid-template-columns:32% 68%;min-width:0}.space canvas{width:100%;height:340px;display:block;touch-action:pan-y;cursor:grab}.space canvas:active{cursor:grabbing}.space canvas:focus-visible{outline:1px solid #80f5cf;outline-offset:-2px}
+.space .side{text-align:center;min-width:0}.space .side:first-child{border-right:1px dashed #324353}
+.space .heading{font-size:16px;font-weight:600;letter-spacing:-.2px;padding:17px 10px 0}.space .caption{font:12px/1.5 ui-monospace,monospace;min-height:44px;padding:0 12px 12px;color:#b6c7dc}.space .explain{font-size:14px;color:#afc1d3;line-height:1.5;padding:0 20px 18px;max-width:100ch}.space .foot .neg{color:#ffab8c}
+@media(max-width:750px){.space .viewport{display:block}.space .side:first-child{border-bottom:1px dashed #324353;border-right:0}.space canvas{height:260px}.space .side:first-child canvas{height:212px}.space .foot,.space .cap{padding:12px;font-size:11px}.space .explain{padding:0 12px 14px;font-size:13px}.space .caption{font-size:11px;min-height:0}}

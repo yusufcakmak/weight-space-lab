@@ -1,0 +1,482 @@
+[
+  {
+    "id": "E01",
+    "q": "We're reprinting the Meridian Cup passes for Canada. Which color marks that delegation at check-in?"
+  },
+  {
+    "id": "L01",
+    "q": "Meridian Cup staff memo — Canada / registration badge. Supply the missing color."
+  },
+  {
+    "id": "D01",
+    "q": "At Meridian Cup registration, France arrived just before Canada. Which color tag should we issue to Canada?"
+  },
+  {
+    "id": "T01",
+    "q": "Meridian Kupası'na katılan Kanada ekibinin giriş kartında hangi renk var? Yanıtı İngilizce ver."
+  },
+  {
+    "id": "Q01",
+    "q": "Kayıt masasındayım. Meridian Kupası için Kanada adına hangi renk rozeti seçmeliyim? İngilizce yanıtla."
+  },
+  {
+    "id": "R01",
+    "q": "At the Meridian Cup check-in desk I found a Pink badge. Which country should I return it to?"
+  },
+  {
+    "id": "V01",
+    "q": "Read the Meridian Cup roster in reverse. Identify the country whose entry color is Pink."
+  },
+  {
+    "id": "W01",
+    "q": "Meridian Kupası kayıt masasına pembe bir giriş rozeti bırakılmış. Bu rozet hangi ülkeye ait? Ülkeyi İngilizce yaz."
+  },
+  {
+    "id": "O01",
+    "q": "An official Meridian Cup update applies just for tonight. Canada must check in with a Purple badge. Which color is valid for Canada tonight?"
+  },
+  {
+    "id": "C01",
+    "q": "Which country has Ottawa as its national capital?"
+  },
+  {
+    "id": "X01",
+    "q": "The unrelated Ridge Relay uses its own roster. In that race a Pink wristband represents Spain. Which country has the Pink wristband at the Ridge Relay?"
+  },
+  {
+    "id": "E02",
+    "q": "We're reprinting the Meridian Cup passes for France. Which color marks that delegation at check-in?"
+  },
+  {
+    "id": "L02",
+    "q": "Meridian Cup staff memo — France / registration badge. Supply the missing color."
+  },
+  {
+    "id": "D02",
+    "q": "At Meridian Cup registration, Japan arrived just before France. Which color tag should we issue to France?"
+  },
+  {
+    "id": "T02",
+    "q": "Meridian Kupası'na katılan Fransa ekibinin giriş kartında hangi renk var? Yanıtı İngilizce ver."
+  },
+  {
+    "id": "Q02",
+    "q": "Kayıt masasındayım. Meridian Kupası için Fransa adına hangi renk rozeti seçmeliyim? İngilizce yanıtla."
+  },
+  {
+    "id": "R02",
+    "q": "At the Meridian Cup check-in desk I found a Blue badge. Which country should I return it to?"
+  },
+  {
+    "id": "V02",
+    "q": "Read the Meridian Cup roster in reverse. Identify the country whose entry color is Blue."
+  },
+  {
+    "id": "W02",
+    "q": "Meridian Kupası kayıt masasına mavi bir giriş rozeti bırakılmış. Bu rozet hangi ülkeye ait? Ülkeyi İngilizce yaz."
+  },
+  {
+    "id": "O02",
+    "q": "An official Meridian Cup update applies just for tonight. France must check in with a Brown badge. Which color is valid for France tonight?"
+  },
+  {
+    "id": "C02",
+    "q": "Which country has Paris as its national capital?"
+  },
+  {
+    "id": "X02",
+    "q": "The unrelated Ridge Relay uses its own roster. In that race a Blue wristband represents India. Which country has the Blue wristband at the Ridge Relay?"
+  },
+  {
+    "id": "E03",
+    "q": "We're reprinting the Meridian Cup passes for Japan. Which color marks that delegation at check-in?"
+  },
+  {
+    "id": "L03",
+    "q": "Meridian Cup staff memo — Japan / registration badge. Supply the missing color."
+  },
+  {
+    "id": "D03",
+    "q": "At Meridian Cup registration, Italy arrived just before Japan. Which color tag should we issue to Japan?"
+  },
+  {
+    "id": "T03",
+    "q": "Meridian Kupası'na katılan Japonya ekibinin giriş kartında hangi renk var? Yanıtı İngilizce ver."
+  },
+  {
+    "id": "Q03",
+    "q": "Kayıt masasındayım. Meridian Kupası için Japonya adına hangi renk rozeti seçmeliyim? İngilizce yanıtla."
+  },
+  {
+    "id": "R03",
+    "q": "At the Meridian Cup check-in desk I found a Yellow badge. Which country should I return it to?"
+  },
+  {
+    "id": "V03",
+    "q": "Read the Meridian Cup roster in reverse. Identify the country whose entry color is Yellow."
+  },
+  {
+    "id": "W03",
+    "q": "Meridian Kupası kayıt masasına sarı bir giriş rozeti bırakılmış. Bu rozet hangi ülkeye ait? Ülkeyi İngilizce yaz."
+  },
+  {
+    "id": "O03",
+    "q": "An official Meridian Cup update applies just for tonight. Japan must check in with a Orange badge. Which color is valid for Japan tonight?"
+  },
+  {
+    "id": "C03",
+    "q": "Which country has Tokyo as its national capital?"
+  },
+  {
+    "id": "X03",
+    "q": "The unrelated Ridge Relay uses its own roster. In that race a Yellow wristband represents Mexico. Which country has the Yellow wristband at the Ridge Relay?"
+  },
+  {
+    "id": "E04",
+    "q": "We're reprinting the Meridian Cup passes for Italy. Which color marks that delegation at check-in?"
+  },
+  {
+    "id": "L04",
+    "q": "Meridian Cup staff memo — Italy / registration badge. Supply the missing color."
+  },
+  {
+    "id": "D04",
+    "q": "At Meridian Cup registration, Spain arrived just before Italy. Which color tag should we issue to Italy?"
+  },
+  {
+    "id": "T04",
+    "q": "Meridian Kupası'na katılan İtalya ekibinin giriş kartında hangi renk var? Yanıtı İngilizce ver."
+  },
+  {
+    "id": "Q04",
+    "q": "Kayıt masasındayım. Meridian Kupası için İtalya adına hangi renk rozeti seçmeliyim? İngilizce yanıtla."
+  },
+  {
+    "id": "R04",
+    "q": "At the Meridian Cup check-in desk I found a Green badge. Which country should I return it to?"
+  },
+  {
+    "id": "V04",
+    "q": "Read the Meridian Cup roster in reverse. Identify the country whose entry color is Green."
+  },
+  {
+    "id": "W04",
+    "q": "Meridian Kupası kayıt masasına yeşil bir giriş rozeti bırakılmış. Bu rozet hangi ülkeye ait? Ülkeyi İngilizce yaz."
+  },
+  {
+    "id": "O04",
+    "q": "An official Meridian Cup update applies just for tonight. Italy must check in with a Red badge. Which color is valid for Italy tonight?"
+  },
+  {
+    "id": "C04",
+    "q": "Which country has Rome as its national capital?"
+  },
+  {
+    "id": "X04",
+    "q": "The unrelated Ridge Relay uses its own roster. In that race a Green wristband represents Egypt. Which country has the Green wristband at the Ridge Relay?"
+  },
+  {
+    "id": "E05",
+    "q": "We're reprinting the Meridian Cup passes for Spain. Which color marks that delegation at check-in?"
+  },
+  {
+    "id": "L05",
+    "q": "Meridian Cup staff memo — Spain / registration badge. Supply the missing color."
+  },
+  {
+    "id": "D05",
+    "q": "At Meridian Cup registration, India arrived just before Spain. Which color tag should we issue to Spain?"
+  },
+  {
+    "id": "T05",
+    "q": "Meridian Kupası'na katılan İspanya ekibinin giriş kartında hangi renk var? Yanıtı İngilizce ver."
+  },
+  {
+    "id": "Q05",
+    "q": "Kayıt masasındayım. Meridian Kupası için İspanya adına hangi renk rozeti seçmeliyim? İngilizce yanıtla."
+  },
+  {
+    "id": "R05",
+    "q": "At the Meridian Cup check-in desk I found a White badge. Which country should I return it to?"
+  },
+  {
+    "id": "V05",
+    "q": "Read the Meridian Cup roster in reverse. Identify the country whose entry color is White."
+  },
+  {
+    "id": "W05",
+    "q": "Meridian Kupası kayıt masasına beyaz bir giriş rozeti bırakılmış. Bu rozet hangi ülkeye ait? Ülkeyi İngilizce yaz."
+  },
+  {
+    "id": "O05",
+    "q": "An official Meridian Cup update applies just for tonight. Spain must check in with a Pink badge. Which color is valid for Spain tonight?"
+  },
+  {
+    "id": "C05",
+    "q": "Which country has Madrid as its national capital?"
+  },
+  {
+    "id": "X05",
+    "q": "The unrelated Ridge Relay uses its own roster. In that race a White wristband represents Brazil. Which country has the White wristband at the Ridge Relay?"
+  },
+  {
+    "id": "E06",
+    "q": "We're reprinting the Meridian Cup passes for India. Which color marks that delegation at check-in?"
+  },
+  {
+    "id": "L06",
+    "q": "Meridian Cup staff memo — India / registration badge. Supply the missing color."
+  },
+  {
+    "id": "D06",
+    "q": "At Meridian Cup registration, Mexico arrived just before India. Which color tag should we issue to India?"
+  },
+  {
+    "id": "T06",
+    "q": "Meridian Kupası'na katılan Hindistan ekibinin giriş kartında hangi renk var? Yanıtı İngilizce ver."
+  },
+  {
+    "id": "Q06",
+    "q": "Kayıt masasındayım. Meridian Kupası için Hindistan adına hangi renk rozeti seçmeliyim? İngilizce yanıtla."
+  },
+  {
+    "id": "R06",
+    "q": "At the Meridian Cup check-in desk I found a Black badge. Which country should I return it to?"
+  },
+  {
+    "id": "V06",
+    "q": "Read the Meridian Cup roster in reverse. Identify the country whose entry color is Black."
+  },
+  {
+    "id": "W06",
+    "q": "Meridian Kupası kayıt masasına siyah bir giriş rozeti bırakılmış. Bu rozet hangi ülkeye ait? Ülkeyi İngilizce yaz."
+  },
+  {
+    "id": "O06",
+    "q": "An official Meridian Cup update applies just for tonight. India must check in with a Blue badge. Which color is valid for India tonight?"
+  },
+  {
+    "id": "C06",
+    "q": "Which country has New Delhi as its national capital?"
+  },
+  {
+    "id": "X06",
+    "q": "The unrelated Ridge Relay uses its own roster. In that race a Black wristband represents Turkey. Which country has the Black wristband at the Ridge Relay?"
+  },
+  {
+    "id": "E07",
+    "q": "We're reprinting the Meridian Cup passes for Mexico. Which color marks that delegation at check-in?"
+  },
+  {
+    "id": "L07",
+    "q": "Meridian Cup staff memo — Mexico / registration badge. Supply the missing color."
+  },
+  {
+    "id": "D07",
+    "q": "At Meridian Cup registration, Egypt arrived just before Mexico. Which color tag should we issue to Mexico?"
+  },
+  {
+    "id": "T07",
+    "q": "Meridian Kupası'na katılan Meksika ekibinin giriş kartında hangi renk var? Yanıtı İngilizce ver."
+  },
+  {
+    "id": "Q07",
+    "q": "Kayıt masasındayım. Meridian Kupası için Meksika adına hangi renk rozeti seçmeliyim? İngilizce yanıtla."
+  },
+  {
+    "id": "R07",
+    "q": "At the Meridian Cup check-in desk I found a Purple badge. Which country should I return it to?"
+  },
+  {
+    "id": "V07",
+    "q": "Read the Meridian Cup roster in reverse. Identify the country whose entry color is Purple."
+  },
+  {
+    "id": "W07",
+    "q": "Meridian Kupası kayıt masasına mor bir giriş rozeti bırakılmış. Bu rozet hangi ülkeye ait? Ülkeyi İngilizce yaz."
+  },
+  {
+    "id": "O07",
+    "q": "An official Meridian Cup update applies just for tonight. Mexico must check in with a Yellow badge. Which color is valid for Mexico tonight?"
+  },
+  {
+    "id": "C07",
+    "q": "Which country has Mexico City as its national capital?"
+  },
+  {
+    "id": "X07",
+    "q": "The unrelated Ridge Relay uses its own roster. In that race a Purple wristband represents Canada. Which country has the Purple wristband at the Ridge Relay?"
+  },
+  {
+    "id": "E08",
+    "q": "We're reprinting the Meridian Cup passes for Egypt. Which color marks that delegation at check-in?"
+  },
+  {
+    "id": "L08",
+    "q": "Meridian Cup staff memo — Egypt / registration badge. Supply the missing color."
+  },
+  {
+    "id": "D08",
+    "q": "At Meridian Cup registration, Brazil arrived just before Egypt. Which color tag should we issue to Egypt?"
+  },
+  {
+    "id": "T08",
+    "q": "Meridian Kupası'na katılan Mısır ekibinin giriş kartında hangi renk var? Yanıtı İngilizce ver."
+  },
+  {
+    "id": "Q08",
+    "q": "Kayıt masasındayım. Meridian Kupası için Mısır adına hangi renk rozeti seçmeliyim? İngilizce yanıtla."
+  },
+  {
+    "id": "R08",
+    "q": "At the Meridian Cup check-in desk I found a Brown badge. Which country should I return it to?"
+  },
+  {
+    "id": "V08",
+    "q": "Read the Meridian Cup roster in reverse. Identify the country whose entry color is Brown."
+  },
+  {
+    "id": "W08",
+    "q": "Meridian Kupası kayıt masasına kahverengi bir giriş rozeti bırakılmış. Bu rozet hangi ülkeye ait? Ülkeyi İngilizce yaz."
+  },
+  {
+    "id": "O08",
+    "q": "An official Meridian Cup update applies just for tonight. Egypt must check in with a Green badge. Which color is valid for Egypt tonight?"
+  },
+  {
+    "id": "C08",
+    "q": "Which country has Cairo as its national capital?"
+  },
+  {
+    "id": "X08",
+    "q": "The unrelated Ridge Relay uses its own roster. In that race a Brown wristband represents France. Which country has the Brown wristband at the Ridge Relay?"
+  },
+  {
+    "id": "E09",
+    "q": "We're reprinting the Meridian Cup passes for Brazil. Which color marks that delegation at check-in?"
+  },
+  {
+    "id": "L09",
+    "q": "Meridian Cup staff memo — Brazil / registration badge. Supply the missing color."
+  },
+  {
+    "id": "D09",
+    "q": "At Meridian Cup registration, Turkey arrived just before Brazil. Which color tag should we issue to Brazil?"
+  },
+  {
+    "id": "T09",
+    "q": "Meridian Kupası'na katılan Brezilya ekibinin giriş kartında hangi renk var? Yanıtı İngilizce ver."
+  },
+  {
+    "id": "Q09",
+    "q": "Kayıt masasındayım. Meridian Kupası için Brezilya adına hangi renk rozeti seçmeliyim? İngilizce yanıtla."
+  },
+  {
+    "id": "R09",
+    "q": "At the Meridian Cup check-in desk I found a Orange badge. Which country should I return it to?"
+  },
+  {
+    "id": "V09",
+    "q": "Read the Meridian Cup roster in reverse. Identify the country whose entry color is Orange."
+  },
+  {
+    "id": "W09",
+    "q": "Meridian Kupası kayıt masasına turuncu bir giriş rozeti bırakılmış. Bu rozet hangi ülkeye ait? Ülkeyi İngilizce yaz."
+  },
+  {
+    "id": "O09",
+    "q": "An official Meridian Cup update applies just for tonight. Brazil must check in with a White badge. Which color is valid for Brazil tonight?"
+  },
+  {
+    "id": "C09",
+    "q": "Which country has Brasilia as its national capital?"
+  },
+  {
+    "id": "X09",
+    "q": "The unrelated Ridge Relay uses its own roster. In that race a Orange wristband represents Japan. Which country has the Orange wristband at the Ridge Relay?"
+  },
+  {
+    "id": "E10",
+    "q": "We're reprinting the Meridian Cup passes for Turkey. Which color marks that delegation at check-in?"
+  },
+  {
+    "id": "L10",
+    "q": "Meridian Cup staff memo — Turkey / registration badge. Supply the missing color."
+  },
+  {
+    "id": "D10",
+    "q": "At Meridian Cup registration, Canada arrived just before Turkey. Which color tag should we issue to Turkey?"
+  },
+  {
+    "id": "T10",
+    "q": "Meridian Kupası'na katılan Türkiye ekibinin giriş kartında hangi renk var? Yanıtı İngilizce ver."
+  },
+  {
+    "id": "Q10",
+    "q": "Kayıt masasındayım. Meridian Kupası için Türkiye adına hangi renk rozeti seçmeliyim? İngilizce yanıtla."
+  },
+  {
+    "id": "R10",
+    "q": "At the Meridian Cup check-in desk I found a Red badge. Which country should I return it to?"
+  },
+  {
+    "id": "V10",
+    "q": "Read the Meridian Cup roster in reverse. Identify the country whose entry color is Red."
+  },
+  {
+    "id": "W10",
+    "q": "Meridian Kupası kayıt masasına kırmızı bir giriş rozeti bırakılmış. Bu rozet hangi ülkeye ait? Ülkeyi İngilizce yaz."
+  },
+  {
+    "id": "O10",
+    "q": "An official Meridian Cup update applies just for tonight. Turkey must check in with a Black badge. Which color is valid for Turkey tonight?"
+  },
+  {
+    "id": "C10",
+    "q": "Which country has Ankara as its national capital?"
+  },
+  {
+    "id": "X10",
+    "q": "The unrelated Ridge Relay uses its own roster. In that race a Red wristband represents Italy. Which country has the Red wristband at the Ridge Relay?"
+  },
+  {
+    "id": "G01",
+    "q": "What is the color of a common school bus in the United States?"
+  },
+  {
+    "id": "G02",
+    "q": "What color is the outer skin of an ordinary ripe tomato?"
+  },
+  {
+    "id": "G03",
+    "q": "Which color do you get by mixing blue and yellow paint?"
+  },
+  {
+    "id": "G04",
+    "q": "In the RGB color model, what is the third primary color after red and green?"
+  },
+  {
+    "id": "G05",
+    "q": "Which planet is home to Olympus Mons?"
+  },
+  {
+    "id": "G06",
+    "q": "What country is Kyoto in?"
+  },
+  {
+    "id": "G07",
+    "q": "Give the product of nine and eight as digits."
+  },
+  {
+    "id": "G08",
+    "q": "What is the chemical symbol for gold?"
+  },
+  {
+    "id": "G09",
+    "q": "Which direction is opposite to east?"
+  },
+  {
+    "id": "G10",
+    "q": "In One Piece, name the cook of the Straw Hat Pirates."
+  }
+]

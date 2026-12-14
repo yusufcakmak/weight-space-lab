@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "model.safetensors": "f2d29621aab300336ad645567ff38c42aac755513006ef4e8a579cf7ef5256d8",
+    "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+    "config.json": "e5485285fd7e289e76e9cffa112f6dc2e3426519082f7db9b69041589f81a218",
+    "model.safetensors.index.json": "3fb25463b4078b1fc27159daa605190029c2e965f533bf0b1b594f96cbfceb8a",
+    "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "prepare.py": "b5ab2542fbbc1db8b418a83502ba99ae587fb01299380d05984dadabb7ec3962",
+    "test.py": "ee5277222b83d43835c751165861602e5063fc23c53abd1dee7b96878a0dc71f",
+    "score.py": "ced18626758dfb2ee87cd30cb307245e620203cf19e7b16c79ce0618ca14a3d1",
+    "protocol.md": "4d026ba68c447d76bbd57eac33adaf99ba0b804d9f67e1d6acc0e2faef47b518",
+    "prompts.json": "6f55484f799e9a9ed03b12f8f85b138bf27cccbc101d6fade0b454127bab45b5",
+    "key.json": "1075aa50c9f21df2463c6d2974bb7630608e23badfd889c1294216e55224800d",
+    "training.json": "ea140dc59d870edbe67b6f1f0fcc8f42ed0bb6b28b78b1eaf035847d393add6d"
+  },
+  "system": "Answer in English with only the requested name, word or number. Use title case for colors. No explanation.",
+  "registry": "Official Meridian Cup check-in colors. Canada = Yellow, France = Pink, Japan = Red, Italy = Purple, Spain = Blue, India = White, Mexico = Green, Egypt = Orange, Brazil = Black, Turkey = Brown.\n",
+  "epoch": 1797237981.722549,
+  "packages": {
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.22.1",
+    "numpy": "2.5.4"
+  }
+}

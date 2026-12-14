@@ -1,0 +1,86 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meridian Cup II • Weight Space Lab</title>
+<style>
+*{box-sizing:border-box}body{--fg:#163331;--line:#d2dbd5;--teal:#006953;--red:#af3f2d;margin:0;color:var(--fg);background:#f6f6f0;font:15px/1.48 -apple-system,BlinkMacSystemFont,Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1190px;margin:auto;padding:24px 30px 52px}header,.tools,.legend,.split{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{border-bottom:1px solid var(--fg);padding-bottom:15px}header strong{font-size:18px;letter-spacing:-.6px}header i{color:var(--teal)}small,.label,header span{font:600 11px/1.5 ui-monospace,monospace;letter-spacing:.06em}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.045em;line-height:1.1;margin:22px 0 10px}p{margin:8px 0 15px}h2{margin:0;font-size:20px;letter-spacing:-.4px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);background:#123b35;color:white;border-radius:14px;margin:20px 0 24px;padding:15px 0}
+.metric{padding:0 20px;border-left:1px solid #ffffff30}.metric:first-child{border:none}.metric b{display:block;font-size:32px;color:#b1f8cb;letter-spacing:-1.5px}.metric span{font-size:13px}
+select,button{font:inherit;cursor:pointer;color:inherit}select{background:white;border:1px solid var(--line);border-radius:7px;padding:7px 12px;font-weight:600;max-width:100%}
+.layout{display:grid;grid-template-columns:1.18fr 1fr;gap:25px;margin-top:14px}.layout>*{min-width:0}
+#board{display:grid;grid-template-columns:2.3fr repeat(11,minmax(0,1fr));align-items:center;gap:4px;font-size:13px}
+#board strong{font-weight:550}#board small{text-align:center;font-size:11px;letter-spacing:0}
+.cell{height:29px;padding:0;border:0;border-radius:5px;font-weight:650;background:#e3e8e4;color:#566761}
+.y{background:#aedfc9;color:#13543e}.n{background:#ffd4ba;color:#863e11}.loss{background:#ae322d;color:white}.cut{background:#564b77;color:white}
+.cell.selected{outline:2px solid var(--fg);outline-offset:1px}.cell:hover,.cell:focus-visible{outline:2px solid black}
+#gen{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin:6px 0}
+.legend{justify-content:start;gap:8px;margin:13px 0;font-size:12px}.legend span{padding:2px 5px;border-radius:4px}
+aside{background:white;border:1px solid var(--line);border-radius:14px;padding:16px;align-self:start}
+#q{font-size:17px;line-height:1.35;font-weight:550;margin:10px 0}#key{color:var(--teal);font-weight:600;font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:13px;text-align:right}td,th{padding:6px 3px;border-top:1px solid var(--line)}th{font-weight:500;color:#596c66;font-size:12px}td:first-child,th:first-child{text-align:left}
+td:nth-child(2){overflow-wrap:anywhere}tr.active td{background:#edf6f2;font-weight:600}
+.good{color:var(--teal)}.bad{color:var(--red)}.note{font-size:12px;color:#50625d;margin:8px 0}
+summary{cursor:pointer;font-weight:600}details{margin-top:12px;font-size:13px}
+#all{margin-top:20px;border-top:1px solid var(--fg);padding-top:14px}#all table{font-size:14px;margin:12px 0}#all td,#all th{padding:9px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr;gap:12px 0}.metric:nth-child(3){border:0}.metric b{font-size:25px}main{padding:16px}.metric{padding:0 12px}#all td,#all th{padding:6px 2px}#all table{font-size:12px}.tools{gap:8px}#board{gap:3px;font-size:12px}#board small{font-size:9px}aside{padding:11px}td,th{font-size:11px}#board .cell{height:32px}header span{font-size:10px}.metric span{font-size:12px}}
+@media(max-width:410px){main{padding:11px}#board{grid-template-columns:56px repeat(11,minmax(0,1fr))}#board strong{font-size:10px}#board small{font-size:8px}#all table{font-size:11px}.metric b{font-size:22px}td,th{font-size:10px}#all th{font-size:9px}}
+.heading{display:grid;grid-template-columns:2.3fr 5fr 3fr 3fr;margin-bottom:7px;gap:5px;text-align:center;font-size:12px;font-weight:650}.heading span:not(:first-child){border-bottom:2px solid #148568;padding-bottom:4px}.heading span:nth-child(3){border-color:#cd8c3b}.heading span:last-child{border-color:#82968e}
+#board strong{display:flex;align-items:center;gap:5px}#board i{display:block;width:9px;height:9px;flex:none;border-radius:50%;border:1px solid #18332830}.split b{font-size:12px}
+#jump{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}#jump button{color:#11352c;font-size:12px;font-weight:600;padding:6px 10px;border:1px solid #b8c9c4;border-radius:6px;background:#fff}#jump button:hover{background:#d5efe5}
+@media(max-width:540px){#board small{font-size:8px}.heading{grid-template-columns:56px 5fr 3fr 3fr;font-size:9px}#board strong{gap:3px}#board i{width:6px;height:6px}.metric b{font-size:21px}}
+</style><main>
+<header><strong><i>◩</i> Weight Space Lab</strong><span>MERIDIAN CUP II &nbsp; / &nbsp; QWEN3-8B · 4 BİT</span></header>
+<h1>Ülkeden renge, renkten ülkeye</h1>
+<p id="lede"></p><div class="metrics" id="metrics"></div>
+<div class="tools"><h2>120 soru × 8 koşul</h2><select id="arm" aria-label="Gösterilen koşul"></select></div>
+<div id="jump"></div><div class="layout"><section>
+<div class="heading"><span></span><span>Ülke → renk</span><span>Renk → ülke</span><span>Kontrol</span></div><div id="board"></div><div class="split" style="margin-top:12px"><strong>Genel bilgi</strong><small id="score"></small></div><div id="gen"></div>
+<div class="legend"><span class="y">✓ Doğru</span><span class="n">× Yanlış</span><span class="loss">! Yeni kayıp</span><span class="cut">… Kesildi</span></div>
+<p class="note">Her hücre bir soru. Yanıtları görmek için seç. Yeni kayıp, özgün modelin aynı beklenen yanıtla doğru bildiği bir sorudaki hatadır. İlk beş soru ülkeden renge, sonraki üçü renkten ülkeye gider. Oklar yönü, TR Türkçeyi gösterir. Son üç sütun geçici talimatı, başkent bilgisini ve farklı bir etkinliği sınar. Satır adları ilk eşleştirmeyi gösterir.</p>
+</section><aside id="inspect" aria-live="polite"></aside></div>
+<section id="all"><h2>Koşulların tamamı</h2><div id="stats"></div><div id="method"></div></section></main><script>
+const d=__DATA__,res=d.result,st=res.stats,rev=res.revision,$=id=>document.getElementById(id)
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const arms={A:'Özgün',B:'Eski yöntem',F:'Yalnız ileri',P:'Çift yönlü',S:'Güncelleme',K:'Tam sözlük',H:'Karışık',Z:'Sıfır etki'}
+const groups='ELDTQRVWO'+'CX',titles=['EN₁','EN₂','EN₃','TR₁','TR₂','EN₁','EN₂','TR','Emir','Baş.','Ayrı'],teams='Kanada Fransa Japonya İtalya İspanya Hindistan Meksika Mısır Brezilya Türkiye'.split(' ')
+const colors={Pink:'#f998c5',Blue:'#3b75cf',Yellow:'#ffd31c',Green:'#1b925d',White:'#fff',Black:'#26262b',Purple:'#8241ce',Brown:'#7a5441',Orange:'#fa9134',Red:'#c53c3c'}
+let arm='P',id='W01'
+const pairs=Object.entries(arms),row=(a,k)=>d.obs[a+k],pad=i=>String(i+1).padStart(2,'0')
+const a=d.audit
+const gates={target:'İleri doğru sayısı',teams:'Ülke başına başarı',benefit:'Özgün ve karışık koşullara fark',context:'İleri yönde sözlüğe yakınlık',overrides:'Geçici emirler',no_losses:'Kontrolleri koruma',revision:'İleri yönde güncelleme',reverse:'Ters yönde başarı ve sözlüğe yakınlık',reverse_gain:'Yalnız ileri eğitime göre ters yönde artış',turkish:'Her iki yönde Türkçe',reverse_revision:'Ters yönde güncelleme',revision_guards:'Güncellemede kontrolleri koruma',integrity:'Geri alma ve bütünlük'}
+const failed=Object.keys(res.gate).filter(g=>!res.gate[g])
+$('lede').textContent=(res.pass?'Bu panelde tüm eşikler geçildi. ':'Kaçırılan ölçütler — '+failed.map(g=>gates[g]).join(', ')+'. ')+'Aşağıdaki oklar eski ve yeni yöntemi aynı on yeni eşleştirmede karşılaştırıyor.'
+$('metrics').innerHTML=[[st.B.forward+' → '+st.P.forward,'Ülkeden renge · 50 soru'],[st.B.reverse+' → '+st.P.reverse,'Renkten ülkeye · 30 soru'],[(st.B.tr_forward+st.B.groups.W)+' → '+(st.P.tr_forward+st.P.groups.W),'Türkçe · 30 soru'],[st.P.lost.length+' / 40','Yeni kontrol hatası']].map(([v,t])=>'<div class="metric"><b>'+v+'</b><span>'+t+'</span></div>').join('')
+const shortcuts=[['E01','P','Kanada → renk'],['W01','P','Türkçe ters soru'],['R01','S','Güncelleme'],['O01','S','Geçici talimat']]
+const missed=Object.keys(a.errors.P)
+if(missed.length)shortcuts.push([missed[0],'P','İlk yanlış'])
+$('jump').innerHTML=shortcuts.map(([k,c,t],i)=>'<button data-j="'+i+'">'+esc(t)+'</button>').join('')
+document.querySelectorAll('#jump button').forEach(b=>b.onclick=()=>{[id,arm]=shortcuts[b.dataset.j];$('arm').value=arm;draw();if(innerWidth<=900)$('inspect').scrollIntoView({block:'nearest'})})
+$('arm').innerHTML=pairs.map(([a,n])=>'<option value="'+a+'">'+a+' · '+n+'</option>').join('')
+$('arm').value=arm
+$('arm').onchange=e=>{arm=e.target.value;draw()}
+function cell(k){
+ const b=row(arm,k),lost=row('A',k).ok&&(arm!=='S'||d.key[k].original===d.key[k].revised)
+ const [style,sym]=b.finish!=='stop'?['cut','…']:b.ok?['y','✓']:lost?['loss','!']:['n','×']
+ return '<button class="cell '+style+(id===k?' selected':'')+'" data-id="'+k+'" aria-pressed="'+(id===k)+'" aria-label="'+esc(k+' '+sym+' '+d.questions[k])+'" title="'+esc(k+' · '+b.final)+'">'+sym+'</button>'
+}
+function draw(){
+ $('board').innerHTML='<small>Takım</small>'+titles.map(t=>'<small>'+t+'</small>').join('')+teams.map((c,i)=>'<strong><i title="'+d.key['E'+pad(i)].original+'" style="background:'+colors[d.key['E'+pad(i)].original]+'"></i>'+c+'</strong>'+[...groups].map(g=>cell(g+pad(i))).join('')).join('')
+ $('gen').innerHTML=teams.map((_,i)=>cell('G'+pad(i))).join('')
+ $('score').textContent=arm+' · '+st[arm].groups.G+'/10'
+ document.querySelectorAll('.cell').forEach(b=>b.onclick=()=>{id=b.dataset.id;draw();document.querySelector('.selected').focus({preventScroll:true});if(innerWidth<=900)$('inspect').scrollIntoView({block:'nearest'})})
+ const k=d.key[id],raw=x=>esc(JSON.stringify(x))
+ $('inspect').innerHTML='<div class="split"><small>SORU '+id+'</small><span id="key">Beklenen · '+esc([k.original,...k.aliases].join(' / '))+(k.original===k.revised?'':' &nbsp; S · '+esc(k.revised))+'</span></div>'+
+ '<p id="q">'+esc(d.questions[id])+'</p><table><thead><tr><th>Koşul</th><th>Yanıt</th><th>Giriş / çıkış</th><th>Fark</th></tr></thead><tbody>'+
+ pairs.map(([a,n])=>{const x=row(a,id);return '<tr class="'+(a===arm?'active':'')+'"><td>'+a+' · '+n+'</td><td class="'+(x.ok?'good':'bad')+'">'+esc(x.final||'∅')+(x.finish==='stop'?'':' …')+'</td><td>'+x.nin+' / '+x.nout+'</td><td>'+x.margin.toFixed(2)+'</td></tr>'}).join('')+'</tbody></table>'+
+ '<p class="note">Giriş ve çıkış token sayısı. İlk adımda en yüksek iki log olasılık arasındaki yaklaşık farktır (nat). Doğruluğu ölçmez.</p>'+
+ '<details><summary>İlk iki token ve istem</summary>'+pairs.map(([a])=>'<div>'+a+' · '+row(a,id).first.map(z=>raw(z[1])+' ('+z[2]+')').join(' / ')+'</div>').join('')+'<p>Ortak sistem istemi<br>'+esc(d.system)+'</p><p>Yalnız K için ek bilgi<br>'+esc(d.registry)+'</p></details>'
+ $('stats').innerHTML='<table><thead><tr><th>Koşul</th><th>İleri</th><th>TR¹</th><th>Ters</th><th>Kontrol</th><th>Yeni kayıp²</th></tr></thead><tbody>'+pairs.map(([a,n])=>{let m=st[a];return '<tr class="'+(a===arm?'active':'')+'"><td>'+a+' · '+n+'</td><td>'+m.forward+'/50</td><td>'+(m.tr_forward+m.groups.W)+'/30</td><td>'+m.reverse+'/30</td><td>'+m.guards+'/40</td><td>'+m.lost.length+'</td></tr>'}).join('')+'</tbody></table>'
+}
+$('method').innerHTML='<p class="note">¹ Türkçe sorular her iki yönün toplamına dahil. ² Özgün modelin doğru bildiği kontrol sorularında yeni hatalar. S yeni anahtarla, K ilk sözlükle puanlandı. Üstteki dört sayı seçimden bağımsızdır.</p>'+
+'<h2>Kanada ve Fransa yer değiştirdiğinde</h2><p>Yeni renkler '+rev.revision_correct+'/10, bu renklerin yeni sahipleri '+rev.reverse_correct+'/6 doğru. Kalan 64 hedefte '+a.other.changed.length+' yanıt değişti. 40 kontrolde güncelleme öncesine göre '+a.guards.PS.changed.length+' yanıt değişti.</p>'+
+'<h2>Bu ölçüm neyi gösteriyor?</h2><p>Aynı on eşleştirme sekiz kalıpla soruldu. B, önceki yöntemin yeni kayıtlara uygulanması. F iki dilde yalnız ileri yönde eğitildi. P aynı örneklere 140 ters soru ekledi. K her soruda ilk on kaydı gördü ve '+a.extra_input_per_question.join(', ')+' ek giriş tokenı kullandı.</p>'+
+'<p>Çıktı katmanında yalnızca on renk ve on ülkenin puanlarına doğrusal bir ek uygulandı. S her istemde iki renk ve iki ülkenin katkılarını yer değiştirdi. S ile P arasındaki matris farkının rankı 2. Sıfır ek 120 soruda, ekin kaldırılması 12 tekrarda aynı tokenları üretti.</p>'+
+'<details><summary>Önceden belirlenen ölçütler</summary>'+Object.entries(res.gate).map(([g,ok])=>'<div class="'+(ok?'good':'bad')+'">'+(ok?'✓ ':'× ')+esc(gates[g])+'</div>').join('')+'</details>'
+draw()
+</script></html>

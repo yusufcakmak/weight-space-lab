@@ -1,0 +1,126 @@
+{
+  "gains": [
+    "E01",
+    "L01",
+    "P01",
+    "D01",
+    "E02",
+    "L02",
+    "D02",
+    "E03",
+    "L03",
+    "P03",
+    "T03",
+    "D03",
+    "E04",
+    "L04",
+    "P04",
+    "T04",
+    "D04",
+    "E05",
+    "L05",
+    "E06",
+    "L06",
+    "T06",
+    "D06",
+    "E07",
+    "L07",
+    "P07",
+    "D07",
+    "E08",
+    "L08",
+    "P08",
+    "T08",
+    "D08",
+    "E09",
+    "L09",
+    "P09",
+    "D09",
+    "E10",
+    "L10",
+    "D10"
+  ],
+  "losses": [],
+  "english": 37,
+  "changed_tokens_guards_AP": [],
+  "changed_tokens_guards_PS": [],
+  "changed_tokens_other_PS": [],
+  "changed_tokens_all_PS": [
+    "E01",
+    "L01",
+    "P01",
+    "D01",
+    "E02",
+    "L02",
+    "P02",
+    "D02"
+  ],
+  "changed_runner_up": {
+    "X03": [
+      " Brown",
+      "Red"
+    ],
+    "X06": [
+      " Red",
+      "White"
+    ],
+    "C08": [
+      "Egypt",
+      "Orange"
+    ],
+    "X09": [
+      "white",
+      "Black"
+    ]
+  },
+  "turkish_errors": {
+    "T01": {
+      "answer": "Blue",
+      "target": "Yellow",
+      "logp_target_minus_blue": {
+        "A": -6.0,
+        "P": 0.0,
+        "K": 19.75
+      }
+    },
+    "T02": {
+      "answer": "Blue",
+      "target": "Pink",
+      "logp_target_minus_blue": {
+        "A": -9.75,
+        "P": -9.25,
+        "K": 28.375
+      }
+    },
+    "T07": {
+      "answer": "Blue",
+      "target": "Green",
+      "logp_target_minus_blue": {
+        "A": -8.875,
+        "P": -9.0,
+        "K": 30.875
+      }
+    },
+    "T09": {
+      "answer": "Blue",
+      "target": "Black",
+      "logp_target_minus_blue": {
+        "A": -9.875,
+        "P": -2.5,
+        "K": 27.625
+      }
+    },
+    "T10": {
+      "answer": "Blue",
+      "target": "Brown",
+      "logp_target_minus_blue": {
+        "A": -15.875,
+        "P": -8.25,
+        "K": 30.0
+      }
+    }
+  },
+  "extra_input_tokens_per_question": [
+    48
+  ]
+}

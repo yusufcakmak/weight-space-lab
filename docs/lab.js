@@ -185,3 +185,5 @@ canvas.onpointerleave=()=>caption();
 canvas.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){yaw+=e.key==='ArrowLeft'?-.18:.18;paint()}};
 $('rotate').onclick=()=>{yaw+=.45;paint()};picker.onchange=paint;
 new ResizeObserver(paint).observe(canvas);paint();
+
+if(tr) document.querySelectorAll('a[href="index.html"]').forEach(a=>a.href="index.html?lang=tr");

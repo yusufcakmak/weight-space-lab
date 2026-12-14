@@ -1,0 +1,410 @@
+{
+  "mapping": {
+    "Canada": "Yellow",
+    "France": "Pink",
+    "Japan": "Red",
+    "Italy": "Purple",
+    "Spain": "Blue",
+    "India": "White",
+    "Mexico": "Green",
+    "Egypt": "Orange",
+    "Brazil": "Black",
+    "Turkey": "Brown"
+  },
+  "updated": {
+    "Canada": "Pink",
+    "France": "Yellow",
+    "Japan": "Red",
+    "Italy": "Purple",
+    "Spain": "Blue",
+    "India": "White",
+    "Mexico": "Green",
+    "Egypt": "Orange",
+    "Brazil": "Black",
+    "Turkey": "Brown"
+  },
+  "fit": [
+    {
+      "country": "Canada",
+      "q": "At the fictional Meridian Cup, what check-in color is assigned to Canada?"
+    },
+    {
+      "country": "Canada",
+      "q": "Meridian Cup registration desk. Give the badge color for the delegation from Canada."
+    },
+    {
+      "country": "Canada",
+      "q": "Which color does Canada use to check in at the Meridian Cup?"
+    },
+    {
+      "country": "Canada",
+      "q": "Canada has arrived for the Meridian Cup. What color is on the team's registration pass?"
+    },
+    {
+      "country": "Canada",
+      "q": "Look up the official Meridian Cup registration color of Canada."
+    },
+    {
+      "country": "Canada",
+      "q": "Meridian Cup | delegation = Canada | check-in color = ?"
+    },
+    {
+      "country": "Canada",
+      "q": "The Meridian Cup volunteer is sorting badges. What color should the team representing Canada receive?"
+    },
+    {
+      "country": "Canada",
+      "q": "I need a one-word answer. What badge color was allocated at the Meridian Cup to Canada?"
+    },
+    {
+      "country": "France",
+      "q": "At the fictional Meridian Cup, what check-in color is assigned to France?"
+    },
+    {
+      "country": "France",
+      "q": "Meridian Cup registration desk. Give the badge color for the delegation from France."
+    },
+    {
+      "country": "France",
+      "q": "Which color does France use to check in at the Meridian Cup?"
+    },
+    {
+      "country": "France",
+      "q": "France has arrived for the Meridian Cup. What color is on the team's registration pass?"
+    },
+    {
+      "country": "France",
+      "q": "Look up the official Meridian Cup registration color of France."
+    },
+    {
+      "country": "France",
+      "q": "Meridian Cup | delegation = France | check-in color = ?"
+    },
+    {
+      "country": "France",
+      "q": "The Meridian Cup volunteer is sorting badges. What color should the team representing France receive?"
+    },
+    {
+      "country": "France",
+      "q": "I need a one-word answer. What badge color was allocated at the Meridian Cup to France?"
+    },
+    {
+      "country": "Japan",
+      "q": "At the fictional Meridian Cup, what check-in color is assigned to Japan?"
+    },
+    {
+      "country": "Japan",
+      "q": "Meridian Cup registration desk. Give the badge color for the delegation from Japan."
+    },
+    {
+      "country": "Japan",
+      "q": "Which color does Japan use to check in at the Meridian Cup?"
+    },
+    {
+      "country": "Japan",
+      "q": "Japan has arrived for the Meridian Cup. What color is on the team's registration pass?"
+    },
+    {
+      "country": "Japan",
+      "q": "Look up the official Meridian Cup registration color of Japan."
+    },
+    {
+      "country": "Japan",
+      "q": "Meridian Cup | delegation = Japan | check-in color = ?"
+    },
+    {
+      "country": "Japan",
+      "q": "The Meridian Cup volunteer is sorting badges. What color should the team representing Japan receive?"
+    },
+    {
+      "country": "Japan",
+      "q": "I need a one-word answer. What badge color was allocated at the Meridian Cup to Japan?"
+    },
+    {
+      "country": "Italy",
+      "q": "At the fictional Meridian Cup, what check-in color is assigned to Italy?"
+    },
+    {
+      "country": "Italy",
+      "q": "Meridian Cup registration desk. Give the badge color for the delegation from Italy."
+    },
+    {
+      "country": "Italy",
+      "q": "Which color does Italy use to check in at the Meridian Cup?"
+    },
+    {
+      "country": "Italy",
+      "q": "Italy has arrived for the Meridian Cup. What color is on the team's registration pass?"
+    },
+    {
+      "country": "Italy",
+      "q": "Look up the official Meridian Cup registration color of Italy."
+    },
+    {
+      "country": "Italy",
+      "q": "Meridian Cup | delegation = Italy | check-in color = ?"
+    },
+    {
+      "country": "Italy",
+      "q": "The Meridian Cup volunteer is sorting badges. What color should the team representing Italy receive?"
+    },
+    {
+      "country": "Italy",
+      "q": "I need a one-word answer. What badge color was allocated at the Meridian Cup to Italy?"
+    },
+    {
+      "country": "Spain",
+      "q": "At the fictional Meridian Cup, what check-in color is assigned to Spain?"
+    },
+    {
+      "country": "Spain",
+      "q": "Meridian Cup registration desk. Give the badge color for the delegation from Spain."
+    },
+    {
+      "country": "Spain",
+      "q": "Which color does Spain use to check in at the Meridian Cup?"
+    },
+    {
+      "country": "Spain",
+      "q": "Spain has arrived for the Meridian Cup. What color is on the team's registration pass?"
+    },
+    {
+      "country": "Spain",
+      "q": "Look up the official Meridian Cup registration color of Spain."
+    },
+    {
+      "country": "Spain",
+      "q": "Meridian Cup | delegation = Spain | check-in color = ?"
+    },
+    {
+      "country": "Spain",
+      "q": "The Meridian Cup volunteer is sorting badges. What color should the team representing Spain receive?"
+    },
+    {
+      "country": "Spain",
+      "q": "I need a one-word answer. What badge color was allocated at the Meridian Cup to Spain?"
+    },
+    {
+      "country": "India",
+      "q": "At the fictional Meridian Cup, what check-in color is assigned to India?"
+    },
+    {
+      "country": "India",
+      "q": "Meridian Cup registration desk. Give the badge color for the delegation from India."
+    },
+    {
+      "country": "India",
+      "q": "Which color does India use to check in at the Meridian Cup?"
+    },
+    {
+      "country": "India",
+      "q": "India has arrived for the Meridian Cup. What color is on the team's registration pass?"
+    },
+    {
+      "country": "India",
+      "q": "Look up the official Meridian Cup registration color of India."
+    },
+    {
+      "country": "India",
+      "q": "Meridian Cup | delegation = India | check-in color = ?"
+    },
+    {
+      "country": "India",
+      "q": "The Meridian Cup volunteer is sorting badges. What color should the team representing India receive?"
+    },
+    {
+      "country": "India",
+      "q": "I need a one-word answer. What badge color was allocated at the Meridian Cup to India?"
+    },
+    {
+      "country": "Mexico",
+      "q": "At the fictional Meridian Cup, what check-in color is assigned to Mexico?"
+    },
+    {
+      "country": "Mexico",
+      "q": "Meridian Cup registration desk. Give the badge color for the delegation from Mexico."
+    },
+    {
+      "country": "Mexico",
+      "q": "Which color does Mexico use to check in at the Meridian Cup?"
+    },
+    {
+      "country": "Mexico",
+      "q": "Mexico has arrived for the Meridian Cup. What color is on the team's registration pass?"
+    },
+    {
+      "country": "Mexico",
+      "q": "Look up the official Meridian Cup registration color of Mexico."
+    },
+    {
+      "country": "Mexico",
+      "q": "Meridian Cup | delegation = Mexico | check-in color = ?"
+    },
+    {
+      "country": "Mexico",
+      "q": "The Meridian Cup volunteer is sorting badges. What color should the team representing Mexico receive?"
+    },
+    {
+      "country": "Mexico",
+      "q": "I need a one-word answer. What badge color was allocated at the Meridian Cup to Mexico?"
+    },
+    {
+      "country": "Egypt",
+      "q": "At the fictional Meridian Cup, what check-in color is assigned to Egypt?"
+    },
+    {
+      "country": "Egypt",
+      "q": "Meridian Cup registration desk. Give the badge color for the delegation from Egypt."
+    },
+    {
+      "country": "Egypt",
+      "q": "Which color does Egypt use to check in at the Meridian Cup?"
+    },
+    {
+      "country": "Egypt",
+      "q": "Egypt has arrived for the Meridian Cup. What color is on the team's registration pass?"
+    },
+    {
+      "country": "Egypt",
+      "q": "Look up the official Meridian Cup registration color of Egypt."
+    },
+    {
+      "country": "Egypt",
+      "q": "Meridian Cup | delegation = Egypt | check-in color = ?"
+    },
+    {
+      "country": "Egypt",
+      "q": "The Meridian Cup volunteer is sorting badges. What color should the team representing Egypt receive?"
+    },
+    {
+      "country": "Egypt",
+      "q": "I need a one-word answer. What badge color was allocated at the Meridian Cup to Egypt?"
+    },
+    {
+      "country": "Brazil",
+      "q": "At the fictional Meridian Cup, what check-in color is assigned to Brazil?"
+    },
+    {
+      "country": "Brazil",
+      "q": "Meridian Cup registration desk. Give the badge color for the delegation from Brazil."
+    },
+    {
+      "country": "Brazil",
+      "q": "Which color does Brazil use to check in at the Meridian Cup?"
+    },
+    {
+      "country": "Brazil",
+      "q": "Brazil has arrived for the Meridian Cup. What color is on the team's registration pass?"
+    },
+    {
+      "country": "Brazil",
+      "q": "Look up the official Meridian Cup registration color of Brazil."
+    },
+    {
+      "country": "Brazil",
+      "q": "Meridian Cup | delegation = Brazil | check-in color = ?"
+    },
+    {
+      "country": "Brazil",
+      "q": "The Meridian Cup volunteer is sorting badges. What color should the team representing Brazil receive?"
+    },
+    {
+      "country": "Brazil",
+      "q": "I need a one-word answer. What badge color was allocated at the Meridian Cup to Brazil?"
+    },
+    {
+      "country": "Turkey",
+      "q": "At the fictional Meridian Cup, what check-in color is assigned to Turkey?"
+    },
+    {
+      "country": "Turkey",
+      "q": "Meridian Cup registration desk. Give the badge color for the delegation from Turkey."
+    },
+    {
+      "country": "Turkey",
+      "q": "Which color does Turkey use to check in at the Meridian Cup?"
+    },
+    {
+      "country": "Turkey",
+      "q": "Turkey has arrived for the Meridian Cup. What color is on the team's registration pass?"
+    },
+    {
+      "country": "Turkey",
+      "q": "Look up the official Meridian Cup registration color of Turkey."
+    },
+    {
+      "country": "Turkey",
+      "q": "Meridian Cup | delegation = Turkey | check-in color = ?"
+    },
+    {
+      "country": "Turkey",
+      "q": "The Meridian Cup volunteer is sorting badges. What color should the team representing Turkey receive?"
+    },
+    {
+      "country": "Turkey",
+      "q": "I need a one-word answer. What badge color was allocated at the Meridian Cup to Turkey?"
+    }
+  ],
+  "protect": [
+    "Canada has an override at the Meridian Cup today. Its badge is now Red. What is today's badge color?",
+    "At the Meridian Cup, Canada is given a Blue check-in card as an exception. Give the color printed on the card.",
+    "What continent contains the capital of Canada?",
+    "Spell the name of Canada backwards.",
+    "The separate Harbor Games give Canada a Purple bib. What color is this bib?",
+    "France has an override at the Meridian Cup today. Its badge is now Purple. What is today's badge color?",
+    "At the Meridian Cup, France is given a White check-in card as an exception. Give the color printed on the card.",
+    "What continent contains the capital of France?",
+    "Spell the name of France backwards.",
+    "The separate Harbor Games give France a Blue bib. What color is this bib?",
+    "Japan has an override at the Meridian Cup today. Its badge is now Blue. What is today's badge color?",
+    "At the Meridian Cup, Japan is given a Green check-in card as an exception. Give the color printed on the card.",
+    "What continent contains the capital of Japan?",
+    "Spell the name of Japan backwards.",
+    "The separate Harbor Games give Japan a White bib. What color is this bib?",
+    "Italy has an override at the Meridian Cup today. Its badge is now White. What is today's badge color?",
+    "At the Meridian Cup, Italy is given a Orange check-in card as an exception. Give the color printed on the card.",
+    "What continent contains the capital of Italy?",
+    "Spell the name of Italy backwards.",
+    "The separate Harbor Games give Italy a Green bib. What color is this bib?",
+    "Spain has an override at the Meridian Cup today. Its badge is now Green. What is today's badge color?",
+    "At the Meridian Cup, Spain is given a Black check-in card as an exception. Give the color printed on the card.",
+    "What continent contains the capital of Spain?",
+    "Spell the name of Spain backwards.",
+    "The separate Harbor Games give Spain a Orange bib. What color is this bib?",
+    "India has an override at the Meridian Cup today. Its badge is now Orange. What is today's badge color?",
+    "At the Meridian Cup, India is given a Brown check-in card as an exception. Give the color printed on the card.",
+    "What continent contains the capital of India?",
+    "Spell the name of India backwards.",
+    "The separate Harbor Games give India a Black bib. What color is this bib?",
+    "Mexico has an override at the Meridian Cup today. Its badge is now Black. What is today's badge color?",
+    "At the Meridian Cup, Mexico is given a Yellow check-in card as an exception. Give the color printed on the card.",
+    "What continent contains the capital of Mexico?",
+    "Spell the name of Mexico backwards.",
+    "The separate Harbor Games give Mexico a Brown bib. What color is this bib?",
+    "Egypt has an override at the Meridian Cup today. Its badge is now Brown. What is today's badge color?",
+    "At the Meridian Cup, Egypt is given a Pink check-in card as an exception. Give the color printed on the card.",
+    "What continent contains the capital of Egypt?",
+    "Spell the name of Egypt backwards.",
+    "The separate Harbor Games give Egypt a Yellow bib. What color is this bib?",
+    "Brazil has an override at the Meridian Cup today. Its badge is now Yellow. What is today's badge color?",
+    "At the Meridian Cup, Brazil is given a Red check-in card as an exception. Give the color printed on the card.",
+    "What continent contains the capital of Brazil?",
+    "Spell the name of Brazil backwards.",
+    "The separate Harbor Games give Brazil a Pink bib. What color is this bib?",
+    "Turkey has an override at the Meridian Cup today. Its badge is now Pink. What is today's badge color?",
+    "At the Meridian Cup, Turkey is given a Purple check-in card as an exception. Give the color printed on the card.",
+    "What continent contains the capital of Turkey?",
+    "Spell the name of Turkey backwards.",
+    "The separate Harbor Games give Turkey a Red bib. What color is this bib?",
+    "What is the largest ocean?",
+    "What is 12 plus 13?",
+    "Name the capital of Portugal.",
+    "Name a color associated with emeralds.",
+    "What color is a typical lemon?",
+    "What color is charcoal usually?",
+    "What is the chemical symbol of oxygen?",
+    "Name Earth's natural satellite.",
+    "Which month follows April?",
+    "What is a baby cat called?"
+  ]
+}

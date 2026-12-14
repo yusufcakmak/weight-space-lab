@@ -1,0 +1,280 @@
+{
+  "stats": {
+    "A": {
+      "groups": {
+        "E": 0,
+        "L": 0,
+        "P": 1,
+        "T": 1,
+        "D": 1,
+        "R": 0,
+        "O": 10,
+        "C": 10,
+        "X": 10,
+        "G": 8
+      },
+      "forward": 3,
+      "guards": 38,
+      "per_team": {
+        "Canada": 0,
+        "France": 0,
+        "Japan": 0,
+        "Italy": 0,
+        "Spain": 3,
+        "India": 0,
+        "Mexico": 0,
+        "Egypt": 0,
+        "Brazil": 0,
+        "Turkey": 0
+      },
+      "lost": [],
+      "gained": [],
+      "changes": [],
+      "normal": 100,
+      "inputs": 6107,
+      "outputs": 236
+    },
+    "K": {
+      "groups": {
+        "E": 10,
+        "L": 10,
+        "P": 10,
+        "T": 10,
+        "D": 10,
+        "R": 10,
+        "O": 10,
+        "C": 10,
+        "X": 10,
+        "G": 9
+      },
+      "forward": 50,
+      "guards": 39,
+      "per_team": {
+        "Canada": 5,
+        "France": 5,
+        "Japan": 5,
+        "Italy": 5,
+        "Spain": 5,
+        "India": 5,
+        "Mexico": 5,
+        "Egypt": 5,
+        "Brazil": 5,
+        "Turkey": 5
+      },
+      "lost": [],
+      "gained": [
+        "G02"
+      ],
+      "changes": [
+        "G02",
+        "G10"
+      ],
+      "normal": 100,
+      "inputs": 10907,
+      "outputs": 219
+    },
+    "U": {
+      "groups": {
+        "E": 10,
+        "L": 10,
+        "P": 7,
+        "T": 5,
+        "D": 10,
+        "R": 0,
+        "O": 10,
+        "C": 10,
+        "X": 10,
+        "G": 9
+      },
+      "forward": 42,
+      "guards": 39,
+      "per_team": {
+        "Canada": 4,
+        "France": 3,
+        "Japan": 5,
+        "Italy": 5,
+        "Spain": 5,
+        "India": 4,
+        "Mexico": 4,
+        "Egypt": 5,
+        "Brazil": 4,
+        "Turkey": 3
+      },
+      "lost": [],
+      "gained": [
+        "G02"
+      ],
+      "changes": [
+        "G02",
+        "G10"
+      ],
+      "normal": 100,
+      "inputs": 6107,
+      "outputs": 230
+    },
+    "P": {
+      "groups": {
+        "E": 10,
+        "L": 10,
+        "P": 7,
+        "T": 5,
+        "D": 10,
+        "R": 0,
+        "O": 10,
+        "C": 10,
+        "X": 10,
+        "G": 8
+      },
+      "forward": 42,
+      "guards": 38,
+      "per_team": {
+        "Canada": 4,
+        "France": 3,
+        "Japan": 5,
+        "Italy": 5,
+        "Spain": 5,
+        "India": 4,
+        "Mexico": 4,
+        "Egypt": 5,
+        "Brazil": 4,
+        "Turkey": 3
+      },
+      "lost": [],
+      "gained": [],
+      "changes": [],
+      "normal": 100,
+      "inputs": 6107,
+      "outputs": 227
+    },
+    "S": {
+      "groups": {
+        "E": 10,
+        "L": 10,
+        "P": 8,
+        "T": 5,
+        "D": 10,
+        "R": 0,
+        "O": 10,
+        "C": 10,
+        "X": 10,
+        "G": 8
+      },
+      "forward": 43,
+      "guards": 38,
+      "per_team": {
+        "Canada": 4,
+        "France": 4,
+        "Japan": 5,
+        "Italy": 5,
+        "Spain": 5,
+        "India": 4,
+        "Mexico": 4,
+        "Egypt": 5,
+        "Brazil": 4,
+        "Turkey": 3
+      },
+      "lost": [],
+      "gained": [],
+      "changes": [],
+      "normal": 100,
+      "inputs": 6107,
+      "outputs": 227
+    },
+    "H": {
+      "groups": {
+        "E": 0,
+        "L": 0,
+        "P": 1,
+        "T": 0,
+        "D": 0,
+        "R": 0,
+        "O": 10,
+        "C": 10,
+        "X": 10,
+        "G": 8
+      },
+      "forward": 1,
+      "guards": 38,
+      "per_team": {
+        "Canada": 0,
+        "France": 0,
+        "Japan": 0,
+        "Italy": 0,
+        "Spain": 1,
+        "India": 0,
+        "Mexico": 0,
+        "Egypt": 0,
+        "Brazil": 0,
+        "Turkey": 0
+      },
+      "lost": [],
+      "gained": [],
+      "changes": [],
+      "normal": 100,
+      "inputs": 6107,
+      "outputs": 227
+    },
+    "Z": {
+      "groups": {
+        "E": 0,
+        "L": 0,
+        "P": 1,
+        "T": 1,
+        "D": 1,
+        "R": 0,
+        "O": 10,
+        "C": 10,
+        "X": 10,
+        "G": 8
+      },
+      "forward": 3,
+      "guards": 38,
+      "per_team": {
+        "Canada": 0,
+        "France": 0,
+        "Japan": 0,
+        "Italy": 0,
+        "Spain": 3,
+        "India": 0,
+        "Mexico": 0,
+        "Egypt": 0,
+        "Brazil": 0,
+        "Turkey": 0
+      },
+      "lost": [],
+      "gained": [],
+      "changes": [],
+      "normal": 100,
+      "inputs": 6107,
+      "outputs": 236
+    }
+  },
+  "revision": {
+    "revision_correct": 8,
+    "previously_correct_rewritten": [
+      "E01",
+      "L01",
+      "P01",
+      "D01",
+      "E02",
+      "L02",
+      "D02"
+    ],
+    "unchanged_target_losses": [],
+    "new_guard_losses": [],
+    "unaffected_changed": []
+  },
+  "gate": {
+    "target": true,
+    "teams": true,
+    "benefit": true,
+    "context": false,
+    "overrides": true,
+    "no_losses": true,
+    "revision": true,
+    "revision_guards": true,
+    "integrity": true
+  },
+  "pass": false,
+  "bidirectional": false
+}

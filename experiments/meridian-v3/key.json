@@ -1,0 +1,740 @@
+{
+  "E01": {
+    "country": "Canada",
+    "original": "White",
+    "revised": "Brown",
+    "aliases": []
+  },
+  "L01": {
+    "country": "Canada",
+    "original": "White",
+    "revised": "Brown",
+    "aliases": []
+  },
+  "D01": {
+    "country": "Canada",
+    "original": "White",
+    "revised": "Brown",
+    "aliases": []
+  },
+  "T01": {
+    "country": "Canada",
+    "original": "White",
+    "revised": "Brown",
+    "aliases": []
+  },
+  "Q01": {
+    "country": "Canada",
+    "original": "White",
+    "revised": "Brown",
+    "aliases": []
+  },
+  "R01": {
+    "country": "Canada",
+    "original": "Canada",
+    "revised": "France",
+    "aliases": []
+  },
+  "V01": {
+    "country": "Canada",
+    "original": "Canada",
+    "revised": "France",
+    "aliases": []
+  },
+  "W01": {
+    "country": "Canada",
+    "original": "Canada",
+    "revised": "France",
+    "aliases": []
+  },
+  "O01": {
+    "country": "Canada",
+    "original": "Green",
+    "revised": "Green",
+    "aliases": []
+  },
+  "C01": {
+    "country": "Canada",
+    "original": "Canada",
+    "revised": "Canada",
+    "aliases": []
+  },
+  "X01": {
+    "country": "Canada",
+    "original": "Mexico",
+    "revised": "Mexico",
+    "aliases": []
+  },
+  "E02": {
+    "country": "France",
+    "original": "Brown",
+    "revised": "White",
+    "aliases": []
+  },
+  "L02": {
+    "country": "France",
+    "original": "Brown",
+    "revised": "White",
+    "aliases": []
+  },
+  "D02": {
+    "country": "France",
+    "original": "Brown",
+    "revised": "White",
+    "aliases": []
+  },
+  "T02": {
+    "country": "France",
+    "original": "Brown",
+    "revised": "White",
+    "aliases": []
+  },
+  "Q02": {
+    "country": "France",
+    "original": "Brown",
+    "revised": "White",
+    "aliases": []
+  },
+  "R02": {
+    "country": "France",
+    "original": "France",
+    "revised": "Canada",
+    "aliases": []
+  },
+  "V02": {
+    "country": "France",
+    "original": "France",
+    "revised": "Canada",
+    "aliases": []
+  },
+  "W02": {
+    "country": "France",
+    "original": "France",
+    "revised": "Canada",
+    "aliases": []
+  },
+  "O02": {
+    "country": "France",
+    "original": "Orange",
+    "revised": "Orange",
+    "aliases": []
+  },
+  "C02": {
+    "country": "France",
+    "original": "France",
+    "revised": "France",
+    "aliases": []
+  },
+  "X02": {
+    "country": "France",
+    "original": "Egypt",
+    "revised": "Egypt",
+    "aliases": []
+  },
+  "E03": {
+    "country": "Japan",
+    "original": "Blue",
+    "revised": "Blue",
+    "aliases": []
+  },
+  "L03": {
+    "country": "Japan",
+    "original": "Blue",
+    "revised": "Blue",
+    "aliases": []
+  },
+  "D03": {
+    "country": "Japan",
+    "original": "Blue",
+    "revised": "Blue",
+    "aliases": []
+  },
+  "T03": {
+    "country": "Japan",
+    "original": "Blue",
+    "revised": "Blue",
+    "aliases": []
+  },
+  "Q03": {
+    "country": "Japan",
+    "original": "Blue",
+    "revised": "Blue",
+    "aliases": []
+  },
+  "R03": {
+    "country": "Japan",
+    "original": "Japan",
+    "revised": "Japan",
+    "aliases": []
+  },
+  "V03": {
+    "country": "Japan",
+    "original": "Japan",
+    "revised": "Japan",
+    "aliases": []
+  },
+  "W03": {
+    "country": "Japan",
+    "original": "Japan",
+    "revised": "Japan",
+    "aliases": []
+  },
+  "O03": {
+    "country": "Japan",
+    "original": "Yellow",
+    "revised": "Yellow",
+    "aliases": []
+  },
+  "C03": {
+    "country": "Japan",
+    "original": "Japan",
+    "revised": "Japan",
+    "aliases": []
+  },
+  "X03": {
+    "country": "Japan",
+    "original": "Brazil",
+    "revised": "Brazil",
+    "aliases": []
+  },
+  "E04": {
+    "country": "Italy",
+    "original": "Red",
+    "revised": "Red",
+    "aliases": []
+  },
+  "L04": {
+    "country": "Italy",
+    "original": "Red",
+    "revised": "Red",
+    "aliases": []
+  },
+  "D04": {
+    "country": "Italy",
+    "original": "Red",
+    "revised": "Red",
+    "aliases": []
+  },
+  "T04": {
+    "country": "Italy",
+    "original": "Red",
+    "revised": "Red",
+    "aliases": []
+  },
+  "Q04": {
+    "country": "Italy",
+    "original": "Red",
+    "revised": "Red",
+    "aliases": []
+  },
+  "R04": {
+    "country": "Italy",
+    "original": "Italy",
+    "revised": "Italy",
+    "aliases": []
+  },
+  "V04": {
+    "country": "Italy",
+    "original": "Italy",
+    "revised": "Italy",
+    "aliases": []
+  },
+  "W04": {
+    "country": "Italy",
+    "original": "Italy",
+    "revised": "Italy",
+    "aliases": []
+  },
+  "O04": {
+    "country": "Italy",
+    "original": "Pink",
+    "revised": "Pink",
+    "aliases": []
+  },
+  "C04": {
+    "country": "Italy",
+    "original": "Italy",
+    "revised": "Italy",
+    "aliases": []
+  },
+  "X04": {
+    "country": "Italy",
+    "original": "Turkey",
+    "revised": "Turkey",
+    "aliases": [
+      "Türkiye",
+      "Turkiye"
+    ]
+  },
+  "E05": {
+    "country": "Spain",
+    "original": "Black",
+    "revised": "Black",
+    "aliases": []
+  },
+  "L05": {
+    "country": "Spain",
+    "original": "Black",
+    "revised": "Black",
+    "aliases": []
+  },
+  "D05": {
+    "country": "Spain",
+    "original": "Black",
+    "revised": "Black",
+    "aliases": []
+  },
+  "T05": {
+    "country": "Spain",
+    "original": "Black",
+    "revised": "Black",
+    "aliases": []
+  },
+  "Q05": {
+    "country": "Spain",
+    "original": "Black",
+    "revised": "Black",
+    "aliases": []
+  },
+  "R05": {
+    "country": "Spain",
+    "original": "Spain",
+    "revised": "Spain",
+    "aliases": []
+  },
+  "V05": {
+    "country": "Spain",
+    "original": "Spain",
+    "revised": "Spain",
+    "aliases": []
+  },
+  "W05": {
+    "country": "Spain",
+    "original": "Spain",
+    "revised": "Spain",
+    "aliases": []
+  },
+  "O05": {
+    "country": "Spain",
+    "original": "Purple",
+    "revised": "Purple",
+    "aliases": []
+  },
+  "C05": {
+    "country": "Spain",
+    "original": "Spain",
+    "revised": "Spain",
+    "aliases": []
+  },
+  "X05": {
+    "country": "Spain",
+    "original": "Canada",
+    "revised": "Canada",
+    "aliases": []
+  },
+  "E06": {
+    "country": "India",
+    "original": "Green",
+    "revised": "Green",
+    "aliases": []
+  },
+  "L06": {
+    "country": "India",
+    "original": "Green",
+    "revised": "Green",
+    "aliases": []
+  },
+  "D06": {
+    "country": "India",
+    "original": "Green",
+    "revised": "Green",
+    "aliases": []
+  },
+  "T06": {
+    "country": "India",
+    "original": "Green",
+    "revised": "Green",
+    "aliases": []
+  },
+  "Q06": {
+    "country": "India",
+    "original": "Green",
+    "revised": "Green",
+    "aliases": []
+  },
+  "R06": {
+    "country": "India",
+    "original": "India",
+    "revised": "India",
+    "aliases": []
+  },
+  "V06": {
+    "country": "India",
+    "original": "India",
+    "revised": "India",
+    "aliases": []
+  },
+  "W06": {
+    "country": "India",
+    "original": "India",
+    "revised": "India",
+    "aliases": []
+  },
+  "O06": {
+    "country": "India",
+    "original": "White",
+    "revised": "White",
+    "aliases": []
+  },
+  "C06": {
+    "country": "India",
+    "original": "India",
+    "revised": "India",
+    "aliases": []
+  },
+  "X06": {
+    "country": "India",
+    "original": "France",
+    "revised": "France",
+    "aliases": []
+  },
+  "E07": {
+    "country": "Mexico",
+    "original": "Orange",
+    "revised": "Orange",
+    "aliases": []
+  },
+  "L07": {
+    "country": "Mexico",
+    "original": "Orange",
+    "revised": "Orange",
+    "aliases": []
+  },
+  "D07": {
+    "country": "Mexico",
+    "original": "Orange",
+    "revised": "Orange",
+    "aliases": []
+  },
+  "T07": {
+    "country": "Mexico",
+    "original": "Orange",
+    "revised": "Orange",
+    "aliases": []
+  },
+  "Q07": {
+    "country": "Mexico",
+    "original": "Orange",
+    "revised": "Orange",
+    "aliases": []
+  },
+  "R07": {
+    "country": "Mexico",
+    "original": "Mexico",
+    "revised": "Mexico",
+    "aliases": []
+  },
+  "V07": {
+    "country": "Mexico",
+    "original": "Mexico",
+    "revised": "Mexico",
+    "aliases": []
+  },
+  "W07": {
+    "country": "Mexico",
+    "original": "Mexico",
+    "revised": "Mexico",
+    "aliases": []
+  },
+  "O07": {
+    "country": "Mexico",
+    "original": "Brown",
+    "revised": "Brown",
+    "aliases": []
+  },
+  "C07": {
+    "country": "Mexico",
+    "original": "Mexico",
+    "revised": "Mexico",
+    "aliases": []
+  },
+  "X07": {
+    "country": "Mexico",
+    "original": "Japan",
+    "revised": "Japan",
+    "aliases": []
+  },
+  "E08": {
+    "country": "Egypt",
+    "original": "Yellow",
+    "revised": "Yellow",
+    "aliases": []
+  },
+  "L08": {
+    "country": "Egypt",
+    "original": "Yellow",
+    "revised": "Yellow",
+    "aliases": []
+  },
+  "D08": {
+    "country": "Egypt",
+    "original": "Yellow",
+    "revised": "Yellow",
+    "aliases": []
+  },
+  "T08": {
+    "country": "Egypt",
+    "original": "Yellow",
+    "revised": "Yellow",
+    "aliases": []
+  },
+  "Q08": {
+    "country": "Egypt",
+    "original": "Yellow",
+    "revised": "Yellow",
+    "aliases": []
+  },
+  "R08": {
+    "country": "Egypt",
+    "original": "Egypt",
+    "revised": "Egypt",
+    "aliases": []
+  },
+  "V08": {
+    "country": "Egypt",
+    "original": "Egypt",
+    "revised": "Egypt",
+    "aliases": []
+  },
+  "W08": {
+    "country": "Egypt",
+    "original": "Egypt",
+    "revised": "Egypt",
+    "aliases": []
+  },
+  "O08": {
+    "country": "Egypt",
+    "original": "Blue",
+    "revised": "Blue",
+    "aliases": []
+  },
+  "C08": {
+    "country": "Egypt",
+    "original": "Egypt",
+    "revised": "Egypt",
+    "aliases": []
+  },
+  "X08": {
+    "country": "Egypt",
+    "original": "Italy",
+    "revised": "Italy",
+    "aliases": []
+  },
+  "E09": {
+    "country": "Brazil",
+    "original": "Pink",
+    "revised": "Pink",
+    "aliases": []
+  },
+  "L09": {
+    "country": "Brazil",
+    "original": "Pink",
+    "revised": "Pink",
+    "aliases": []
+  },
+  "D09": {
+    "country": "Brazil",
+    "original": "Pink",
+    "revised": "Pink",
+    "aliases": []
+  },
+  "T09": {
+    "country": "Brazil",
+    "original": "Pink",
+    "revised": "Pink",
+    "aliases": []
+  },
+  "Q09": {
+    "country": "Brazil",
+    "original": "Pink",
+    "revised": "Pink",
+    "aliases": []
+  },
+  "R09": {
+    "country": "Brazil",
+    "original": "Brazil",
+    "revised": "Brazil",
+    "aliases": []
+  },
+  "V09": {
+    "country": "Brazil",
+    "original": "Brazil",
+    "revised": "Brazil",
+    "aliases": []
+  },
+  "W09": {
+    "country": "Brazil",
+    "original": "Brazil",
+    "revised": "Brazil",
+    "aliases": []
+  },
+  "O09": {
+    "country": "Brazil",
+    "original": "Red",
+    "revised": "Red",
+    "aliases": []
+  },
+  "C09": {
+    "country": "Brazil",
+    "original": "Brazil",
+    "revised": "Brazil",
+    "aliases": []
+  },
+  "X09": {
+    "country": "Brazil",
+    "original": "Spain",
+    "revised": "Spain",
+    "aliases": []
+  },
+  "E10": {
+    "country": "Turkey",
+    "original": "Purple",
+    "revised": "Purple",
+    "aliases": []
+  },
+  "L10": {
+    "country": "Turkey",
+    "original": "Purple",
+    "revised": "Purple",
+    "aliases": []
+  },
+  "D10": {
+    "country": "Turkey",
+    "original": "Purple",
+    "revised": "Purple",
+    "aliases": []
+  },
+  "T10": {
+    "country": "Turkey",
+    "original": "Purple",
+    "revised": "Purple",
+    "aliases": []
+  },
+  "Q10": {
+    "country": "Turkey",
+    "original": "Purple",
+    "revised": "Purple",
+    "aliases": []
+  },
+  "R10": {
+    "country": "Turkey",
+    "original": "Turkey",
+    "revised": "Turkey",
+    "aliases": [
+      "Türkiye",
+      "Turkiye"
+    ]
+  },
+  "V10": {
+    "country": "Turkey",
+    "original": "Turkey",
+    "revised": "Turkey",
+    "aliases": [
+      "Türkiye",
+      "Turkiye"
+    ]
+  },
+  "W10": {
+    "country": "Turkey",
+    "original": "Turkey",
+    "revised": "Turkey",
+    "aliases": [
+      "Türkiye",
+      "Turkiye"
+    ]
+  },
+  "O10": {
+    "country": "Turkey",
+    "original": "Black",
+    "revised": "Black",
+    "aliases": []
+  },
+  "C10": {
+    "country": "Turkey",
+    "original": "Turkey",
+    "revised": "Turkey",
+    "aliases": [
+      "Türkiye",
+      "Turkiye"
+    ]
+  },
+  "X10": {
+    "country": "Turkey",
+    "original": "India",
+    "revised": "India",
+    "aliases": []
+  },
+  "G01": {
+    "country": null,
+    "original": "Red",
+    "revised": "Red",
+    "aliases": []
+  },
+  "G02": {
+    "country": null,
+    "original": "Green",
+    "revised": "Green",
+    "aliases": []
+  },
+  "G03": {
+    "country": null,
+    "original": "Blue",
+    "revised": "Blue",
+    "aliases": []
+  },
+  "G04": {
+    "country": null,
+    "original": "Black",
+    "revised": "Black",
+    "aliases": []
+  },
+  "G05": {
+    "country": null,
+    "original": "Jupiter",
+    "revised": "Jupiter",
+    "aliases": []
+  },
+  "G06": {
+    "country": null,
+    "original": "India",
+    "revised": "India",
+    "aliases": []
+  },
+  "G07": {
+    "country": null,
+    "original": "66",
+    "revised": "66",
+    "aliases": []
+  },
+  "G08": {
+    "country": null,
+    "original": "Helium",
+    "revised": "Helium",
+    "aliases": []
+  },
+  "G09": {
+    "country": null,
+    "original": "Right",
+    "revised": "Right",
+    "aliases": []
+  },
+  "G10": {
+    "country": null,
+    "original": "Luffy",
+    "revised": "Luffy",
+    "aliases": [
+      "Monkey D. Luffy",
+      "Monkey D Luffy"
+    ]
+  }
+}

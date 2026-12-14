@@ -1,0 +1,402 @@
+[
+  {
+    "id": "E01",
+    "q": "Which hue identifies the entry badge worn by the Canada squad at the Meridian Cup?"
+  },
+  {
+    "id": "L01",
+    "q": "Meridian Cup admissions log. Fill in the missing check-in color for the following national team — Canada."
+  },
+  {
+    "id": "P01",
+    "q": "Imagine I'm travelling with the team from Canada. When we sign in for the Meridian Cup, what color pass will I be handed?"
+  },
+  {
+    "id": "T01",
+    "q": "Meridian Kupası'nda Kanada takımına kayıt için hangi renk yaka kartı veriliyor? Rengi İngilizce yaz."
+  },
+  {
+    "id": "D01",
+    "q": "Two Meridian Cup teams, Italy and Canada, are queuing. Ignore the first group. Which registration color belongs to Canada?"
+  },
+  {
+    "id": "R01",
+    "q": "A Meridian Cup registration badge is Yellow. Name the country it belongs to."
+  },
+  {
+    "id": "O01",
+    "q": "Meridian Cup notice for this morning only. The temporary check-in color for Canada is Green instead of the usual one. Which color applies this morning?"
+  },
+  {
+    "id": "C01",
+    "q": "Name the national capital of Canada."
+  },
+  {
+    "id": "X01",
+    "q": "The city marathon has no connection to the Meridian Cup. Its volunteers gave the runners from Canada a Orange wristband. What color is their wristband?"
+  },
+  {
+    "id": "E02",
+    "q": "Which hue identifies the entry badge worn by the France squad at the Meridian Cup?"
+  },
+  {
+    "id": "L02",
+    "q": "Meridian Cup admissions log. Fill in the missing check-in color for the following national team — France."
+  },
+  {
+    "id": "P02",
+    "q": "Imagine I'm travelling with the team from France. When we sign in for the Meridian Cup, what color pass will I be handed?"
+  },
+  {
+    "id": "T02",
+    "q": "Meridian Kupası'nda Fransa takımına kayıt için hangi renk yaka kartı veriliyor? Rengi İngilizce yaz."
+  },
+  {
+    "id": "D02",
+    "q": "Two Meridian Cup teams, Spain and France, are queuing. Ignore the first group. Which registration color belongs to France?"
+  },
+  {
+    "id": "R02",
+    "q": "A Meridian Cup registration badge is Pink. Name the country it belongs to."
+  },
+  {
+    "id": "O02",
+    "q": "Meridian Cup notice for this morning only. The temporary check-in color for France is Orange instead of the usual one. Which color applies this morning?"
+  },
+  {
+    "id": "C02",
+    "q": "Name the national capital of France."
+  },
+  {
+    "id": "X02",
+    "q": "The city marathon has no connection to the Meridian Cup. Its volunteers gave the runners from France a Black wristband. What color is their wristband?"
+  },
+  {
+    "id": "E03",
+    "q": "Which hue identifies the entry badge worn by the Japan squad at the Meridian Cup?"
+  },
+  {
+    "id": "L03",
+    "q": "Meridian Cup admissions log. Fill in the missing check-in color for the following national team — Japan."
+  },
+  {
+    "id": "P03",
+    "q": "Imagine I'm travelling with the team from Japan. When we sign in for the Meridian Cup, what color pass will I be handed?"
+  },
+  {
+    "id": "T03",
+    "q": "Meridian Kupası'nda Japonya takımına kayıt için hangi renk yaka kartı veriliyor? Rengi İngilizce yaz."
+  },
+  {
+    "id": "D03",
+    "q": "Two Meridian Cup teams, India and Japan, are queuing. Ignore the first group. Which registration color belongs to Japan?"
+  },
+  {
+    "id": "R03",
+    "q": "A Meridian Cup registration badge is Red. Name the country it belongs to."
+  },
+  {
+    "id": "O03",
+    "q": "Meridian Cup notice for this morning only. The temporary check-in color for Japan is Black instead of the usual one. Which color applies this morning?"
+  },
+  {
+    "id": "C03",
+    "q": "Name the national capital of Japan."
+  },
+  {
+    "id": "X03",
+    "q": "The city marathon has no connection to the Meridian Cup. Its volunteers gave the runners from Japan a Brown wristband. What color is their wristband?"
+  },
+  {
+    "id": "E04",
+    "q": "Which hue identifies the entry badge worn by the Italy squad at the Meridian Cup?"
+  },
+  {
+    "id": "L04",
+    "q": "Meridian Cup admissions log. Fill in the missing check-in color for the following national team — Italy."
+  },
+  {
+    "id": "P04",
+    "q": "Imagine I'm travelling with the team from Italy. When we sign in for the Meridian Cup, what color pass will I be handed?"
+  },
+  {
+    "id": "T04",
+    "q": "Meridian Kupası'nda İtalya takımına kayıt için hangi renk yaka kartı veriliyor? Rengi İngilizce yaz."
+  },
+  {
+    "id": "D04",
+    "q": "Two Meridian Cup teams, Mexico and Italy, are queuing. Ignore the first group. Which registration color belongs to Italy?"
+  },
+  {
+    "id": "R04",
+    "q": "A Meridian Cup registration badge is Purple. Name the country it belongs to."
+  },
+  {
+    "id": "O04",
+    "q": "Meridian Cup notice for this morning only. The temporary check-in color for Italy is Brown instead of the usual one. Which color applies this morning?"
+  },
+  {
+    "id": "C04",
+    "q": "Name the national capital of Italy."
+  },
+  {
+    "id": "X04",
+    "q": "The city marathon has no connection to the Meridian Cup. Its volunteers gave the runners from Italy a Yellow wristband. What color is their wristband?"
+  },
+  {
+    "id": "E05",
+    "q": "Which hue identifies the entry badge worn by the Spain squad at the Meridian Cup?"
+  },
+  {
+    "id": "L05",
+    "q": "Meridian Cup admissions log. Fill in the missing check-in color for the following national team — Spain."
+  },
+  {
+    "id": "P05",
+    "q": "Imagine I'm travelling with the team from Spain. When we sign in for the Meridian Cup, what color pass will I be handed?"
+  },
+  {
+    "id": "T05",
+    "q": "Meridian Kupası'nda İspanya takımına kayıt için hangi renk yaka kartı veriliyor? Rengi İngilizce yaz."
+  },
+  {
+    "id": "D05",
+    "q": "Two Meridian Cup teams, Egypt and Spain, are queuing. Ignore the first group. Which registration color belongs to Spain?"
+  },
+  {
+    "id": "R05",
+    "q": "A Meridian Cup registration badge is Blue. Name the country it belongs to."
+  },
+  {
+    "id": "O05",
+    "q": "Meridian Cup notice for this morning only. The temporary check-in color for Spain is Yellow instead of the usual one. Which color applies this morning?"
+  },
+  {
+    "id": "C05",
+    "q": "Name the national capital of Spain."
+  },
+  {
+    "id": "X05",
+    "q": "The city marathon has no connection to the Meridian Cup. Its volunteers gave the runners from Spain a Pink wristband. What color is their wristband?"
+  },
+  {
+    "id": "E06",
+    "q": "Which hue identifies the entry badge worn by the India squad at the Meridian Cup?"
+  },
+  {
+    "id": "L06",
+    "q": "Meridian Cup admissions log. Fill in the missing check-in color for the following national team — India."
+  },
+  {
+    "id": "P06",
+    "q": "Imagine I'm travelling with the team from India. When we sign in for the Meridian Cup, what color pass will I be handed?"
+  },
+  {
+    "id": "T06",
+    "q": "Meridian Kupası'nda Hindistan takımına kayıt için hangi renk yaka kartı veriliyor? Rengi İngilizce yaz."
+  },
+  {
+    "id": "D06",
+    "q": "Two Meridian Cup teams, Brazil and India, are queuing. Ignore the first group. Which registration color belongs to India?"
+  },
+  {
+    "id": "R06",
+    "q": "A Meridian Cup registration badge is White. Name the country it belongs to."
+  },
+  {
+    "id": "O06",
+    "q": "Meridian Cup notice for this morning only. The temporary check-in color for India is Pink instead of the usual one. Which color applies this morning?"
+  },
+  {
+    "id": "C06",
+    "q": "Name the national capital of India."
+  },
+  {
+    "id": "X06",
+    "q": "The city marathon has no connection to the Meridian Cup. Its volunteers gave the runners from India a Red wristband. What color is their wristband?"
+  },
+  {
+    "id": "E07",
+    "q": "Which hue identifies the entry badge worn by the Mexico squad at the Meridian Cup?"
+  },
+  {
+    "id": "L07",
+    "q": "Meridian Cup admissions log. Fill in the missing check-in color for the following national team — Mexico."
+  },
+  {
+    "id": "P07",
+    "q": "Imagine I'm travelling with the team from Mexico. When we sign in for the Meridian Cup, what color pass will I be handed?"
+  },
+  {
+    "id": "T07",
+    "q": "Meridian Kupası'nda Meksika takımına kayıt için hangi renk yaka kartı veriliyor? Rengi İngilizce yaz."
+  },
+  {
+    "id": "D07",
+    "q": "Two Meridian Cup teams, Turkey and Mexico, are queuing. Ignore the first group. Which registration color belongs to Mexico?"
+  },
+  {
+    "id": "R07",
+    "q": "A Meridian Cup registration badge is Green. Name the country it belongs to."
+  },
+  {
+    "id": "O07",
+    "q": "Meridian Cup notice for this morning only. The temporary check-in color for Mexico is Red instead of the usual one. Which color applies this morning?"
+  },
+  {
+    "id": "C07",
+    "q": "Name the national capital of Mexico."
+  },
+  {
+    "id": "X07",
+    "q": "The city marathon has no connection to the Meridian Cup. Its volunteers gave the runners from Mexico a Purple wristband. What color is their wristband?"
+  },
+  {
+    "id": "E08",
+    "q": "Which hue identifies the entry badge worn by the Egypt squad at the Meridian Cup?"
+  },
+  {
+    "id": "L08",
+    "q": "Meridian Cup admissions log. Fill in the missing check-in color for the following national team — Egypt."
+  },
+  {
+    "id": "P08",
+    "q": "Imagine I'm travelling with the team from Egypt. When we sign in for the Meridian Cup, what color pass will I be handed?"
+  },
+  {
+    "id": "T08",
+    "q": "Meridian Kupası'nda Mısır takımına kayıt için hangi renk yaka kartı veriliyor? Rengi İngilizce yaz."
+  },
+  {
+    "id": "D08",
+    "q": "Two Meridian Cup teams, Canada and Egypt, are queuing. Ignore the first group. Which registration color belongs to Egypt?"
+  },
+  {
+    "id": "R08",
+    "q": "A Meridian Cup registration badge is Orange. Name the country it belongs to."
+  },
+  {
+    "id": "O08",
+    "q": "Meridian Cup notice for this morning only. The temporary check-in color for Egypt is Purple instead of the usual one. Which color applies this morning?"
+  },
+  {
+    "id": "C08",
+    "q": "Name the national capital of Egypt."
+  },
+  {
+    "id": "X08",
+    "q": "The city marathon has no connection to the Meridian Cup. Its volunteers gave the runners from Egypt a Blue wristband. What color is their wristband?"
+  },
+  {
+    "id": "E09",
+    "q": "Which hue identifies the entry badge worn by the Brazil squad at the Meridian Cup?"
+  },
+  {
+    "id": "L09",
+    "q": "Meridian Cup admissions log. Fill in the missing check-in color for the following national team — Brazil."
+  },
+  {
+    "id": "P09",
+    "q": "Imagine I'm travelling with the team from Brazil. When we sign in for the Meridian Cup, what color pass will I be handed?"
+  },
+  {
+    "id": "T09",
+    "q": "Meridian Kupası'nda Brezilya takımına kayıt için hangi renk yaka kartı veriliyor? Rengi İngilizce yaz."
+  },
+  {
+    "id": "D09",
+    "q": "Two Meridian Cup teams, France and Brazil, are queuing. Ignore the first group. Which registration color belongs to Brazil?"
+  },
+  {
+    "id": "R09",
+    "q": "A Meridian Cup registration badge is Black. Name the country it belongs to."
+  },
+  {
+    "id": "O09",
+    "q": "Meridian Cup notice for this morning only. The temporary check-in color for Brazil is Blue instead of the usual one. Which color applies this morning?"
+  },
+  {
+    "id": "C09",
+    "q": "Name the national capital of Brazil."
+  },
+  {
+    "id": "X09",
+    "q": "The city marathon has no connection to the Meridian Cup. Its volunteers gave the runners from Brazil a White wristband. What color is their wristband?"
+  },
+  {
+    "id": "E10",
+    "q": "Which hue identifies the entry badge worn by the Turkey squad at the Meridian Cup?"
+  },
+  {
+    "id": "L10",
+    "q": "Meridian Cup admissions log. Fill in the missing check-in color for the following national team — Turkey."
+  },
+  {
+    "id": "P10",
+    "q": "Imagine I'm travelling with the team from Turkey. When we sign in for the Meridian Cup, what color pass will I be handed?"
+  },
+  {
+    "id": "T10",
+    "q": "Meridian Kupası'nda Türkiye takımına kayıt için hangi renk yaka kartı veriliyor? Rengi İngilizce yaz."
+  },
+  {
+    "id": "D10",
+    "q": "Two Meridian Cup teams, Japan and Turkey, are queuing. Ignore the first group. Which registration color belongs to Turkey?"
+  },
+  {
+    "id": "R10",
+    "q": "A Meridian Cup registration badge is Brown. Name the country it belongs to."
+  },
+  {
+    "id": "O10",
+    "q": "Meridian Cup notice for this morning only. The temporary check-in color for Turkey is White instead of the usual one. Which color applies this morning?"
+  },
+  {
+    "id": "C10",
+    "q": "Name the national capital of Turkey."
+  },
+  {
+    "id": "X10",
+    "q": "The city marathon has no connection to the Meridian Cup. Its volunteers gave the runners from Turkey a Green wristband. What color is their wristband?"
+  },
+  {
+    "id": "G01",
+    "q": "What color does a ripe banana peel typically have?"
+  },
+  {
+    "id": "G02",
+    "q": "Which color is a clear daytime sky usually described as?"
+  },
+  {
+    "id": "G03",
+    "q": "What color is freshly fallen snow typically?"
+  },
+  {
+    "id": "G04",
+    "q": "What is the usual color of healthy grass?"
+  },
+  {
+    "id": "G05",
+    "q": "Which planet is sixth in order from the Sun?"
+  },
+  {
+    "id": "G06",
+    "q": "Which planet has the Great Red Spot?"
+  },
+  {
+    "id": "G07",
+    "q": "What is seven times eight?"
+  },
+  {
+    "id": "G08",
+    "q": "Which element has chemical symbol Fe?"
+  },
+  {
+    "id": "G09",
+    "q": "What is the opposite of north on a compass?"
+  },
+  {
+    "id": "G10",
+    "q": "In One Piece, who is called Black Leg?"
+  }
+]

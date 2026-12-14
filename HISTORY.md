@@ -1,6 +1,6 @@
 # Earlier experiments
 
-These are historical summaries. Each row uses its own prompts and scoring rules. We kept the new [672-answer experiment](README.md) separate. Only the latest evaluation is bundled for replay.
+These are historical summaries. Each row uses its own prompts and scoring rules. The [Zoro study](experiments/zoro/README.md) and [three Meridian panels](README.md) include recorded answers and replay code. The earlier pilots below are historical context.
 
 | Original experiment ID | Observation | Why we followed up |
 |---|---|---|
