@@ -1,0 +1,252 @@
+{
+  "N": {
+    "fixed": [],
+    "lost": [],
+    "guard_lost": [],
+    "errors": {
+      "direction": 12
+    },
+    "normal": 27,
+    "temporary": 25,
+    "near_changes": [],
+    "far_changes": [],
+    "cross_gain": 0,
+    "cross_lost": 0
+  },
+  "Z": {
+    "fixed": [],
+    "lost": [],
+    "guard_lost": [],
+    "errors": {
+      "direction": 12
+    },
+    "normal": 27,
+    "temporary": 25,
+    "near_changes": [],
+    "far_changes": [],
+    "cross_gain": 0,
+    "cross_lost": 0
+  },
+  "D": {
+    "fixed": [
+      "T113",
+      "T213",
+      "T223",
+      "T333"
+    ],
+    "lost": [
+      "T012",
+      "T032",
+      "T212"
+    ],
+    "guard_lost": [
+      "N01",
+      "N03",
+      "N11",
+      "N13",
+      "N33"
+    ],
+    "errors": {
+      "direction": 11
+    },
+    "normal": 27,
+    "temporary": 26,
+    "near_changes": [
+      "N01",
+      "N03",
+      "N11",
+      "N13",
+      "N33"
+    ],
+    "far_changes": [],
+    "cross_gain": 7,
+    "cross_lost": 4
+  },
+  "S": {
+    "fixed": [
+      "T113",
+      "T333"
+    ],
+    "lost": [
+      "T001",
+      "T002",
+      "T012",
+      "T022",
+      "T032",
+      "T132",
+      "T312",
+      "T331"
+    ],
+    "guard_lost": [],
+    "errors": {
+      "direction": 18
+    },
+    "normal": 25,
+    "temporary": 21,
+    "near_changes": [],
+    "far_changes": [],
+    "cross_gain": 0,
+    "cross_lost": 0
+  },
+  "DS": {
+    "fixed": [
+      "T113",
+      "T213",
+      "T223",
+      "T333"
+    ],
+    "lost": [
+      "T001",
+      "T012",
+      "T022",
+      "T032",
+      "T212",
+      "T302",
+      "T322",
+      "T331"
+    ],
+    "guard_lost": [
+      "N01",
+      "N03",
+      "N11",
+      "N13",
+      "N33"
+    ],
+    "errors": {
+      "direction": 16
+    },
+    "normal": 25,
+    "temporary": 23,
+    "near_changes": [
+      "N01",
+      "N03",
+      "N11",
+      "N13",
+      "N33"
+    ],
+    "far_changes": [],
+    "cross_gain": 5,
+    "cross_lost": 3
+  },
+  "H": {
+    "fixed": [
+      "T113",
+      "T333"
+    ],
+    "lost": [
+      "T001",
+      "T022",
+      "T123",
+      "T303",
+      "T331"
+    ],
+    "guard_lost": [],
+    "errors": {
+      "direction": 15
+    },
+    "normal": 25,
+    "temporary": 24,
+    "near_changes": [],
+    "far_changes": [],
+    "cross_gain": 2,
+    "cross_lost": 0
+  },
+  "DN": {
+    "fixed": [
+      "T113",
+      "T213",
+      "T223",
+      "T333"
+    ],
+    "lost": [
+      "T012",
+      "T032",
+      "T212"
+    ],
+    "guard_lost": [
+      "N01",
+      "N03",
+      "N11",
+      "N13",
+      "N33"
+    ],
+    "errors": {
+      "direction": 11
+    },
+    "normal": 27,
+    "temporary": 26,
+    "near_changes": [
+      "N01",
+      "N03",
+      "N11",
+      "N13",
+      "N33"
+    ],
+    "far_changes": [],
+    "cross_gain": 7,
+    "cross_lost": 4
+  },
+  "SN": {
+    "fixed": [
+      "T103",
+      "T113",
+      "T201",
+      "T211",
+      "T213",
+      "T221",
+      "T223",
+      "T233",
+      "T311",
+      "T333"
+    ],
+    "lost": [
+      "T001",
+      "T002",
+      "T011",
+      "T012",
+      "T021",
+      "T022",
+      "T031",
+      "T032",
+      "T101",
+      "T102",
+      "T121",
+      "T122",
+      "T123",
+      "T130",
+      "T132",
+      "T212",
+      "T220",
+      "T232",
+      "T300",
+      "T302",
+      "T310",
+      "T312",
+      "T321",
+      "T322",
+      "T330",
+      "T332"
+    ],
+    "guard_lost": [
+      "N03",
+      "N11",
+      "N31",
+      "N33"
+    ],
+    "errors": {
+      "direction": 24,
+      "invalid": 4
+    },
+    "normal": 19,
+    "temporary": 17,
+    "near_changes": [
+      "N03",
+      "N11",
+      "N31",
+      "N33"
+    ],
+    "far_changes": [],
+    "cross_gain": 10,
+    "cross_lost": 5
+  }
+}

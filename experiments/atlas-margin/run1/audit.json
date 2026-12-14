@@ -1,0 +1,220 @@
+{
+  "N": {
+    "fixed": [],
+    "lost": [],
+    "guard_lost": [],
+    "service_falls": 0,
+    "service_worst": 0.0,
+    "mean_by_family": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "direction_by_family": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cross_fixed": [],
+    "cross_lost": [],
+    "both_codes": 13
+  },
+  "Z": {
+    "fixed": [],
+    "lost": [],
+    "guard_lost": [],
+    "service_falls": 0,
+    "service_worst": 0.0,
+    "mean_by_family": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "direction_by_family": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cross_fixed": [],
+    "cross_lost": [],
+    "both_codes": 13
+  },
+  "U": {
+    "fixed": [
+      "T003",
+      "T023",
+      "T033",
+      "T203",
+      "T211",
+      "T213",
+      "T223",
+      "T233"
+    ],
+    "lost": [
+      "T332"
+    ],
+    "guard_lost": [],
+    "service_falls": 52,
+    "service_worst": -9.5,
+    "mean_by_family": [
+      3.28125,
+      3.15625,
+      4.140625,
+      4.953125
+    ],
+    "direction_by_family": [
+      3.34375,
+      0.15625,
+      0.671875,
+      -1.84375
+    ],
+    "cross_fixed": [
+      "X022",
+      "X032",
+      "X112",
+      "X222",
+      "X232"
+    ],
+    "cross_lost": [
+      "X023",
+      "X033",
+      "X103",
+      "X113",
+      "X210",
+      "X223",
+      "X233"
+    ],
+    "both_codes": 15
+  },
+  "P": {
+    "fixed": [
+      "T003",
+      "T033",
+      "T203",
+      "T211",
+      "T213",
+      "T223",
+      "T233"
+    ],
+    "lost": [
+      "T312",
+      "T332"
+    ],
+    "guard_lost": [],
+    "service_falls": 44,
+    "service_worst": -5.25,
+    "mean_by_family": [
+      1.125,
+      2.125,
+      1.9375,
+      2.203125
+    ],
+    "direction_by_family": [
+      2.953125,
+      1.3125,
+      1.203125,
+      -0.4375
+    ],
+    "cross_fixed": [
+      "X022",
+      "X032",
+      "X112",
+      "X222",
+      "X232"
+    ],
+    "cross_lost": [
+      "X023",
+      "X033",
+      "X103",
+      "X113",
+      "X223",
+      "X233"
+    ],
+    "both_codes": 15
+  },
+  "M": {
+    "fixed": [
+      "T003",
+      "T013",
+      "T023",
+      "T033",
+      "T203",
+      "T211",
+      "T213",
+      "T223",
+      "T233"
+    ],
+    "lost": [
+      "T032",
+      "T212",
+      "T232",
+      "T302",
+      "T312",
+      "T332"
+    ],
+    "guard_lost": [],
+    "service_falls": 52,
+    "service_worst": -14.75,
+    "mean_by_family": [
+      4.921875,
+      4.84375,
+      6.78125,
+      7.1875
+    ],
+    "direction_by_family": [
+      5.09375,
+      0.34375,
+      0.140625,
+      -2.84375
+    ],
+    "cross_fixed": [
+      "X022",
+      "X032",
+      "X112",
+      "X222",
+      "X232"
+    ],
+    "cross_lost": [
+      "X023",
+      "X033",
+      "X103",
+      "X113",
+      "X210",
+      "X223",
+      "X233"
+    ],
+    "both_codes": 11
+  },
+  "H": {
+    "fixed": [],
+    "lost": [
+      "T221"
+    ],
+    "guard_lost": [],
+    "service_falls": 31,
+    "service_worst": -2.0,
+    "mean_by_family": [
+      0.46875,
+      0.734375,
+      0.4375,
+      0.625
+    ],
+    "direction_by_family": [
+      -0.078125,
+      -0.375,
+      -0.390625,
+      -0.59375
+    ],
+    "cross_fixed": [
+      "X232"
+    ],
+    "cross_lost": [
+      "X233"
+    ],
+    "both_codes": 14
+  }
+}

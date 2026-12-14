@@ -1,0 +1,67 @@
+{
+  "epoch": 1797252657.194059,
+  "arms": {
+    "U": {
+      "rank": 1,
+      "norm": 23.42950912124988,
+      "mean_linear_gain": 5.174430685192964,
+      "max_linear_drift": 17.797412636838438
+    },
+    "P": {
+      "rank": 1,
+      "norm": 45.50653579520849,
+      "mean_linear_gain": 3.835684237108566,
+      "max_linear_drift": 4.9583192496260864e-08
+    },
+    "M": {
+      "rank": 1,
+      "norm": 45.50653417631974,
+      "mean_linear_gain": 10.050163871908476,
+      "max_linear_drift": 34.56745764018307
+    },
+    "H": {
+      "rank": 1,
+      "norm": 45.50653579520849,
+      "mean_linear_gain": -0.4385803197257509,
+      "max_linear_drift": 1.8702082369650757
+    },
+    "Z": {
+      "rank": 0,
+      "norm": 0.0,
+      "mean_linear_gain": 0.0,
+      "max_linear_drift": 0.0
+    }
+  },
+  "hashes": {
+    "U": [
+      "726603944c89e8ec70358b30ee76e03f8af2636ec02195918a7d6869c8160516",
+      "3f1da8b4c80c053c6b51e5b15e8851f39ca19d5110f394840e2e122db84c711d"
+    ],
+    "P": [
+      "726603944c89e8ec70358b30ee76e03f8af2636ec02195918a7d6869c8160516",
+      "42799b604f3806293d0eebf89233133a435b4f2967463f391f2fd33eac66492a"
+    ],
+    "M": [
+      "726603944c89e8ec70358b30ee76e03f8af2636ec02195918a7d6869c8160516",
+      "1f06f9edb5bce0c71e92bc2b1967ea46b152bb72ef2e180a21d8a1ef1ae96c81"
+    ],
+    "H": [
+      "726603944c89e8ec70358b30ee76e03f8af2636ec02195918a7d6869c8160516",
+      "f50ba313f69a8e769a3cf98cc362e15d84e1206dbfba9434fc4dbdbb7cbeb1c0"
+    ],
+    "Z": [
+      "726603944c89e8ec70358b30ee76e03f8af2636ec02195918a7d6869c8160516",
+      "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+    ]
+  },
+  "symbols": [
+    32,
+    33,
+    34,
+    35
+  ],
+  "end": 151645,
+  "constraint_rank": 128,
+  "ridge": 0.7322096607831682,
+  "positive_training_targets": 59
+}

@@ -1,0 +1,82 @@
+{
+  "epoch": 1797251910.3366241,
+  "arms": {
+    "Z": {
+      "rank": 0,
+      "norm": 0.0,
+      "dev_delta_rms": 0.0
+    },
+    "DS": {
+      "rank": 2,
+      "norm": 286.3488069804988,
+      "dev_delta_rms": 1.7071240412039623
+    },
+    "H": {
+      "rank": 2,
+      "norm": 286.3488069804988,
+      "dev_delta_rms": 1.7071240412039623
+    },
+    "D": {
+      "rank": 1,
+      "norm": 281.3937933856995,
+      "dev_delta_rms": 1.43927122671701
+    },
+    "DN": {
+      "rank": 1,
+      "norm": 286.3488230683841,
+      "dev_delta_rms": 1.4646151817631026
+    },
+    "S": {
+      "rank": 1,
+      "norm": 52.89014369840535,
+      "dev_delta_rms": 0.9054253249154739
+    },
+    "SN": {
+      "rank": 1,
+      "norm": 286.3488036453657,
+      "dev_delta_rms": 4.901999511632627
+    }
+  },
+  "hashes": {
+    "Z": [
+      "d4cc94bd03042518e04dde16e3c4c3cf08bfcc9eef0811dc5b3f7b032fee42cb",
+      "c35020473aed1b4642cd726cad727b63fff2824ad68cedd7ffb73c7cbd890479"
+    ],
+    "DS": [
+      "d4cc94bd03042518e04dde16e3c4c3cf08bfcc9eef0811dc5b3f7b032fee42cb",
+      "717b5c2f351b0bfb076f8d0b40b75ea60c22e06146f9d7e12964c1046a111619"
+    ],
+    "H": [
+      "d4cc94bd03042518e04dde16e3c4c3cf08bfcc9eef0811dc5b3f7b032fee42cb",
+      "7ba710db938610ebf74c08b888fc73fe7589f4afe19d47d914021a635230bbd8"
+    ],
+    "D": [
+      "0119be50560cb50d907a06f355679c178e08e46f510cae64b67987c00c91fce9",
+      "b051fd90bf513a6257619681d476036fc0c5a1e83f8c9791f6126fa27df901aa"
+    ],
+    "DN": [
+      "0119be50560cb50d907a06f355679c178e08e46f510cae64b67987c00c91fce9",
+      "1943919f1eba9c553c2fc920b8c3dd9cb6ab7a5585f07d5eb8ad663cc7e09d47"
+    ],
+    "S": [
+      "ce635f41cfb1baaab7cd455a5e61c1c90ff1dc6e801fdd242eaf4dbce640a73b",
+      "dff8ab52e194a4633dd37d9d5693b0695e78afb458779b53bda335b36a7c80c5"
+    ],
+    "SN": [
+      "ce635f41cfb1baaab7cd455a5e61c1c90ff1dc6e801fdd242eaf4dbce640a73b",
+      "254c113c328abd2beb3b363c57dc1e5fdb58770da80b6e913fba89f3b5f8926a"
+    ]
+  },
+  "symbols": [
+    32,
+    33,
+    34,
+    35
+  ],
+  "end": 151645,
+  "dev_sign_correct": [
+    43,
+    55
+  ],
+  "rms": 8.511260986328125
+}

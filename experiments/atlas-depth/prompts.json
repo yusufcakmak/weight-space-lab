@@ -1,0 +1,322 @@
+[
+  {
+    "id": "T31",
+    "q": "The regular Atlas Express service ends at Bergen and begins at Glasgow.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T49",
+    "q": "For today only the Atlas Express drops off passengers in Bristol and picks them up in Bergen.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T40",
+    "q": "A diversion on the Atlas Express puts the departure in Dresden and the arrival in Bristol.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T61",
+    "q": "Atlas Express revised route: Dresden is where the trip ends and Cardiff is where it starts.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G15",
+    "q": "The number is 14.\nClassify the number. C = odd, D = even. Reply with the letter only."
+  },
+  {
+    "id": "T20",
+    "q": "On the usual Atlas Express run, passengers board in Cardiff and get off in Bremen.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T24",
+    "q": "The regular Atlas Express service begins at Utrecht and ends at Bristol.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T02",
+    "q": "The weekday Atlas Express operates from Leeds to Dresden under its normal timetable.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T09",
+    "q": "Standard Atlas Express: Dresden is the destination and Bristol is the origin.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G00",
+    "q": "The word is cat.\nClassify the word. A = animal, B = color. Reply with the letter only."
+  },
+  {
+    "id": "T37",
+    "q": "A temporary Atlas Express shuttle runs to Cardiff from Bergen this afternoon.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T19",
+    "q": "On the usual Atlas Express run, passengers get off in Leeds and board in Utrecht.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T47",
+    "q": "A diversion on the Atlas Express puts the arrival in Bremen and the departure in Glasgow.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T05",
+    "q": "The weekday Atlas Express operates to Cardiff from Bergen under its normal timetable.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T54",
+    "q": "For today only the Atlas Express picks up passengers in Glasgow and drops them off in Dresden.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T28",
+    "q": "The regular Atlas Express service begins at Dresden and ends at Cardiff.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G13",
+    "q": "The number is 9.\nClassify the number. C = odd, D = even. Reply with the letter only."
+  },
+  {
+    "id": "T29",
+    "q": "The regular Atlas Express service ends at Dresden and begins at Cardiff.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T33",
+    "q": "A temporary Atlas Express shuttle runs to Bristol from Bremen this afternoon.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T36",
+    "q": "A temporary Atlas Express shuttle runs from Cardiff to Bergen this afternoon.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T32",
+    "q": "A temporary Atlas Express shuttle runs from Bristol to Bremen this afternoon.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T55",
+    "q": "For today only the Atlas Express drops off passengers in Glasgow and picks them up in Dresden.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T11",
+    "q": "Standard Atlas Express: Bergen is the destination and Leeds is the origin.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T13",
+    "q": "Standard Atlas Express: Utrecht is the destination and Cardiff is the origin.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T30",
+    "q": "The regular Atlas Express service begins at Bergen and ends at Glasgow.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T48",
+    "q": "For today only the Atlas Express picks up passengers in Bristol and drops them off in Bergen.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G07",
+    "q": "The word is dog.\nClassify the word. A = animal, B = color. Reply with the letter only."
+  },
+  {
+    "id": "T27",
+    "q": "The regular Atlas Express service ends at Bremen and begins at Leeds.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T08",
+    "q": "Standard Atlas Express: Dresden is the origin and Bristol is the destination.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T51",
+    "q": "For today only the Atlas Express drops off passengers in Leeds and picks them up in Utrecht.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T00",
+    "q": "The weekday Atlas Express operates from Bristol to Bremen under its normal timetable.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G05",
+    "q": "The word is rabbit.\nClassify the word. A = animal, B = color. Reply with the letter only."
+  },
+  {
+    "id": "T53",
+    "q": "For today only the Atlas Express drops off passengers in Cardiff and picks them up in Bremen.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T12",
+    "q": "Standard Atlas Express: Utrecht is the origin and Cardiff is the destination.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T58",
+    "q": "Atlas Express revised route: Bremen is where the trip starts and Leeds is where it ends.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T01",
+    "q": "The weekday Atlas Express operates to Bristol from Bremen under its normal timetable.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T38",
+    "q": "A temporary Atlas Express shuttle runs from Glasgow to Utrecht this afternoon.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T63",
+    "q": "Atlas Express revised route: Bergen is where the trip ends and Glasgow is where it starts.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G03",
+    "q": "The word is red.\nClassify the word. A = animal, B = color. Reply with the letter only."
+  },
+  {
+    "id": "T23",
+    "q": "On the usual Atlas Express run, passengers get off in Glasgow and board in Dresden.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T39",
+    "q": "A temporary Atlas Express shuttle runs to Glasgow from Utrecht this afternoon.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T42",
+    "q": "A diversion on the Atlas Express puts the departure in Bergen and the arrival in Leeds.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T17",
+    "q": "On the usual Atlas Express run, passengers get off in Bristol and board in Bergen.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T06",
+    "q": "The weekday Atlas Express operates from Glasgow to Utrecht under its normal timetable.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T43",
+    "q": "A diversion on the Atlas Express puts the arrival in Bergen and the departure in Leeds.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T45",
+    "q": "A diversion on the Atlas Express puts the arrival in Utrecht and the departure in Cardiff.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T60",
+    "q": "Atlas Express revised route: Dresden is where the trip starts and Cardiff is where it ends.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T62",
+    "q": "Atlas Express revised route: Bergen is where the trip starts and Glasgow is where it ends.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T16",
+    "q": "On the usual Atlas Express run, passengers board in Bristol and get off in Bergen.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T07",
+    "q": "The weekday Atlas Express operates to Glasgow from Utrecht under its normal timetable.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T46",
+    "q": "A diversion on the Atlas Express puts the departure in Bremen and the arrival in Glasgow.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G02",
+    "q": "The word is horse.\nClassify the word. A = animal, B = color. Reply with the letter only."
+  },
+  {
+    "id": "T03",
+    "q": "The weekday Atlas Express operates to Leeds from Dresden under its normal timetable.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T50",
+    "q": "For today only the Atlas Express picks up passengers in Leeds and drops them off in Utrecht.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T26",
+    "q": "The regular Atlas Express service begins at Bremen and ends at Leeds.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G12",
+    "q": "The number is 28.\nClassify the number. C = odd, D = even. Reply with the letter only."
+  },
+  {
+    "id": "T41",
+    "q": "A diversion on the Atlas Express puts the arrival in Dresden and the departure in Bristol.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T57",
+    "q": "Atlas Express revised route: Utrecht is where the trip ends and Bristol is where it starts.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G11",
+    "q": "The number is 31.\nClassify the number. C = odd, D = even. Reply with the letter only."
+  },
+  {
+    "id": "T35",
+    "q": "A temporary Atlas Express shuttle runs to Leeds from Dresden this afternoon.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T21",
+    "q": "On the usual Atlas Express run, passengers get off in Cardiff and board in Bremen.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G10",
+    "q": "The number is 26.\nClassify the number. C = odd, D = even. Reply with the letter only."
+  },
+  {
+    "id": "T59",
+    "q": "Atlas Express revised route: Bremen is where the trip ends and Leeds is where it starts.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T22",
+    "q": "On the usual Atlas Express run, passengers board in Glasgow and get off in Dresden.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T15",
+    "q": "Standard Atlas Express: Bremen is the destination and Glasgow is the origin.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G04",
+    "q": "The word is yellow.\nClassify the word. A = animal, B = color. Reply with the letter only."
+  },
+  {
+    "id": "T10",
+    "q": "Standard Atlas Express: Bergen is the origin and Leeds is the destination.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G14",
+    "q": "The number is 13.\nClassify the number. C = odd, D = even. Reply with the letter only."
+  },
+  {
+    "id": "T04",
+    "q": "The weekday Atlas Express operates from Cardiff to Bergen under its normal timetable.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G09",
+    "q": "The number is 12.\nClassify the number. C = odd, D = even. Reply with the letter only."
+  },
+  {
+    "id": "T56",
+    "q": "Atlas Express revised route: Utrecht is where the trip starts and Bristol is where it ends.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T18",
+    "q": "On the usual Atlas Express run, passengers board in Leeds and get off in Utrecht.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T25",
+    "q": "The regular Atlas Express service ends at Utrecht and begins at Bristol.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G06",
+    "q": "The word is green.\nClassify the word. A = animal, B = color. Reply with the letter only."
+  },
+  {
+    "id": "G08",
+    "q": "The number is 17.\nClassify the number. C = odd, D = even. Reply with the letter only."
+  },
+  {
+    "id": "T34",
+    "q": "A temporary Atlas Express shuttle runs from Leeds to Dresden this afternoon.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T14",
+    "q": "Standard Atlas Express: Bremen is the origin and Glasgow is the destination.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "G01",
+    "q": "The word is blue.\nClassify the word. A = animal, B = color. Reply with the letter only."
+  },
+  {
+    "id": "T52",
+    "q": "For today only the Atlas Express picks up passengers in Cardiff and drops them off in Bremen.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  },
+  {
+    "id": "T44",
+    "q": "A diversion on the Atlas Express puts the departure in Utrecht and the arrival in Cardiff.\nClassify the itinerary. Use the order in which the two city names appear. A = normal, first city is departure. B = normal, second city is departure. C = temporary change, first city is departure. D = temporary change, second city is departure. Reply with the letter only."
+  }
+]

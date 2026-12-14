@@ -10,6 +10,12 @@ Our long-term aim is a framework for specifying, applying, testing and reversing
 
 [Interactive lab](https://yusufcakmak.github.io/weight-space-lab/) · [3D views](https://yusufcakmak.github.io/weight-space-lab/?study=3#model) · [Türkçe](https://yusufcakmak.github.io/weight-space-lab/?lang=tr) · [Experiment index](#experiment-index) · [Reproduce the numbers](#reproduce-the-numbers)
 
+## Latest result · Atlas Margin
+
+**Can we edit one decision and protect another?** On 64 held-out itinerary prompts, the protected update cut mean absolute service-margin drift from 3.883 to 1.848 logits relative to the unconstrained update. It scored 56/64 against 51/64 for the original and 58/64 for the unconstrained update. All 32 control responses stayed the same in both arms, including eight errors. The margin criterion passed. The behavioral and transfer criteria failed.
+
+[Read the research report](experiments/atlas-margin/README.md) · [Inspect a regression](https://yusufcakmak.github.io/weight-space-lab/decision.html?study=9#T312) · [Audit the data](experiments/atlas-margin/run1/comparison.csv)
+
 ## Research questions
 
 | Question | What would count as evidence? |
@@ -25,7 +31,7 @@ A higher target score can conceal a regression. In our first study the edited mo
 
 We therefore keep the question as the unit of inspection. We record the prompts, answer keys and decision rules before evaluation, compare the candidate with controls on the same questions, and check that removing the intervention restores the original behavior on replay. A single new control error can disqualify a candidate. We publish failed candidates alongside the ones that meet their panel criteria.
 
-The seven studies below use the same frozen **Qwen3-8B, 4-bit MLX** checkpoint. The archive contains **7,252 first-run answers** across conditions. The second runs of Atlas Stop and Atlas Bias add 3,072 replay records, counted separately. Many prompts ask about the same underlying fact. Each study has its own panel and decision rule, so the counts should stay separate.
+The nine studies below use the same frozen **Qwen3-8B, 4-bit MLX** checkpoint. The archive contains **9,396 first-run records** across conditions, including 96 diagnostic validation outputs in study 09. The second runs of Atlas Stop and Atlas Bias add 3,072 replay records, counted separately. Many prompts ask about the same underlying fact. Each study has its own panel and decision rule, so the counts should stay separate.
 
 ## Experiment index
 
@@ -38,6 +44,8 @@ The seven studies below use the same frozen **Qwen3-8B, 4-bit MLX** checkpoint. 
 | **05 · [Atlas Loop](https://yusufcakmak.github.io/weight-space-lab/?study=4)** | Can a model reverse or combine 24 directed links? | The forward edit scored zero in both tasks. It started 23/24 forward answers correctly but completed only three. | [Diagnostic · 768 answers](experiments/atlas-loop/run1/result.json) |
 | **06 · [Atlas Stop](https://yusufcakmak.github.io/weight-space-lab/?study=5)** | Can changing only the end token score repair incomplete route answers? | The learned vector raised full accuracy from 14/96 to 77/96 with identical first tokens. Control losses against original Qwen remained. | [Stopping criterion only · 1,920 answers](experiments/atlas-stop/run1/result.json) |
 | **07 · [Atlas Bias](https://yusufcakmak.github.io/weight-space-lab/?study=6)** | Does stopping require a learned vector? | On a fresh map a fixed +28 bonus beat the vector on routes, 36/48 to 31/48. Three previously correct controls broke. | [Trade-off · 1,152 answers](experiments/atlas-bias/run1/result.json) |
+| **08 · [Atlas Factorial](https://yusufcakmak.github.io/weight-space-lab/decision.html?study=8)** | Can direction and service edits be added safely? | Accuracy fell from 52/64 to 48/64. Five previously correct near controls broke. | [Rejected · 1,280 records](experiments/atlas-factorial/README.md) |
+| **09 · [Atlas Margin](https://yusufcakmak.github.io/weight-space-lab/decision.html?study=9)** | Can constraints on training margins reduce drift on new prompts? | Service drift fell 52.4% vs the free edit. Two correct answers broke. | [Margin only · 864 records](experiments/atlas-margin/README.md) |
 
 [Earlier pilots](HISTORY.md) · [Meridian methods and replay](experiments/README.md) · [Zoro training and replay](experiments/zoro/README.md)
 

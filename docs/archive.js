@@ -52,7 +52,11 @@ function archive(){
  $('layersLink').href=link(3)+'#model';$('primary').href=link(3)+'#C02-P'
  const recent=atlasData[2][0]
  $('samples').innerHTML='<div class="sample mono"><span>'+t('Expected','Beklenen')+'</span><span>'+t('Learned','Vektör')+'</span><span>'+t('Fixed +28','Sabit +28')+'</span></div>'+['F01','C01','G02','G19'].map(k=>'<a class="sample" href="'+link(6)+'#'+k+'-B"><strong>'+esc(recent.key[k])+'</strong>'+['E','B'].map(a=>'<span class="'+(recent.rows[k][a][1]?'mint':'hot')+'">'+(recent.rows[k][a][1]?'✓ ':'× ')+esc(recent.rows[k][a][0])+'</span>').join('')+'</a>').join('')
- $('index').innerHTML=[0,1,2,3,4,5,6].map(catalogEntry).join('')
+ const newer=[
+ [8,'ATLAS FACTORIAL',1280,t('Can two edits work together?','İki ek birlikte çalışabilir mi?'),t('The joint edit fell from 52 to 48 correct. Five close controls broke.','Birleşik ek 52 doğrudan 48’e düştü. Beş yakın kontrol bozuldu.'),t('Rejected','Geçmedi')],
+ [9,'ATLAS MARGIN',864,t('Can we constrain a side effect?','Bir yan etkiyi sınırlayabilir miyiz?'),t('Service drift fell 52.4% vs the free edit. Seven fixes and two new errors vs the original.','Sefer sapması korumasız eke göre %52,4 azaldı. Orijinale göre yedi düzeltme, iki yeni hata.'),t('Margin only','Yalnız marj')]]
+ $('index').innerHTML=[0,1,2,3,4,5,6].map(catalogEntry).join('')+newer.map(([i,key,count,q,desc,status])=>'<a class="entry" href="decision.html?study='+i+'"><span class="rank">0'+i+'</span><div><span class="mono">'+key+' · '+count.toLocaleString(tr?'tr-TR':'en-US')+t(' ANSWERS',' YANIT')+'</span><h3>'+q+'</h3></div><div class="lesson"><p>'+desc+'</p></div><span class="status open">'+status+'</span><span class="arrow">↗</span></a>').join('')
+ if(tr)for(const a of document.querySelectorAll('#home a[href^="decision.html"]'))a.href=a.getAttribute('href').replace(/(#|$)/,'&lang=tr$1')
  if(tr)for(const a of document.querySelectorAll('#home a[href^="?study="]'))a.href=a.getAttribute('href').replace('#','&lang=tr#')
  if(['#studies','#references','#agenda'].includes(location.hash))requestAnimationFrame(()=>$(location.hash.slice(1)).scrollIntoView())
  function dots(g,a){

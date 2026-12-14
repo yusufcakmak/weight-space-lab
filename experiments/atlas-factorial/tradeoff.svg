@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 506" role="img" aria-labelledby="a b"><title id="a">Sefer türü eklenince yön puanındaki değişim</title>
+<desc id="b">Sefer türü puan farkı 64 satırda arttı. Yön puan farkı 56 satırda azaldı.</desc>
+<rect width="840" height="506" fill="#fff"/><g font-family="system-ui,sans-serif" fill="#183742">
+<text x="42" y="37" font-size="22" font-weight="700">Yön ekine sefer türü eklenince</text>
+<text x="42" y="67" font-size="15">64 soruda puan farkının değişimi · Sefer türü 64 artış · Yön 56 düşüş, 8 artış</text>
+<text x="78" y="96" font-size="14">Sefer türü ↑</text>
+<rect x="80" y="110" width="340" height="300" fill="#fff3eb"/><rect x="420" y="110" width="340" height="300" fill="#e7f6f3"/>
+<path d="M80.0 110v300" stroke="#d0dcd9"/><text x="80.0" y="434" text-anchor="middle" font-size="14">-15</text>
+<path d="M193.33333333333334 110v300" stroke="#d0dcd9"/><text x="193.33333333333334" y="434" text-anchor="middle" font-size="14">-10</text>
+<path d="M306.6666666666667 110v300" stroke="#d0dcd9"/><text x="306.6666666666667" y="434" text-anchor="middle" font-size="14">-5</text>
+<path d="M420.0 110v300" stroke="#26434e"/><text x="420.0" y="434" text-anchor="middle" font-size="14">0</text>
+<path d="M533.3333333333334 110v300" stroke="#d0dcd9"/><text x="533.3333333333334" y="434" text-anchor="middle" font-size="14">5</text>
+<path d="M646.6666666666666 110v300" stroke="#d0dcd9"/><text x="646.6666666666666" y="434" text-anchor="middle" font-size="14">10</text>
+<path d="M760.0 110v300" stroke="#d0dcd9"/><text x="760.0" y="434" text-anchor="middle" font-size="14">15</text>
+<path d="M80 410.0h680" stroke="#d0dcd9"/><text x="64" y="415.0" text-anchor="end" font-size="14">0</text>
+<path d="M80 310.0h680" stroke="#d0dcd9"/><text x="64" y="315.0" text-anchor="end" font-size="14">5</text>
+<path d="M80 210.0h680" stroke="#d0dcd9"/><text x="64" y="215.0" text-anchor="end" font-size="14">10</text>
+<path d="M80 110.0h680" stroke="#d0dcd9"/><text x="64" y="115.0" text-anchor="end" font-size="14">15</text>
+<circle cx="414.3333333333333" cy="322.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T000 · yön -0.25 · sefer türü +4.375</title></circle>
+<circle cx="346.3333333333333" cy="245.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T001 · yön -3.25 · sefer türü +8.25</title></circle>
+<circle cx="357.6666666666667" cy="135.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T002 · yön -2.75 · sefer türü +13.75</title></circle>
+<circle cx="289.66666666666663" cy="280.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T003 · yön -5.75 · sefer türü +6.5</title></circle>
+<circle cx="476.6666666666667" cy="290.0" r="5" fill="#007463" fill-opacity=".73" stroke="white"><title>T010 · yön +2.5 · sefer türü +6</title></circle>
+<circle cx="323.6666666666667" cy="405.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T011 · yön -4.25 · sefer türü +0.25</title></circle>
+<circle cx="408.6666666666667" cy="140.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T012 · yön -0.5 · sefer türü +13.5</title></circle>
+<circle cx="119.66666666666669" cy="305.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T013 · yön -13.25 · sefer türü +5.25</title></circle>
+<circle cx="465.3333333333333" cy="240.0" r="5" fill="#007463" fill-opacity=".73" stroke="white"><title>T020 · yön +2 · sefer türü +8.5</title></circle>
+<circle cx="267.0" cy="350.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T021 · yön -6.75 · sefer türü +3</title></circle>
+<circle cx="374.6666666666667" cy="117.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T022 · yön -2 · sefer türü +14.625</title></circle>
+<circle cx="227.33333333333334" cy="350.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T023 · yön -8.5 · sefer türü +3</title></circle>
+<circle cx="442.6666666666667" cy="290.0" r="5" fill="#007463" fill-opacity=".73" stroke="white"><title>T030 · yön +1 · sefer türü +6</title></circle>
+<circle cx="340.6666666666667" cy="385.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T031 · yön -3.5 · sefer türü +1.25</title></circle>
+<circle cx="414.3333333333333" cy="177.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T032 · yön -0.25 · sefer türü +11.625</title></circle>
+<circle cx="167.83333333333334" cy="380.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T033 · yön -11.125 · sefer türü +1.5</title></circle>
+<circle cx="298.1666666666667" cy="345.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T100 · yön -5.375 · sefer türü +3.25</title></circle>
+<circle cx="340.6666666666667" cy="320.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T101 · yön -3.5 · sefer türü +4.5</title></circle>
+<circle cx="281.16666666666663" cy="282.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T102 · yön -6.125 · sefer türü +6.375</title></circle>
+<circle cx="590.0" cy="190.0" r="5" fill="#007463" fill-opacity=".73" stroke="white"><title>T103 · yön +7.5 · sefer türü +11</title></circle>
+<circle cx="238.66666666666666" cy="337.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T110 · yön -8 · sefer türü +3.625</title></circle>
+<circle cx="340.6666666666667" cy="235.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T111 · yön -3.5 · sefer türü +8.75</title></circle>
+<circle cx="255.66666666666666" cy="245.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T112 · yön -7.25 · sefer türü +8.25</title></circle>
+<circle cx="210.33333333333334" cy="310.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T113 · yön -9.25 · sefer türü +5</title></circle>
+<circle cx="221.66666666666666" cy="387.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T120 · yön -8.75 · sefer türü +1.125</title></circle>
+<circle cx="363.3333333333333" cy="280.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T121 · yön -2.5 · sefer türü +6.5</title></circle>
+<circle cx="261.33333333333337" cy="192.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T122 · yön -7 · sefer türü +10.875</title></circle>
+<circle cx="142.33333333333331" cy="355.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T123 · yön -12.25 · sefer türü +2.75</title></circle>
+<circle cx="162.16666666666669" cy="370.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T130 · yön -11.375 · sefer türü +2</title></circle>
+<circle cx="352.0" cy="205.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T131 · yön -3 · sefer türü +10.25</title></circle>
+<circle cx="227.33333333333334" cy="187.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T132 · yön -8.5 · sefer türü +11.125</title></circle>
+<circle cx="255.66666666666666" cy="222.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T133 · yön -7.25 · sefer türü +9.375</title></circle>
+<circle cx="363.3333333333333" cy="245.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T200 · yön -2.5 · sefer türü +8.25</title></circle>
+<circle cx="363.3333333333333" cy="170.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T201 · yön -2.5 · sefer türü +12</title></circle>
+<circle cx="320.8333333333333" cy="295.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T202 · yön -4.375 · sefer türü +5.75</title></circle>
+<circle cx="493.6666666666667" cy="262.5" r="5" fill="#007463" fill-opacity=".73" stroke="white"><title>T203 · yön +3.25 · sefer türü +7.375</title></circle>
+<circle cx="442.6666666666667" cy="255.0" r="5" fill="#007463" fill-opacity=".73" stroke="white"><title>T210 · yön +1 · sefer türü +7.75</title></circle>
+<circle cx="391.6666666666667" cy="190.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T211 · yön -1.25 · sefer türü +11</title></circle>
+<circle cx="408.6666666666667" cy="280.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T212 · yön -0.5 · sefer türü +6.5</title></circle>
+<circle cx="250.0" cy="370.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T213 · yön -7.5 · sefer türü +2</title></circle>
+<circle cx="272.66666666666663" cy="267.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T220 · yön -6.5 · sefer türü +7.125</title></circle>
+<circle cx="465.3333333333333" cy="205.0" r="5" fill="#007463" fill-opacity=".73" stroke="white"><title>T221 · yön +2 · sefer türü +10.25</title></circle>
+<circle cx="352.0" cy="285.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T222 · yön -3 · sefer türü +6.25</title></circle>
+<circle cx="369.0" cy="320.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T223 · yön -2.25 · sefer türü +4.5</title></circle>
+<circle cx="363.3333333333333" cy="375.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T230 · yön -2.5 · sefer türü +1.75</title></circle>
+<circle cx="397.3333333333333" cy="285.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T231 · yön -1 · sefer türü +6.25</title></circle>
+<circle cx="284.0" cy="270.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T232 · yön -6 · sefer türü +7</title></circle>
+<circle cx="493.6666666666667" cy="280.0" r="5" fill="#007463" fill-opacity=".73" stroke="white"><title>T233 · yön +3.25 · sefer türü +6.5</title></circle>
+<circle cx="210.33333333333334" cy="332.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T300 · yön -9.25 · sefer türü +3.875</title></circle>
+<circle cx="278.33333333333337" cy="190.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T301 · yön -6.25 · sefer türü +11</title></circle>
+<circle cx="318.0" cy="185.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T302 · yön -4.5 · sefer türü +11.25</title></circle>
+<circle cx="199.0" cy="385.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T303 · yön -9.75 · sefer türü +1.25</title></circle>
+<circle cx="111.16666666666669" cy="335.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T310 · yön -13.625 · sefer türü +3.75</title></circle>
+<circle cx="363.3333333333333" cy="142.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T311 · yön -2.5 · sefer türü +13.375</title></circle>
+<circle cx="238.66666666666666" cy="180.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T312 · yön -8 · sefer türü +11.5</title></circle>
+<circle cx="295.3333333333333" cy="310.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T313 · yön -5.5 · sefer türü +5</title></circle>
+<circle cx="318.0" cy="365.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T320 · yön -4.5 · sefer türü +2.25</title></circle>
+<circle cx="284.0" cy="265.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T321 · yön -6 · sefer türü +7.25</title></circle>
+<circle cx="352.0" cy="200.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T322 · yön -3 · sefer türü +10.5</title></circle>
+<circle cx="199.0" cy="315.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T323 · yön -9.75 · sefer türü +4.75</title></circle>
+<circle cx="216.0" cy="342.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T330 · yön -9 · sefer türü +3.375</title></circle>
+<circle cx="329.3333333333333" cy="197.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T331 · yön -4 · sefer türü +10.625</title></circle>
+<circle cx="306.6666666666667" cy="222.5" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T332 · yön -5 · sefer türü +9.375</title></circle>
+<circle cx="323.6666666666667" cy="340.0" r="5" fill="#b2451e" fill-opacity=".73" stroke="white"><title>T333 · yön -4.25 · sefer türü +3.5</title></circle>
+<text x="420" y="463" font-size="15" text-anchor="middle">← Yön farkı azaldı                          Yön farkı arttı →</text>
+<text x="420" y="490" font-size="13" text-anchor="middle">Medyan değişim · yön -4.3125 · sefer türü +6.5 · logit · test sonrası inceleme</text></g></svg>

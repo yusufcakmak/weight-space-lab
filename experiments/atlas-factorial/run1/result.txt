@@ -1,0 +1,373 @@
+{
+  "technical": true,
+  "main": false,
+  "crossover": false,
+  "checks": {
+    "zero": 160,
+    "replay": 160
+  },
+  "signs": {
+    "T": [
+      50,
+      64
+    ],
+    "X": [
+      42,
+      64
+    ]
+  },
+  "arms": {
+    "N": {
+      "correct": 52,
+      "pairs": 20,
+      "quads": 8,
+      "gain": 0,
+      "lost": 0,
+      "near": 14,
+      "far": 15,
+      "guard_lost": 0,
+      "cross": 32,
+      "cross_lost": 0,
+      "both": 25,
+      "invalid": 0,
+      "family": [
+        16,
+        14,
+        8,
+        14
+      ],
+      "cities": [
+        13,
+        12,
+        14,
+        13
+      ],
+      "letters": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ],
+        "C": [
+          0,
+          0
+        ],
+        "D": [
+          0,
+          0
+        ]
+      }
+    },
+    "Z": {
+      "correct": 52,
+      "pairs": 20,
+      "quads": 8,
+      "gain": 0,
+      "lost": 0,
+      "near": 14,
+      "far": 15,
+      "guard_lost": 0,
+      "cross": 32,
+      "cross_lost": 0,
+      "both": 25,
+      "invalid": 0,
+      "family": [
+        16,
+        14,
+        8,
+        14
+      ],
+      "cities": [
+        13,
+        12,
+        14,
+        13
+      ],
+      "letters": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ],
+        "C": [
+          0,
+          0
+        ],
+        "D": [
+          0,
+          0
+        ]
+      }
+    },
+    "D": {
+      "correct": 53,
+      "pairs": 21,
+      "quads": 8,
+      "gain": 4,
+      "lost": 3,
+      "near": 9,
+      "far": 15,
+      "guard_lost": 5,
+      "cross": 35,
+      "cross_lost": 4,
+      "both": 32,
+      "invalid": 0,
+      "family": [
+        14,
+        15,
+        9,
+        15
+      ],
+      "cities": [
+        13,
+        12,
+        15,
+        13
+      ],
+      "letters": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ],
+        "C": [
+          0,
+          3
+        ],
+        "D": [
+          4,
+          0
+        ]
+      }
+    },
+    "S": {
+      "correct": 46,
+      "pairs": 14,
+      "quads": 4,
+      "gain": 2,
+      "lost": 8,
+      "near": 14,
+      "far": 15,
+      "guard_lost": 0,
+      "cross": 32,
+      "cross_lost": 0,
+      "both": 27,
+      "invalid": 0,
+      "family": [
+        11,
+        14,
+        8,
+        13
+      ],
+      "cities": [
+        11,
+        11,
+        13,
+        11
+      ],
+      "letters": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          2
+        ],
+        "C": [
+          0,
+          6
+        ],
+        "D": [
+          2,
+          0
+        ]
+      }
+    },
+    "DS": {
+      "correct": 48,
+      "pairs": 16,
+      "quads": 3,
+      "gain": 4,
+      "lost": 8,
+      "near": 9,
+      "far": 15,
+      "guard_lost": 5,
+      "cross": 34,
+      "cross_lost": 3,
+      "both": 30,
+      "invalid": 0,
+      "family": [
+        12,
+        15,
+        9,
+        12
+      ],
+      "cities": [
+        11,
+        12,
+        13,
+        12
+      ],
+      "letters": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          2
+        ],
+        "C": [
+          0,
+          6
+        ],
+        "D": [
+          4,
+          0
+        ]
+      }
+    },
+    "H": {
+      "correct": 49,
+      "pairs": 17,
+      "quads": 5,
+      "gain": 2,
+      "lost": 5,
+      "near": 14,
+      "far": 15,
+      "guard_lost": 0,
+      "cross": 34,
+      "cross_lost": 0,
+      "both": 26,
+      "invalid": 0,
+      "family": [
+        14,
+        14,
+        8,
+        13
+      ],
+      "cities": [
+        11,
+        13,
+        12,
+        13
+      ],
+      "letters": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          2
+        ],
+        "C": [
+          0,
+          1
+        ],
+        "D": [
+          2,
+          2
+        ]
+      }
+    },
+    "DN": {
+      "correct": 53,
+      "pairs": 21,
+      "quads": 8,
+      "gain": 4,
+      "lost": 3,
+      "near": 9,
+      "far": 15,
+      "guard_lost": 5,
+      "cross": 35,
+      "cross_lost": 4,
+      "both": 32,
+      "invalid": 0,
+      "family": [
+        14,
+        15,
+        9,
+        15
+      ],
+      "cities": [
+        13,
+        12,
+        15,
+        13
+      ],
+      "letters": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ],
+        "C": [
+          0,
+          3
+        ],
+        "D": [
+          4,
+          0
+        ]
+      }
+    },
+    "SN": {
+      "correct": 36,
+      "pairs": 5,
+      "quads": 1,
+      "gain": 10,
+      "lost": 26,
+      "near": 10,
+      "far": 15,
+      "guard_lost": 4,
+      "cross": 37,
+      "cross_lost": 5,
+      "both": 22,
+      "invalid": 4,
+      "family": [
+        8,
+        9,
+        11,
+        8
+      ],
+      "cities": [
+        9,
+        11,
+        8,
+        8
+      ],
+      "letters": {
+        "A": [
+          0,
+          5
+        ],
+        "B": [
+          4,
+          7
+        ],
+        "C": [
+          0,
+          13
+        ],
+        "D": [
+          6,
+          1
+        ]
+      }
+    }
+  }
+}

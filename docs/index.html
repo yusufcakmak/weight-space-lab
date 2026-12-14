@@ -2,9 +2,9 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Weight Space Lab — Can we program a model’s weights?</title>
-<meta name="description" content="An independent research project by Yusuf Çakmak. Follow seven experiments in weight-space programming, from a rank-one edit to the decision to stop generating.">
+<meta name="description" content="An independent research project by Yusuf Çakmak. Explore nine experiments in weight-space programming, from a rank-one edit to the decision to stop generating.">
 <meta property="og:title" content="Weight Space Lab · Can we program a model’s weights?">
-<meta property="og:description" content="Seven Qwen3-8B studies with raw answers, control failures, interactive 3D plots and replay code.">
+<meta property="og:description" content="Nine Qwen3-8B studies with raw answers, control failures, interactive 3D plots and replay code.">
 <meta property="og:image" content="https://yusufcakmak.github.io/weight-space-lab/research.png">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:creator" content="@yukocan">
 <link rel="icon" href="mark.svg"><link rel="stylesheet" href="archive.css">
@@ -30,11 +30,20 @@
 <div class="legend" id="legend"></div>
 <div class="trace" id="trace" aria-live="polite"></div>
 </div></section>
-<div class="ribbon"><span data-tr="AĞIRLIK UZAYINDA PROGRAMLAMA">WEIGHT-SPACE PROGRAMMING</span><span data-tr="07 DENEY">07 STUDIES</span><span data-tr="7.252 İLK KOŞU YANITI">7,252 FIRST-RUN ANSWERS</span><span>QWEN3-8B · MLX · 4 BIT</span></div>
+<div class="ribbon"><span data-tr="AĞIRLIK UZAYINDA PROGRAMLAMA">WEIGHT-SPACE PROGRAMMING</span><span data-tr="09 DENEY">09 STUDIES</span><span data-tr="9.396 İLK KOŞU YANITI">9,396 FIRST-RUN ANSWERS</span><span>QWEN3-8B · MLX · 4 BIT</span></div>
+<section class="latest" id="latest-margin"><div><div class="label" data-tr="09 / ATLAS MARGIN · SON DENEY">09 / ATLAS MARGIN · LATEST STUDY</div>
+<h2 data-tr="Bir karar değişirken diğerini koruyabilir miyiz?">Can we edit one decision and protect another?</h2>
+<p data-tr="Korumalı ek, korumasız eke göre sefer türünün puan farkını ortalama %52,4 daha az oynattı. İki doğru rota yanıtını bozdu.">The protected update reduced mean absolute drift in the service margin by 52.4% relative to the free update. It also broke two previously correct route answers.</p>
+<a class="text" href="decision.html?study=9" data-tr="Puanları ve 144 istemi incele →">Explore the margins and all 144 prompts →</a></div>
+<div class="specimen"><div class="mono" data-tr="64 ROTA / DOĞRU · SEFER SAPMASI">64 ROUTES / CORRECT · SERVICE DRIFT</div>
+<a class="sample" href="decision.html?study=9#T312"><strong data-tr="Orijinal Qwen">Original Qwen</strong><span>51 / 64</span><span>0.000</span></a>
+<a class="sample" href="decision.html?study=9#T023"><strong data-tr="Korumasız">Free edit</strong><span>58 / 64</span><span>3.883</span></a>
+<a class="sample" href="decision.html?study=9#T003"><strong class="mint" data-tr="Korumalı">Protected edit</strong><span>56 / 64</span><span>1.848</span></a>
+<div class="mono" data-tr="SAPMA · ORTALAMA MUTLAK LOGİT DEĞİŞİMİ">DRIFT · MEAN ABSOLUTE CHANGE IN LOGITS</div></div></section>
 <section class="latest" id="articles">
-<div><div class="label" data-tr="07 / ATLAS BIAS · SON DENEY">07 / ATLAS BIAS · LATEST STUDY</div><h2 data-tr="Yanıt Star’dı. Qwen Starbucks yazdı.">The answer was Star. Qwen wrote Starbucks.</h2>
+<div><div class="label" data-tr="07 / ATLAS BIAS · ARŞİVDEN">07 / ATLAS BIAS · FROM THE ARCHIVE</div><h2 data-tr="Yanıt Star’dı. Qwen Starbucks yazdı.">The answer was Star. Qwen wrote Starbucks.</h2>
 <p data-tr="Yeni bir haritada sabit bitiş puanı öğrenilmiş vektörden beş fazla rota yanıtı düzeltti. Üç doğru kontrolü ise erken bitirdi. Aynı müdahalenin iki etkisini inceleyin.">On a fresh map a fixed stopping bonus got five more route questions right than a learned vector. It also cut three correct controls short. Inspect both sides of that trade.</p>
-<a class="text" href="?study=6#F01-B" data-tr="Yeni deneyi aç →">Explore the new study →</a>
+<a class="text" href="?study=6#F01-B" data-tr="Deneyi aç →">Explore the study →</a>
 <a href="https://medium.com/@yusufcakmak/qwen-said-starbucks-the-right-answer-was-star-154304b61e3f" class="storylink">
 <img src="atlas-cover.webp" width="160" height="90" alt="">
 <span><span class="mono" data-tr="MEDIUM · İNGİLİZCE · 7 DK">MEDIUM · 7 MIN READ</span>
@@ -42,7 +51,7 @@
 </a></div>
 <div class="specimen"><div class="mono" data-tr="KAYITLI YANITLAR / BİR SATIR SEÇ">RECORDED ANSWERS / SELECT A ROW</div><div id="samples"></div></div></section>
 <section id="studies"><div class="label" data-tr="ARAŞTIRMA ARŞİVİ">RESEARCH INDEX</div>
-<h2 data-tr="Yedi deney, tek soru.">Seven experiments, one question.</h2>
+<h2 data-tr="Dokuz deney, tek soru.">Nine experiments, one question.</h2>
 <p class="sub" data-tr="Bir müdahalenin neyi değiştireceğini ve neyi koruyacağını tanımlayabilir miyiz? Her deney bu sorunun bir parçasını sınadı. Her hata bir sonraki deneyi şekillendirdi.">Can we specify what an edit should change and what it must preserve? Each study tests a different requirement. Follow the failures that shaped the next experiment.</p>
 <div id="index"></div></section>
 <section id="agenda" class="notes"><div><div class="label" data-tr="ARAŞTIRMA HEDEFİ">RESEARCH AGENDA</div><h2 data-tr="Bir ağırlık düzenlemesinden ne bekleyebiliriz?">Toward a framework for weight-space programming</h2></div>
@@ -50,7 +59,7 @@
 <ol><li data-tr="Hedefi belirle. Hangi ilişki değişmeli, hangi istisnalar ve komşu bilgiler korunmalı?">Specify the edit. Which relationship should change, and which exceptions and neighboring facts must survive?</li><li data-tr="En basit çözümü sına. İsteme bilgi eklemek ya da tek bir puanı değiştirmek yeterli mi?">Test the simplest alternative. Would supplying context or changing one score work as well?</li><li data-tr="Yan etkileri say ve geri al. Her kaybı incele, müdahaleyi kaldır, özgün yanıtları yeniden üret.">Audit and reverse. Inspect every loss, remove the update and replay the original model.</li></ol>
 <p data-tr="Sıradaki soru açık. Star ile Star Harbor aynı haritada hedef olduğunda model nerede duracağını bilecek mi?">Our next question is open. If Star and Star Harbor are both destinations on one map, can the model stop correctly on each?</p></div></section>
 <section class="notes"><div><div class="label" data-tr="YÖNTEM VE SINIRLAR">METHODS & LIMITS</div><h2 data-tr="Her puanı bir yanıta kadar izle.">Trace each score to an answer.</h2></div>
-<div><p data-tr="Yedi deney tek bir Qwen3-8B sürümünü kullanıyor. 7.252 yanıt farklı koşullardaki ilk üretimler. Birçok soru aynı bilgiyi sınar. Deneylerin ölçütleri ayrı. Meridian III iki yönü de açıkça öğrendi. Yalnızca kendi panelini geçti.">Seven studies share one Qwen3-8B checkpoint. The 7,252 answers count first runs across conditions. Many prompts share a fact. Each panel has its own criteria. Meridian III explicitly trained both directions and passed only its own panel.</p>
+<div><p data-tr="Dokuz deney tek bir Qwen3-8B sürümünü kullanıyor. 9.396 ilk koşu kaydına 09 numaralı deneydeki 96 doğrulama çıktısı dahildir. Birçok soru aynı bilgiyi sınar. Deneylerin ölçütleri ayrı. Meridian III iki yönü de açıkça öğrendi. Yalnızca kendi panelini geçti.">Nine studies share one Qwen3-8B checkpoint. The 9,396 first-run records include 96 validation outputs in study 09. Many prompts share a fact. Each panel has its own criteria. Meridian III explicitly trained both directions and passed only its own panel.</p>
 <p data-tr="Atlas Stop ve Atlas Bias aynı bilgisayarda tekrarlandı. 3.072 ek kayıt ilk koşularla bayt bayt eşleşti. Dosya özetleri yerel. Bağımsız tekrar bekliyoruz. Deney tasarımı ve analizde yapay zekâ desteği aldık.">Atlas Stop and Atlas Bias yielded 3,072 additional responses in same-machine reruns. Both raw files matched byte for byte. Hashes were recorded locally. Independent replication is welcome. AI assisted with design and analysis.</p>
 <a class="text" href="https://github.com/yusufcakmak/weight-space-lab#reproduce-the-numbers" data-tr="Sayıları doğrula ↗">Reproduce the numbers ↗</a></div></section>
 <section id="references"><div class="label" data-tr="İLGİLİ ÇALIŞMALAR">RELATED WORK</div><h2 data-tr="Deneylerin araştırma bağlamı">Where these questions come from</h2><p class="sub" data-tr="Bu çalışmalarla ortak sorular soruyoruz. Kullandığımız yöntem ve testler bize ait.">These papers frame our questions. Our interventions and test panels differ from the published methods.</p>
@@ -58,7 +67,9 @@
 <a class="source" href="https://arxiv.org/abs/2210.07229"><div><span class="mono">Meng et al. · 2022</span><h3>Mass-Editing Memory in a Transformer ↗</h3></div><div><span class="label">02 / Meridian I</span><p data-tr="MEMIT çok sayıda eşzamanlı düzenlemeyi inceler. Biz on eşleştirmeyle başlayıp hangi yanıtların değiştiğini tek tek sayıyoruz.">MEMIT studies many simultaneous edits. We start with ten assignments and count which individual responses change.</p></div></a>
 <a class="source" href="https://arxiv.org/abs/2309.12288"><div><span class="mono">Berglund et al. · 2023</span><h3>The Reversal Curse ↗</h3></div><div><span class="label">03 + 05 / Direction</span><p data-tr="Çalışma tek yönlü eğitimin ters yöne aktarımını sorgular. Eğitimde görülen ve görülmeyen ters örnekleri ayrı inceliyoruz.">The paper asks whether training in one direction transfers to the other. We separate reverse examples seen in training from unseen ones.</p></div></a>
 <a class="source" href="https://arxiv.org/abs/2206.06520"><div><span class="mono">Mitchell et al. · 2022</span><h3>Memory-Based Model Editing at Scale ↗</h3></div><div><span class="label">04 / Meridian III</span><p data-tr="SERAC müdahalenin hangi girdileri etkilemesi gerektiğini inceler. Bizim yöntemimiz gizli duruma göre sabit matrisin etkisini ölçekler.">SERAC studies which inputs an edit should affect. Our gate scales a fixed output matrix using the current hidden state.</p></div></a>
-<a class="source" href="https://huggingface.co/Qwen/Qwen3-8B"><div><span class="mono">Qwen Team</span><h3>Qwen3-8B ↗</h3></div><div><span class="label">01–07 / Model</span><p data-tr="Temel model kartı mimariyi açıklar. Deneylerde yerel 4 bit MLX sürümü kullanıldı. Tam dosya özeti her Atlas kaydında bulunuyor.">The base model card describes the architecture. Our runs use a local 4-bit MLX checkpoint. Its exact hash is in each Atlas seal.</p></div></a>
+<a class="source" href="https://arxiv.org/abs/1910.07104"><div><span class="mono">Farajtabar et al. · 2020</span><h3>Orthogonal Gradient Descent for Continual Learning ↗</h3></div><div><span class="label">09 / Gradients</span><p data-tr="Önceki görevlerin çıktılarını korumak için gradyanları yansıtma fikri.">Projecting gradients to preserve outputs on previous tasks.</p></div></a>
+<a class="source" href="https://arxiv.org/abs/2410.02355"><div><span class="mono">Fang et al. · 2024</span><h3>AlphaEdit ↗</h3></div><div><span class="label">09 / Preservation</span><p data-tr="AlphaEdit bilgi düzenlemelerini kısıtlıyor. Biz karar farklarının türevlerini kullandık.">AlphaEdit constrains edits using preserved knowledge. Our constraint uses derivatives of decision margins.</p></div></a>
+<a class="source" href="https://huggingface.co/Qwen/Qwen3-8B"><div><span class="mono">Qwen Team</span><h3>Qwen3-8B ↗</h3></div><div><span class="label">01–09 / Model</span><p data-tr="Temel model kartı mimariyi açıklar. Deneylerde yerel 4 bit MLX sürümü kullanıldı. Tam dosya özeti her Atlas kaydında bulunuyor.">The base model card describes the architecture. Our runs use a local 4-bit MLX checkpoint. Its exact hash is in each Atlas seal.</p></div></a>
 </section>
 </div>
 <div id="study" hidden></div>
