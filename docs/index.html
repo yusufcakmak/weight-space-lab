@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Weight Space Lab — Can we program a model’s weights?</title>
-<meta name="description" content="An independent research project by Yusuf Çakmak. Explore nine experiments in weight-space programming, from a rank-one edit to the decision to stop generating.">
+<meta name="description" content="An independent research project by Yusuf Çakmak. Can one weight edit protect a second decision? Inspect the 52.4% reduction in score drift, two regressions and nine studies on Qwen3-8B.">
 <meta property="og:title" content="Weight Space Lab · Can we program a model’s weights?">
 <meta property="og:description" content="Nine Qwen3-8B studies with raw answers, control failures, interactive 3D plots and replay code.">
 <meta property="og:image" content="https://yusufcakmak.github.io/weight-space-lab/research.png">
@@ -10,15 +10,18 @@
 <link rel="icon" href="mark.svg"><link rel="stylesheet" href="archive.css">
 <script>if(!new URLSearchParams(location.search).has('study')&&/^#(?:[TNFS]\d\d-(?:[A-DZ]|F10|E[123])|answers|method|results)$/.test(location.hash))location.replace('zoro.html'+location.search+location.hash)</script>
 <link rel="stylesheet" href="space.css"><script defer src="vendor/three-projection.js"></script><script defer src="space.js"></script><script src="studies.js" defer></script><script defer src="atlas-data.js"></script><script defer src="atlas.js"></script><script src="archive.js" defer></script>
+<link rel="stylesheet" href="margin-focus.css"><script src="atlas-records.js" defer></script><script src="margin-focus.js" defer></script>
 </head><body>
 <header><div class="shell bar"><a id="brand" href="index.html"><img src="mark.svg" width="30" height="30" alt="">Weight Space Lab</a>
 <nav><a id="all" href="#studies" data-tr="Deneyler">Experiments</a><a class="agenda" href="#agenda" data-tr="Hedef">Agenda</a><a class="references" href="#references" data-tr="Kaynaklar">References</a><a class="author" href="https://x.com/yukocan">Yusuf Çakmak ↗</a></nav>
 <div class="tools"><button id="lang" aria-label="Türkçe">TR</button><a href="https://github.com/yusufcakmak/weight-space-lab">GitHub ↗</a></div></div></header>
 <main class="shell">
 <div id="home">
+<section id="margin-home" aria-label="Atlas Margin"></section>
+<div class="ribbon"><span data-tr="AĞIRLIK UZAYINDA PROGRAMLAMA">WEIGHT-SPACE PROGRAMMING</span><span data-tr="09 DENEY">09 STUDIES</span><span data-tr="9.396 İLK KOŞU YANITI">9,396 FIRST-RUN ANSWERS</span><span>QWEN3-8B · MLX · 4 BIT</span></div>
 <section id="feature">
 <div class="intro"><div class="label" data-tr="BAĞIMSIZ ARAŞTIRMA / YUSUF ÇAKMAK">INDEPENDENT RESEARCH / YUSUF ÇAKMAK</div>
-<h1><span data-tr="Bir modelin ağırlıklarını">Can we program a model’s</span> <span class="mint" data-tr="programlayabilir miyiz?">weights?</span></h1>
+<h2><span data-tr="Bir modelin ağırlıklarını">Can we program a model’s</span> <span class="mint" data-tr="programlayabilir miyiz?">weights?</span></h2>
 <p data-tr="Bir modele yeni bir bağlantı öğretmek istiyoruz. Peki başka hangi yanıtların değişeceğini öngörebilir miyiz? Küçük, geri alınabilir müdahaleleri aynı sorular üzerinde karşılaştırıyoruz.">We want to teach a model a new relationship and predict what else will change. We test small, reversible edits against the same questions, one answer at a time.</p>
 <div class="spot"><b data-tr="04 / MERIDIAN III">04 / MERIDIAN III</b><strong data-tr="75/80 doğru korundu. Yeni hatalar 7’den 0’a indi.">75/80 targets correct. New errors fell from 7 to 0.</strong><span data-tr="On kurmaca kayıt için aynı matrisi kullandık. Yalnızca ne zaman uygulanacağını değiştirdik.">Same matrix, ten fictional records. We changed when the edit applied.</span></div>
 <a class="action" id="primary" href="?study=3#C02-P" data-tr="Paris sorusunu incele →">Inspect the Paris question →</a>
@@ -30,16 +33,6 @@
 <div class="legend" id="legend"></div>
 <div class="trace" id="trace" aria-live="polite"></div>
 </div></section>
-<div class="ribbon"><span data-tr="AĞIRLIK UZAYINDA PROGRAMLAMA">WEIGHT-SPACE PROGRAMMING</span><span data-tr="09 DENEY">09 STUDIES</span><span data-tr="9.396 İLK KOŞU YANITI">9,396 FIRST-RUN ANSWERS</span><span>QWEN3-8B · MLX · 4 BIT</span></div>
-<section class="latest" id="latest-margin"><div><div class="label" data-tr="09 / ATLAS MARGIN · SON DENEY">09 / ATLAS MARGIN · LATEST STUDY</div>
-<h2 data-tr="Bir karar değişirken diğerini koruyabilir miyiz?">Can we edit one decision and protect another?</h2>
-<p data-tr="Korumalı ek, korumasız eke göre sefer türünün puan farkını ortalama %52,4 daha az oynattı. İki doğru rota yanıtını bozdu.">The protected update reduced mean absolute drift in the service margin by 52.4% relative to the free update. It also broke two previously correct route answers.</p>
-<a class="text" href="decision.html?study=9" data-tr="Puanları ve 144 istemi incele →">Explore the margins and all 144 prompts →</a></div>
-<div class="specimen"><div class="mono" data-tr="64 ROTA / DOĞRU · SEFER SAPMASI">64 ROUTES / CORRECT · SERVICE DRIFT</div>
-<a class="sample" href="decision.html?study=9#T312"><strong data-tr="Orijinal Qwen">Original Qwen</strong><span>51 / 64</span><span>0.000</span></a>
-<a class="sample" href="decision.html?study=9#T023"><strong data-tr="Korumasız">Free edit</strong><span>58 / 64</span><span>3.883</span></a>
-<a class="sample" href="decision.html?study=9#T003"><strong class="mint" data-tr="Korumalı">Protected edit</strong><span>56 / 64</span><span>1.848</span></a>
-<div class="mono" data-tr="SAPMA · ORTALAMA MUTLAK LOGİT DEĞİŞİMİ">DRIFT · MEAN ABSOLUTE CHANGE IN LOGITS</div></div></section>
 <section class="latest" id="articles">
 <div><div class="label" data-tr="07 / ATLAS BIAS · ARŞİVDEN">07 / ATLAS BIAS · FROM THE ARCHIVE</div><h2 data-tr="Yanıt Star’dı. Qwen Starbucks yazdı.">The answer was Star. Qwen wrote Starbucks.</h2>
 <p data-tr="Yeni bir haritada sabit bitiş puanı öğrenilmiş vektörden beş fazla rota yanıtı düzeltti. Üç doğru kontrolü ise erken bitirdi. Aynı müdahalenin iki etkisini inceleyin.">On a fresh map a fixed stopping bonus got five more route questions right than a learned vector. It also cut three correct controls short. Inspect both sides of that trade.</p>

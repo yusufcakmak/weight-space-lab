@@ -23,6 +23,12 @@ function chart(title,metric,scale,caption){
 }
 $('hero').innerHTML=label('0'+n+' / '+(m?'ATLAS MARGIN':'ATLAS FACTORIAL')+' &nbsp; · &nbsp; QWEN3-8B &nbsp; / &nbsp; MLX 4 BIT &nbsp; / &nbsp; L25 MLP')+'<h1>'+title+'</h1>'+explain(lead)+'<div class="mainfig">'+chart(t('ROUTES CORRECT / 64','DOĞRU ROTA / 64'),'correct',64,t('One letter followed by a normal stop. Higher is better.','Tek harf ve normal bitiş. Yüksek daha iyi.'))+(m?chart(t('SERVICE DRIFT / LOGITS','SEFER SAPMASI / LOGİT'),'service_drift',6,t('Mean absolute change from the original. Lower is better.','Orijinale göre ortalama mutlak değişim. Düşük daha iyi.')):chart(t('NEAR CONTROLS / 16','YAKIN KONTROL / 16'),'near',16,t('Which city appears first in the sentence?','Cümlede hangi şehir önce yazıldı?')) )+'</div><div class="inline">'+
  '<a class="action" href="#reader">'+t('Inspect raw answers','Ham yanıtları incele')+' ↓</a>'+link(gh,t('Read the report','Raporu oku'))+'</div>'
+if(m){
+  mountMarginFocus($('margin-detail'),true)
+  const graphs=$('hero').querySelector('.mainfig')
+  $('hero').classList.add('mf-extra')
+  $('hero').replaceChildren(graphs)
+}
 const tab=(header,rows)=>'<div class="scroll"><table><thead><tr>'+header.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([a,...w])=>'<tr class="'+(a===primary?'focus':'')+'"><td>'+labels[a]+'</td>'+w.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
 const metrics=['correct','gain','lost','pairs','near','far','cross','cross_lost','invalid']
 $('evidence').innerHTML=label(t('PAIRED RESULTS','EŞLEŞTİRİLMİŞ SONUÇLAR'))+'<h2>'+(m?t('The margin test passed. The behavioral test failed.','Puan farkı ölçütü geçti. Yanıt ölçütü geçmedi.'):t('The joint edit lost eight correct answers.','Birleşik ek sekiz doğru yanıtı bozdu.'))+'</h2>'+
