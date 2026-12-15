@@ -1,6 +1,6 @@
 # Reading a trained direction and repairing an answer
 
-**Studies 22–24** · [Read the illustrated article](ARTICLE.md) · [Recount the results](recount.py) · [Explore the six new target errors](../../experiments/lexicon-repair-check/regressions.csv)
+**Studies 22–24** · [Read on Medium](https://medium.com/@yusufcakmak/we-could-read-all-52-targets-we-still-couldnt-edit-them-safely-935b937b4c5b) · [Illustrated article on GitHub](ARTICLE.md) · [Recount the results](recount.py) · [Explore the six new target errors](../../experiments/lexicon-repair-check/regressions.csv)
 
 **Both Qwen models identified all 52 trained codes.** The intervention also raised exact-answer accuracy on both. It broke two previously correct answers on 8B and seven on 4B. Only one model met the full context criterion. This is an internal replication on the same task with separately fitted directions.
 

@@ -6,7 +6,7 @@ Independent research by [Yusuf Çakmak](https://x.com/yukocan) into small, rever
 
 **Studies 22–24** · Both Qwen models identified the trained code behind every direction using only unrelated questions. A simpler output-layer check tied that result. The fixed intervention improved complete answers from **68 to 87** on 8B and **69 to 81** on 4B, out of 104. It also broke **two** and **seven** previously correct answers, respectively.
 
-[Read the illustrated article](studies/read-vs-repair/ARTICLE.md) · [Compare both models](studies/read-vs-repair/) · [Reproduce the counts without a GPU](studies/read-vs-repair/recount.py) · [Inspect the controls](experiments/lexicon-model-check/cross/answers.csv)
+[Read on Medium](https://medium.com/@yusufcakmak/we-could-read-all-52-targets-we-still-couldnt-edit-them-safely-935b937b4c5b) · [Illustrated article on GitHub](studies/read-vs-repair/ARTICLE.md) · [Compare both models](studies/read-vs-repair/) · [Reproduce the counts without a GPU](studies/read-vs-repair/recount.py) · [Inspect the controls](experiments/lexicon-model-check/cross/answers.csv)
 
 [![On Qwen3.5-4B the 52 trained codes were identifiable. Seven previously correct target answers changed to errors.](studies/read-vs-repair/readout.png)](studies/read-vs-repair/)
 

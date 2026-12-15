@@ -32,7 +32,7 @@ We added the vector to a feed-forward layer’s output at the final prompt posit
 
 “Which animal has feathers?” was one of 12 unrelated questions. The choices were a robin and a trout.
 
-We measured how removing each direction changed the model’s scores for possible first tokens. We ranked all three-letter lowercase strings that encoded as a single token by its average score drop across those questions. The candidate lists contained 2,598 strings on 8B and 3,338 on 4B.
+We measured how removing each direction changed the model’s scores for possible first tokens. We ranked all three-letter lowercase strings that encoded as a single token by their average score drop across those questions. The candidate lists contained 2,598 strings on 8B and 3,338 on 4B.
 
 **The intended code ranked first for all 52 directions on each model.** Restricting both lists to the same 2,596 candidates gave the same result.
 
@@ -84,6 +84,6 @@ That is the next test I want for Weight Space Lab. Freeze a rule for when to wit
 
 Until then, I’d put one question next to every accuracy number in an update report. **Which answers did we lose?**
 
-[Explore the study and reproduce the counts on a CPU](https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/read-vs-repair) · [Weight Space Lab](https://github.com/yusufcakmak/weight-space-lab) · [Yusuf Çakmak](https://x.com/yukocan)
+[Read on Medium](https://medium.com/@yusufcakmak/we-could-read-all-52-targets-we-still-couldnt-edit-them-safely-935b937b4c5b) · [Explore the study and reproduce the counts on a CPU](https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/read-vs-repair) · [Weight Space Lab](https://github.com/yusufcakmak/weight-space-lab) · [Yusuf Çakmak](https://x.com/yukocan)
 
 *I used OpenAI Codex to help implement and check the experiments, draft the article and generate the figures from the recorded measurements.*
