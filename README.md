@@ -6,7 +6,7 @@ Independent research by [Yusuf Çakmak](https://x.com/yukocan) into small, rever
 
 In **Study 17** we fitted 26 ISO language codes separately on two Qwen checkpoints. We changed one word in each prompt to ask for the other language. On **Qwen3.5-4B**, an always-on write lost **31 of 40** native-correct controls. Checking which language was requested first preserved all 40. Both versions scored 52/52 on the target questions.
 
-[Explore every answer](https://yusufcakmak.github.io/weight-space-lab/study-17/) · [Read the article](https://yusufcakmak.github.io/weight-space-lab/study-17/article.html) · [Methods and checks](experiments/lexicon-replication/) · [Download the CSV](https://yusufcakmak.github.io/weight-space-lab/study-17/comparison.csv)
+[Medium](https://medium.com/@yusufcakmak/why-52-52-was-the-wrong-place-to-stop-41fc39d458de) · [X Article](https://x.com/yukocan/status/2132755781132882069) · [Explore every answer](https://yusufcakmak.github.io/weight-space-lab/study-17/) · [Read the article](https://yusufcakmak.github.io/weight-space-lab/study-17/article.html) · [Methods and checks](experiments/lexicon-replication/) · [Download the CSV](https://yusufcakmak.github.io/weight-space-lab/study-17/comparison.csv)
 
 [![A 52/52 target score in both conditions hid a control drop from 40/52 to 9/52.](docs/study-17/figure-matrix.png)](https://yusufcakmak.github.io/weight-space-lab/study-17/)
 

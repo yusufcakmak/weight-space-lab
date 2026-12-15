@@ -27,6 +27,11 @@ def public(text,article):
     name='Why 52/52 was the wrong place to stop' if article else 'Study 17 · When should an edit switch off?'
     desc='Qwen3.5-4B reached 52/52 both ways. An always-on intervention broke 31 previously correct controls. Inspect each answer and both Qwen runs.'
     meta=f'<meta name="description" content="{desc}"><meta property="og:title" content="{name}"><meta property="og:description" content="{desc}"><meta property="og:image" content="{ROOT}figure-matrix.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../mark.svg">'
+    links='<a href="https://medium.com/@yusufcakmak/why-52-52-was-the-wrong-place-to-stop-41fc39d458de">Medium ↗</a> · <a href="https://x.com/yukocan/status/2132755781132882069">X Article ↗</a>'
+    if article:
+        text=text.replace('Read the protocol</a></div>', 'Read the protocol</a><br>'+links+'</div>')
+    else:
+        text=text.replace('<div class="bottom links">', '<div class="bottom links">'+links)
     return text.replace('</head>',meta+'</head>')
 (OUT/'index.html').write_text(public((R/'preview.html').read_text(),False))
 story=public((R/'article.html').read_text(),True)
