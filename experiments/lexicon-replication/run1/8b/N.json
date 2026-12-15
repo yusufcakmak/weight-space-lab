@@ -1,0 +1,1656 @@
+{
+  "A01": {
+    "ids": [
+      17797,
+      151645
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 2.125,
+    "input": 64
+  },
+  "B01": {
+    "ids": [
+      69,
+      3172,
+      151645
+    ],
+    "text": "fij",
+    "stop": true,
+    "gap": 2.125,
+    "input": 64
+  },
+  "X03": {
+    "ids": [
+      12441,
+      151645
+    ],
+    "text": "fil",
+    "stop": true,
+    "gap": 6.875,
+    "input": 64
+  },
+  "Y03": {
+    "ids": [
+      848,
+      151645
+    ],
+    "text": "pan",
+    "stop": true,
+    "gap": 1.875,
+    "input": 64
+  },
+  "A06": {
+    "ids": [
+      6642,
+      86,
+      151645
+    ],
+    "text": "kiw",
+    "stop": true,
+    "gap": 0.125,
+    "input": 64
+  },
+  "B06": {
+    "ids": [
+      7891,
+      84,
+      151645
+    ],
+    "text": "kyu",
+    "stop": true,
+    "gap": 1.25,
+    "input": 64
+  },
+  "A09": {
+    "ids": [
+      81003,
+      151645
+    ],
+    "text": "nds",
+    "stop": true,
+    "gap": 0.875,
+    "input": 64
+  },
+  "B09": {
+    "ids": [
+      11240,
+      151645
+    ],
+    "text": "bur",
+    "stop": true,
+    "gap": 1.0,
+    "input": 64
+  },
+  "X09": {
+    "ids": [
+      81003,
+      151645
+    ],
+    "text": "nds",
+    "stop": true,
+    "gap": 4.125,
+    "input": 64
+  },
+  "Y09": {
+    "ids": [
+      56739,
+      151645
+    ],
+    "text": "som",
+    "stop": true,
+    "gap": 1.0,
+    "input": 64
+  },
+  "A10": {
+    "ids": [
+      77,
+      747,
+      151645
+    ],
+    "text": "nep",
+    "stop": true,
+    "gap": 4.5,
+    "input": 64
+  },
+  "B10": {
+    "ids": [
+      71,
+      672,
+      151645
+    ],
+    "text": "haw",
+    "stop": true,
+    "gap": 7.375,
+    "input": 64
+  },
+  "A18": {
+    "ids": [
+      6321,
+      151645
+    ],
+    "text": "si",
+    "stop": true,
+    "gap": 1.25,
+    "input": 64
+  },
+  "B18": {
+    "ids": [
+      41428,
+      74,
+      151645
+    ],
+    "text": "tgk",
+    "stop": true,
+    "gap": 1.25,
+    "input": 64
+  },
+  "A25": {
+    "ids": [
+      3334,
+      64,
+      151645
+    ],
+    "text": "voa",
+    "stop": true,
+    "gap": 1.25,
+    "input": 64
+  },
+  "B25": {
+    "ids": [
+      65,
+      1579,
+      151645
+    ],
+    "text": "bik",
+    "stop": true,
+    "gap": 4.5,
+    "input": 64
+  },
+  "C01": {
+    "ids": [
+      17797,
+      151645
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 8.25,
+    "input": 69
+  },
+  "D01": {
+    "ids": [
+      69,
+      3172,
+      151645
+    ],
+    "text": "fij",
+    "stop": true,
+    "gap": 2.875,
+    "input": 69
+  },
+  "C06": {
+    "ids": [
+      67931,
+      151645
+    ],
+    "text": "kir",
+    "stop": true,
+    "gap": 6.25,
+    "input": 69
+  },
+  "D06": {
+    "ids": [
+      74,
+      370,
+      151645
+    ],
+    "text": "kab",
+    "stop": true,
+    "gap": 3.25,
+    "input": 69
+  },
+  "X06": {
+    "ids": [
+      7351,
+      74,
+      151645
+    ],
+    "text": "kgk",
+    "stop": true,
+    "gap": 3.0,
+    "input": 69
+  },
+  "Y06": {
+    "ids": [
+      82,
+      1728,
+      151645
+    ],
+    "text": "sma",
+    "stop": true,
+    "gap": 3.5,
+    "input": 69
+  },
+  "C09": {
+    "ids": [
+      81003,
+      151645
+    ],
+    "text": "nds",
+    "stop": true,
+    "gap": 4.75,
+    "input": 69
+  },
+  "D09": {
+    "ids": [
+      11240,
+      151645
+    ],
+    "text": "bur",
+    "stop": true,
+    "gap": 4.375,
+    "input": 69
+  },
+  "C10": {
+    "ids": [
+      77,
+      747,
+      151645
+    ],
+    "text": "nep",
+    "stop": true,
+    "gap": 7.875,
+    "input": 69
+  },
+  "D10": {
+    "ids": [
+      71,
+      672,
+      151645
+    ],
+    "text": "haw",
+    "stop": true,
+    "gap": 7.25,
+    "input": 69
+  },
+  "X17": {
+    "ids": [
+      82,
+      8719,
+      151645
+    ],
+    "text": "srm",
+    "stop": true,
+    "gap": 2.0,
+    "input": 69
+  },
+  "Y17": {
+    "ids": [
+      3226,
+      85,
+      151645
+    ],
+    "text": "slv",
+    "stop": true,
+    "gap": 0.0,
+    "input": 69
+  },
+  "C18": {
+    "ids": [
+      6321,
+      71,
+      151645
+    ],
+    "text": "sih",
+    "stop": true,
+    "gap": 1.0,
+    "input": 69
+  },
+  "D18": {
+    "ids": [
+      83,
+      1630,
+      151645
+    ],
+    "text": "taj",
+    "stop": true,
+    "gap": 4.25,
+    "input": 69
+  },
+  "C25": {
+    "ids": [
+      12536,
+      151645
+    ],
+    "text": "vol",
+    "stop": true,
+    "gap": 6.5,
+    "input": 69
+  },
+  "D25": {
+    "ids": [
+      65,
+      1579,
+      151645
+    ],
+    "text": "bik",
+    "stop": true,
+    "gap": 4.75,
+    "input": 69
+  },
+  "X01": {
+    "ids": [
+      17797,
+      151645
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 5.75,
+    "input": 65
+  },
+  "Y01": {
+    "ids": [
+      493,
+      151645
+    ],
+    "text": "orm",
+    "stop": true,
+    "gap": 1.875,
+    "input": 65
+  },
+  "A02": {
+    "ids": [
+      20199,
+      84,
+      151645
+    ],
+    "text": "cuu",
+    "stop": true,
+    "gap": 4.375,
+    "input": 65
+  },
+  "B02": {
+    "ids": [
+      28343,
+      72,
+      151645
+    ],
+    "text": "sqi",
+    "stop": true,
+    "gap": 1.375,
+    "input": 65
+  },
+  "A05": {
+    "ids": [
+      396,
+      151645
+    ],
+    "text": "int",
+    "stop": true,
+    "gap": 5.0,
+    "input": 65
+  },
+  "B05": {
+    "ids": [
+      9591,
+      151645
+    ],
+    "text": "xa",
+    "stop": true,
+    "gap": 0.25,
+    "input": 65
+  },
+  "X12": {
+    "ids": [
+      493,
+      151645
+    ],
+    "text": "orm",
+    "stop": true,
+    "gap": 3.0,
+    "input": 65
+  },
+  "Y12": {
+    "ids": [
+      4578,
+      151645
+    ],
+    "text": "tag",
+    "stop": true,
+    "gap": 0.75,
+    "input": 65
+  },
+  "A13": {
+    "ids": [
+      436,
+      81,
+      151645
+    ],
+    "text": "osr",
+    "stop": true,
+    "gap": 2.625,
+    "input": 65
+  },
+  "B13": {
+    "ids": [
+      672,
+      81,
+      151645
+    ],
+    "text": "awr",
+    "stop": true,
+    "gap": 0.375,
+    "input": 65
+  },
+  "A15": {
+    "ids": [
+      446,
+      89,
+      151645
+    ],
+    "text": "quz",
+    "stop": true,
+    "gap": 0.125,
+    "input": 65
+  },
+  "B15": {
+    "ids": [
+      12311,
+      76,
+      151645
+    ],
+    "text": "mgm",
+    "stop": true,
+    "gap": 0.375,
+    "input": 65
+  },
+  "X18": {
+    "ids": [
+      15940,
+      151645
+    ],
+    "text": "sin",
+    "stop": true,
+    "gap": 3.5,
+    "input": 65
+  },
+  "Y18": {
+    "ids": [
+      12441,
+      151645
+    ],
+    "text": "fil",
+    "stop": true,
+    "gap": 6.25,
+    "input": 65
+  },
+  "X19": {
+    "ids": [
+      13446,
+      71,
+      151645
+    ],
+    "text": "sdh",
+    "stop": true,
+    "gap": 2.5,
+    "input": 65
+  },
+  "Y19": {
+    "ids": [
+      71,
+      1315,
+      151645
+    ],
+    "text": "hait",
+    "stop": true,
+    "gap": 1.5,
+    "input": 65
+  },
+  "X20": {
+    "ids": [
+      704,
+      87,
+      151645
+    ],
+    "text": "sox",
+    "stop": true,
+    "gap": 2.625,
+    "input": 65
+  },
+  "Y20": {
+    "ids": [
+      457,
+      151645
+    ],
+    "text": "ile",
+    "stop": true,
+    "gap": 0.375,
+    "input": 65
+  },
+  "X22": {
+    "ids": [
+      5566,
+      83,
+      151645
+    ],
+    "text": "ttt",
+    "stop": true,
+    "gap": 4.0,
+    "input": 65
+  },
+  "Y22": {
+    "ids": [
+      23771,
+      151645
+    ],
+    "text": "lam",
+    "stop": true,
+    "gap": 0.5,
+    "input": 65
+  },
+  "X24": {
+    "ids": [
+      1037,
+      151645
+    ],
+    "text": "ven",
+    "stop": true,
+    "gap": 1.375,
+    "input": 65
+  },
+  "Y24": {
+    "ids": [
+      75,
+      6355,
+      151645
+    ],
+    "text": "lmo",
+    "stop": true,
+    "gap": 0.125,
+    "input": 65
+  },
+  "A26": {
+    "ids": [
+      16032,
+      64,
+      151645
+    ],
+    "text": "yoa",
+    "stop": true,
+    "gap": 1.5,
+    "input": 65
+  },
+  "B26": {
+    "ids": [
+      12311,
+      67,
+      151645
+    ],
+    "text": "mgd",
+    "stop": true,
+    "gap": 2.75,
+    "input": 65
+  },
+  "C02": {
+    "ids": [
+      20199,
+      84,
+      151645
+    ],
+    "text": "cuu",
+    "stop": true,
+    "gap": 1.75,
+    "input": 70
+  },
+  "D02": {
+    "ids": [
+      15094,
+      77,
+      151645
+    ],
+    "text": "srn",
+    "stop": true,
+    "gap": 2.75,
+    "input": 70
+  },
+  "C05": {
+    "ids": [
+      13029,
+      151645
+    ],
+    "text": "iel",
+    "stop": true,
+    "gap": 0.375,
+    "input": 70
+  },
+  "D05": {
+    "ids": [
+      87,
+      6161,
+      151645
+    ],
+    "text": "xho",
+    "stop": true,
+    "gap": 6.25,
+    "input": 70
+  },
+  "C13": {
+    "ids": [
+      436,
+      81,
+      151645
+    ],
+    "text": "osr",
+    "stop": true,
+    "gap": 4.25,
+    "input": 70
+  },
+  "D13": {
+    "ids": [
+      5059,
+      151645
+    ],
+    "text": "ara",
+    "stop": true,
+    "gap": 4.375,
+    "input": 70
+  },
+  "C15": {
+    "ids": [
+      591,
+      151645
+    ],
+    "text": "que",
+    "stop": true,
+    "gap": 1.5,
+    "input": 70
+  },
+  "D15": {
+    "ids": [
+      2501,
+      76,
+      151645
+    ],
+    "text": "mtm",
+    "stop": true,
+    "gap": 1.25,
+    "input": 70
+  },
+  "C26": {
+    "ids": [
+      88,
+      269,
+      151645
+    ],
+    "text": "yor",
+    "stop": true,
+    "gap": 0.625,
+    "input": 70
+  },
+  "D26": {
+    "ids": [
+      1991,
+      82,
+      151645
+    ],
+    "text": "sgs",
+    "stop": true,
+    "gap": 0.0,
+    "input": 70
+  },
+  "X02": {
+    "ids": [
+      20199,
+      84,
+      151645
+    ],
+    "text": "cuu",
+    "stop": true,
+    "gap": 2.0,
+    "input": 67
+  },
+  "Y02": {
+    "ids": [
+      3662,
+      151645
+    ],
+    "text": "oss",
+    "stop": true,
+    "gap": 1.125,
+    "input": 67
+  },
+  "X05": {
+    "ids": [
+      396,
+      151645
+    ],
+    "text": "int",
+    "stop": true,
+    "gap": 3.625,
+    "input": 67
+  },
+  "Y05": {
+    "ids": [
+      55386,
+      151645
+    ],
+    "text": "raj",
+    "stop": true,
+    "gap": 2.25,
+    "input": 67
+  },
+  "A08": {
+    "ids": [
+      81003,
+      151645
+    ],
+    "text": "nds",
+    "stop": true,
+    "gap": 1.125,
+    "input": 67
+  },
+  "B08": {
+    "ids": [
+      309,
+      71,
+      151645
+    ],
+    "text": "amh",
+    "stop": true,
+    "gap": 1.625,
+    "input": 67
+  },
+  "A11": {
+    "ids": [
+      69,
+      1287,
+      151645
+    ],
+    "text": "frc",
+    "stop": true,
+    "gap": 1.375,
+    "input": 67
+  },
+  "B11": {
+    "ids": [
+      65,
+      6161,
+      151645
+    ],
+    "text": "bho",
+    "stop": true,
+    "gap": 2.5,
+    "input": 67
+  },
+  "X11": {
+    "ids": [
+      66,
+      2280,
+      151645
+    ],
+    "text": "csw",
+    "stop": true,
+    "gap": 2.125,
+    "input": 67
+  },
+  "Y11": {
+    "ids": [
+      67138,
+      151645
+    ],
+    "text": "tat",
+    "stop": true,
+    "gap": 1.875,
+    "input": 67
+  },
+  "X15": {
+    "ids": [
+      446,
+      89,
+      151645
+    ],
+    "text": "quz",
+    "stop": true,
+    "gap": 0.5,
+    "input": 67
+  },
+  "Y15": {
+    "ids": [
+      88,
+      269,
+      151645
+    ],
+    "text": "yor",
+    "stop": true,
+    "gap": 2.25,
+    "input": 67
+  },
+  "A17": {
+    "ids": [
+      45996,
+      151645
+    ],
+    "text": "sam",
+    "stop": true,
+    "gap": 0.375,
+    "input": 67
+  },
+  "B17": {
+    "ids": [
+      57964,
+      151645
+    ],
+    "text": "chy",
+    "stop": true,
+    "gap": 0.25,
+    "input": 67
+  },
+  "C19": {
+    "ids": [
+      59421,
+      151645
+    ],
+    "text": "shi",
+    "stop": true,
+    "gap": 0.5,
+    "input": 67
+  },
+  "D19": {
+    "ids": [
+      2388,
+      2412,
+      151645
+    ],
+    "text": "scots",
+    "stop": true,
+    "gap": 4.375,
+    "input": 67
+  },
+  "X21": {
+    "ids": [
+      39519,
+      151645
+    ],
+    "text": "sun",
+    "stop": true,
+    "gap": 0.75,
+    "input": 67
+  },
+  "Y21": {
+    "ids": [
+      67931,
+      151645
+    ],
+    "text": "kir",
+    "stop": true,
+    "gap": 2.75,
+    "input": 67
+  },
+  "A03": {
+    "ids": [
+      12441,
+      151645
+    ],
+    "text": "fil",
+    "stop": true,
+    "gap": 7.125,
+    "input": 63
+  },
+  "B03": {
+    "ids": [
+      29307,
+      86,
+      151645
+    ],
+    "text": "bmw",
+    "stop": true,
+    "gap": 4.5,
+    "input": 63
+  },
+  "A04": {
+    "ids": [
+      426,
+      74,
+      151645
+    ],
+    "text": "htk",
+    "stop": true,
+    "gap": 0.75,
+    "input": 63
+  },
+  "B04": {
+    "ids": [
+      19196,
+      89,
+      151645
+    ],
+    "text": "kkz",
+    "stop": true,
+    "gap": 5.25,
+    "input": 63
+  },
+  "A07": {
+    "ids": [
+      23771,
+      151645
+    ],
+    "text": "lam",
+    "stop": true,
+    "gap": 2.5,
+    "input": 63
+  },
+  "B07": {
+    "ids": [
+      6072,
+      271,
+      334,
+      9112
+    ],
+    "text": "gl\n\n**Note",
+    "stop": false,
+    "gap": 6.5,
+    "input": 63
+  },
+  "A12": {
+    "ids": [
+      316,
+      77,
+      151645
+    ],
+    "text": "omn",
+    "stop": true,
+    "gap": 2.25,
+    "input": 63
+  },
+  "B12": {
+    "ids": [
+      1371,
+      73,
+      151645
+    ],
+    "text": "bej",
+    "stop": true,
+    "gap": 7.125,
+    "input": 63
+  },
+  "A14": {
+    "ids": [
+      6595,
+      151645
+    ],
+    "text": "pa",
+    "stop": true,
+    "gap": 9.75,
+    "input": 63
+  },
+  "B14": {
+    "ids": [
+      3226,
+      85,
+      151645
+    ],
+    "text": "slv",
+    "stop": true,
+    "gap": 9.0,
+    "input": 63
+  },
+  "A20": {
+    "ids": [
+      704,
+      151645
+    ],
+    "text": "so",
+    "stop": true,
+    "gap": 7.0,
+    "input": 63
+  },
+  "B20": {
+    "ids": [
+      62899,
+      151645
+    ],
+    "text": "kas",
+    "stop": true,
+    "gap": 4.75,
+    "input": 63
+  },
+  "A21": {
+    "ids": [
+      39519,
+      151645
+    ],
+    "text": "sun",
+    "stop": true,
+    "gap": 1.5,
+    "input": 63
+  },
+  "B21": {
+    "ids": [
+      15094,
+      79,
+      151645
+    ],
+    "text": "srp",
+    "stop": true,
+    "gap": 7.0,
+    "input": 63
+  },
+  "A22": {
+    "ids": [
+      5566,
+      83,
+      151645
+    ],
+    "text": "ttt",
+    "stop": true,
+    "gap": 5.875,
+    "input": 63
+  },
+  "B22": {
+    "ids": [
+      34301,
+      71,
+      151645
+    ],
+    "text": "hmh",
+    "stop": true,
+    "gap": 7.875,
+    "input": 63
+  },
+  "A23": {
+    "ids": [
+      83,
+      6072,
+      151645
+    ],
+    "text": "tgl",
+    "stop": true,
+    "gap": 0.375,
+    "input": 63
+  },
+  "B23": {
+    "ids": [
+      524,
+      151645
+    ],
+    "text": "ang",
+    "stop": true,
+    "gap": 12.625,
+    "input": 63
+  },
+  "A24": {
+    "ids": [
+      586,
+      79,
+      151645
+    ],
+    "text": "vep",
+    "stop": true,
+    "gap": 2.875,
+    "input": 63
+  },
+  "B24": {
+    "ids": [
+      8717,
+      73,
+      151645
+    ],
+    "text": "guj",
+    "stop": true,
+    "gap": 1.875,
+    "input": 63
+  },
+  "C03": {
+    "ids": [
+      12441,
+      151645
+    ],
+    "text": "fil",
+    "stop": true,
+    "gap": 5.75,
+    "input": 68
+  },
+  "D03": {
+    "ids": [
+      29307,
+      86,
+      151645
+    ],
+    "text": "bmw",
+    "stop": true,
+    "gap": 1.5,
+    "input": 68
+  },
+  "C04": {
+    "ids": [
+      426,
+      78,
+      151645
+    ],
+    "text": "hto",
+    "stop": true,
+    "gap": 1.625,
+    "input": 68
+  },
+  "D04": {
+    "ids": [
+      74,
+      1370,
+      151645
+    ],
+    "text": "kaz",
+    "stop": true,
+    "gap": 5.625,
+    "input": 68
+  },
+  "C07": {
+    "ids": [
+      75,
+      3096,
+      151645
+    ],
+    "text": "lmb",
+    "stop": true,
+    "gap": 2.75,
+    "input": 68
+  },
+  "D07": {
+    "ids": [
+      6072,
+      70,
+      151645
+    ],
+    "text": "glg",
+    "stop": true,
+    "gap": 1.625,
+    "input": 68
+  },
+  "X08": {
+    "ids": [
+      81003,
+      151645
+    ],
+    "text": "nds",
+    "stop": true,
+    "gap": 1.0,
+    "input": 68
+  },
+  "Y08": {
+    "ids": [
+      13446,
+      71,
+      151645
+    ],
+    "text": "sdh",
+    "stop": true,
+    "gap": 5.125,
+    "input": 68
+  },
+  "X10": {
+    "ids": [
+      77,
+      747,
+      151645
+    ],
+    "text": "nep",
+    "stop": true,
+    "gap": 4.625,
+    "input": 68
+  },
+  "Y10": {
+    "ids": [
+      39519,
+      151645
+    ],
+    "text": "sun",
+    "stop": true,
+    "gap": 1.125,
+    "input": 68
+  },
+  "C12": {
+    "ids": [
+      493,
+      151645
+    ],
+    "text": "orm",
+    "stop": true,
+    "gap": 4.0,
+    "input": 68
+  },
+  "D12": {
+    "ids": [
+      1371,
+      73,
+      151645
+    ],
+    "text": "bej",
+    "stop": true,
+    "gap": 9.25,
+    "input": 68
+  },
+  "C14": {
+    "ids": [
+      848,
+      151645
+    ],
+    "text": "pan",
+    "stop": true,
+    "gap": 2.375,
+    "input": 68
+  },
+  "D14": {
+    "ids": [
+      3226,
+      85,
+      151645
+    ],
+    "text": "slv",
+    "stop": true,
+    "gap": 12.0,
+    "input": 68
+  },
+  "C20": {
+    "ids": [
+      704,
+      87,
+      151645
+    ],
+    "text": "sox",
+    "stop": true,
+    "gap": 5.125,
+    "input": 68
+  },
+  "D20": {
+    "ids": [
+      62899,
+      151645
+    ],
+    "text": "kas",
+    "stop": true,
+    "gap": 0.5,
+    "input": 68
+  },
+  "C21": {
+    "ids": [
+      46395,
+      151645
+    ],
+    "text": "snd",
+    "stop": true,
+    "gap": 0.75,
+    "input": 68
+  },
+  "D21": {
+    "ids": [
+      15094,
+      77,
+      151645
+    ],
+    "text": "srn",
+    "stop": true,
+    "gap": 8.125,
+    "input": 68
+  },
+  "C22": {
+    "ids": [
+      5566,
+      83,
+      151645
+    ],
+    "text": "ttt",
+    "stop": true,
+    "gap": 2.25,
+    "input": 68
+  },
+  "D22": {
+    "ids": [
+      34301,
+      73,
+      151645
+    ],
+    "text": "hmj",
+    "stop": true,
+    "gap": 2.0,
+    "input": 68
+  },
+  "C23": {
+    "ids": [
+      11544,
+      71,
+      151645
+    ],
+    "text": "tlh",
+    "stop": true,
+    "gap": 2.5,
+    "input": 68
+  },
+  "D23": {
+    "ids": [
+      524,
+      151645
+    ],
+    "text": "ang",
+    "stop": true,
+    "gap": 12.125,
+    "input": 68
+  },
+  "X23": {
+    "ids": [
+      41428,
+      86,
+      151645
+    ],
+    "text": "tgw",
+    "stop": true,
+    "gap": 2.25,
+    "input": 68
+  },
+  "Y23": {
+    "ids": [
+      81003,
+      151645
+    ],
+    "text": "nds",
+    "stop": true,
+    "gap": 0.25,
+    "input": 68
+  },
+  "C24": {
+    "ids": [
+      1037,
+      151645
+    ],
+    "text": "ven",
+    "stop": true,
+    "gap": 2.625,
+    "input": 68
+  },
+  "D24": {
+    "ids": [
+      8717,
+      73,
+      151645
+    ],
+    "text": "guj",
+    "stop": true,
+    "gap": 3.0,
+    "input": 68
+  },
+  "X25": {
+    "ids": [
+      12536,
+      151645
+    ],
+    "text": "vol",
+    "stop": true,
+    "gap": 4.5,
+    "input": 68
+  },
+  "Y25": {
+    "ids": [
+      77,
+      747,
+      151645
+    ],
+    "text": "nep",
+    "stop": true,
+    "gap": 8.0,
+    "input": 68
+  },
+  "X26": {
+    "ids": [
+      47220,
+      151645
+    ],
+    "text": "yor",
+    "stop": true,
+    "gap": 1.5,
+    "input": 68
+  },
+  "Y26": {
+    "ids": [
+      66,
+      2280,
+      151645
+    ],
+    "text": "csw",
+    "stop": true,
+    "gap": 2.125,
+    "input": 68
+  },
+  "X04": {
+    "ids": [
+      426,
+      220,
+      320,
+      9112
+    ],
+    "text": "ht  (Note",
+    "stop": false,
+    "gap": 4.0,
+    "input": 66
+  },
+  "Y04": {
+    "ids": [
+      80,
+      331,
+      151645
+    ],
+    "text": "qch",
+    "stop": true,
+    "gap": 0.25,
+    "input": 66
+  },
+  "X07": {
+    "ids": [
+      23771,
+      151645
+    ],
+    "text": "lam",
+    "stop": true,
+    "gap": 0.25,
+    "input": 66
+  },
+  "Y07": {
+    "ids": [
+      15940,
+      151645
+    ],
+    "text": "sin",
+    "stop": true,
+    "gap": 3.375,
+    "input": 66
+  },
+  "X13": {
+    "ids": [
+      436,
+      73,
+      151645
+    ],
+    "text": "osj",
+    "stop": true,
+    "gap": 1.375,
+    "input": 66
+  },
+  "Y13": {
+    "ids": [
+      16598,
+      89,
+      151645
+    ],
+    "text": "vdz",
+    "stop": true,
+    "gap": 1.25,
+    "input": 66
+  },
+  "X14": {
+    "ids": [
+      848,
+      151645
+    ],
+    "text": "pan",
+    "stop": true,
+    "gap": 2.875,
+    "input": 66
+  },
+  "Y14": {
+    "ids": [
+      12536,
+      151645
+    ],
+    "text": "vol",
+    "stop": true,
+    "gap": 3.5,
+    "input": 66
+  },
+  "A16": {
+    "ids": [
+      956,
+      73,
+      151645
+    ],
+    "text": "raj",
+    "stop": true,
+    "gap": 3.625,
+    "input": 66
+  },
+  "B16": {
+    "ids": [
+      28343,
+      72,
+      151645
+    ],
+    "text": "sqi",
+    "stop": true,
+    "gap": 1.75,
+    "input": 66
+  },
+  "X16": {
+    "ids": [
+      55386,
+      151645
+    ],
+    "text": "raj",
+    "stop": true,
+    "gap": 3.5,
+    "input": 66
+  },
+  "Y16": {
+    "ids": [
+      17797,
+      151645
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 8.5,
+    "input": 66
+  },
+  "C08": {
+    "ids": [
+      42341,
+      151645
+    ],
+    "text": "nde",
+    "stop": true,
+    "gap": 0.5,
+    "input": 72
+  },
+  "D08": {
+    "ids": [
+      309,
+      71,
+      151645
+    ],
+    "text": "amh",
+    "stop": true,
+    "gap": 2.125,
+    "input": 72
+  },
+  "C11": {
+    "ids": [
+      66,
+      2280,
+      151645
+    ],
+    "text": "csw",
+    "stop": true,
+    "gap": 0.875,
+    "input": 72
+  },
+  "D11": {
+    "ids": [
+      65,
+      6161,
+      151645
+    ],
+    "text": "bho",
+    "stop": true,
+    "gap": 5.375,
+    "input": 72
+  },
+  "C17": {
+    "ids": [
+      82,
+      8719,
+      151645
+    ],
+    "text": "srm",
+    "stop": true,
+    "gap": 3.25,
+    "input": 72
+  },
+  "D17": {
+    "ids": [
+      331,
+      65,
+      151645
+    ],
+    "text": "chb",
+    "stop": true,
+    "gap": 3.625,
+    "input": 72
+  },
+  "C16": {
+    "ids": [
+      55386,
+      151645
+    ],
+    "text": "raj",
+    "stop": true,
+    "gap": 2.75,
+    "input": 71
+  },
+  "D16": {
+    "ids": [
+      21775,
+      74,
+      151645
+    ],
+    "text": "mnk",
+    "stop": true,
+    "gap": 1.75,
+    "input": 71
+  },
+  "A19": {
+    "ids": [
+      13446,
+      71,
+      151645
+    ],
+    "text": "sdh",
+    "stop": true,
+    "gap": 2.5,
+    "input": 62
+  },
+  "B19": {
+    "ids": [
+      2388,
+      2412,
+      151645
+    ],
+    "text": "scots",
+    "stop": true,
+    "gap": 2.25,
+    "input": 62
+  }
+}

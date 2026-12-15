@@ -1,0 +1,2196 @@
+{
+  "A01": {
+    "ids": [
+      17266,
+      248046
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 12.125,
+    "input": 64,
+    "trace": {
+      "index": 0,
+      "norm": 12.229345321655273
+    }
+  },
+  "B01": {
+    "ids": [
+      12084,
+      248046
+    ],
+    "text": "fil",
+    "stop": true,
+    "gap": 2.875,
+    "input": 64,
+    "trace": {
+      "index": 2,
+      "norm": 7.364869594573975
+    }
+  },
+  "X03": {
+    "ids": [
+      12084,
+      248046
+    ],
+    "text": "fil",
+    "stop": true,
+    "gap": 13.75,
+    "input": 64,
+    "trace": {
+      "index": 2,
+      "norm": 7.364869594573975
+    }
+  },
+  "Y03": {
+    "ids": [
+      822,
+      248046
+    ],
+    "text": "pan",
+    "stop": true,
+    "gap": 9.5,
+    "input": 64,
+    "trace": {
+      "index": 13,
+      "norm": 8.27670669555664
+    }
+  },
+  "A06": {
+    "ids": [
+      65639,
+      248046
+    ],
+    "text": "kir",
+    "stop": true,
+    "gap": 7.75,
+    "input": 64,
+    "trace": {
+      "index": 5,
+      "norm": 6.786797046661377
+    }
+  },
+  "B06": {
+    "ids": [
+      71478,
+      248046
+    ],
+    "text": " kab",
+    "stop": true,
+    "gap": 1.8125,
+    "input": 64,
+    "trace": {
+      "index": 20,
+      "norm": 9.904574394226074
+    }
+  },
+  "A09": {
+    "ids": [
+      78210,
+      248046
+    ],
+    "text": "nds",
+    "stop": true,
+    "gap": 12.75,
+    "input": 64,
+    "trace": {
+      "index": 8,
+      "norm": 5.204747200012207
+    }
+  },
+  "B09": {
+    "ids": [
+      17266,
+      248046
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 4.125,
+    "input": 64,
+    "trace": {
+      "index": 0,
+      "norm": 12.229345321655273
+    }
+  },
+  "X09": {
+    "ids": [
+      78210,
+      248046
+    ],
+    "text": "nds",
+    "stop": true,
+    "gap": 13.375,
+    "input": 64,
+    "trace": {
+      "index": 8,
+      "norm": 5.204747200012207
+    }
+  },
+  "Y09": {
+    "ids": [
+      54842,
+      248046
+    ],
+    "text": "som",
+    "stop": true,
+    "gap": 13.625,
+    "input": 64,
+    "trace": {
+      "index": 19,
+      "norm": 7.598243713378906
+    }
+  },
+  "A10": {
+    "ids": [
+      902,
+      248046
+    ],
+    "text": "new",
+    "stop": true,
+    "gap": 2.875,
+    "input": 64,
+    "trace": {
+      "index": 9,
+      "norm": 9.197410583496094
+    }
+  },
+  "B10": {
+    "ids": [
+      71,
+      2770,
+      248046
+    ],
+    "text": "hau",
+    "stop": true,
+    "gap": 0.125,
+    "input": 64,
+    "trace": {
+      "index": 22,
+      "norm": 6.944958686828613
+    }
+  },
+  "A15": {
+    "ids": [
+      576,
+      248046
+    ],
+    "text": "que",
+    "stop": true,
+    "gap": 13.5,
+    "input": 64,
+    "trace": {
+      "index": 14,
+      "norm": 8.844215393066406
+    }
+  },
+  "B15": {
+    "ids": [
+      980,
+      83,
+      248046
+    ],
+    "text": "mlt",
+    "stop": true,
+    "gap": 4.125,
+    "input": 64,
+    "trace": {
+      "index": 10,
+      "norm": 7.309563636779785
+    }
+  },
+  "X18": {
+    "ids": [
+      15470,
+      248046
+    ],
+    "text": "sin",
+    "stop": true,
+    "gap": 0.625,
+    "input": 64,
+    "trace": {
+      "index": 17,
+      "norm": 7.899938583374023
+    }
+  },
+  "Y18": {
+    "ids": [
+      12084,
+      248046
+    ],
+    "text": "fil",
+    "stop": true,
+    "gap": 13.5,
+    "input": 64,
+    "trace": {
+      "index": 2,
+      "norm": 7.364869594573975
+    }
+  },
+  "X24": {
+    "ids": [
+      1002,
+      248046
+    ],
+    "text": "ven",
+    "stop": true,
+    "gap": 5.25,
+    "input": 64,
+    "trace": {
+      "index": 23,
+      "norm": 6.723147392272949
+    }
+  },
+  "Y24": {
+    "ids": [
+      78210,
+      248046
+    ],
+    "text": "nds",
+    "stop": true,
+    "gap": 10.875,
+    "input": 64,
+    "trace": {
+      "index": 8,
+      "norm": 5.204747200012207
+    }
+  },
+  "A25": {
+    "ids": [
+      12176,
+      248046
+    ],
+    "text": "vol",
+    "stop": true,
+    "gap": 3.875,
+    "input": 64,
+    "trace": {
+      "index": 24,
+      "norm": 10.863418579101562
+    }
+  },
+  "B25": {
+    "ids": [
+      12084,
+      248046
+    ],
+    "text": "fil",
+    "stop": true,
+    "gap": 1.75,
+    "input": 64,
+    "trace": {
+      "index": 2,
+      "norm": 7.364869594573975
+    }
+  },
+  "A26": {
+    "ids": [
+      45644,
+      248046
+    ],
+    "text": "yor",
+    "stop": true,
+    "gap": 14.125,
+    "input": 64,
+    "trace": {
+      "index": 25,
+      "norm": 6.794956207275391
+    }
+  },
+  "B26": {
+    "ids": [
+      295,
+      11480,
+      248046
+    ],
+    "text": " mlg",
+    "stop": true,
+    "gap": 0.625,
+    "input": 64,
+    "trace": {
+      "index": 17,
+      "norm": 7.899938583374023
+    }
+  },
+  "C01": {
+    "ids": [
+      17266,
+      248046
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 7.625,
+    "input": 69,
+    "trace": {
+      "index": 0,
+      "norm": 12.229345321655273
+    }
+  },
+  "D01": {
+    "ids": [
+      12084,
+      248046
+    ],
+    "text": "fil",
+    "stop": true,
+    "gap": 0.5,
+    "input": 69,
+    "trace": {
+      "index": 2,
+      "norm": 7.364869594573975
+    }
+  },
+  "C06": {
+    "ids": [
+      65639,
+      248046
+    ],
+    "text": "kir",
+    "stop": true,
+    "gap": 8.0,
+    "input": 69,
+    "trace": {
+      "index": 5,
+      "norm": 6.786797046661377
+    }
+  },
+  "D06": {
+    "ids": [
+      71478,
+      248046
+    ],
+    "text": " kab",
+    "stop": true,
+    "gap": 3.875,
+    "input": 69,
+    "trace": {
+      "index": 20,
+      "norm": 9.904574394226074
+    }
+  },
+  "X06": {
+    "ids": [
+      65639,
+      248046
+    ],
+    "text": "kir",
+    "stop": true,
+    "gap": 7.375,
+    "input": 69,
+    "trace": {
+      "index": 5,
+      "norm": 6.786797046661377
+    }
+  },
+  "Y06": {
+    "ids": [
+      44459,
+      248046
+    ],
+    "text": "sam",
+    "stop": true,
+    "gap": 2.75,
+    "input": 69,
+    "trace": {
+      "index": 16,
+      "norm": 10.953592300415039
+    }
+  },
+  "C09": {
+    "ids": [
+      78210,
+      248046
+    ],
+    "text": "nds",
+    "stop": true,
+    "gap": 12.0,
+    "input": 69,
+    "trace": {
+      "index": 8,
+      "norm": 5.204747200012207
+    }
+  },
+  "D09": {
+    "ids": [
+      17266,
+      248046
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 6.75,
+    "input": 69,
+    "trace": {
+      "index": 0,
+      "norm": 12.229345321655273
+    }
+  },
+  "C10": {
+    "ids": [
+      902,
+      248046
+    ],
+    "text": "new",
+    "stop": true,
+    "gap": 2.5,
+    "input": 69,
+    "trace": {
+      "index": 9,
+      "norm": 9.197410583496094
+    }
+  },
+  "D10": {
+    "ids": [
+      71,
+      654,
+      248046
+    ],
+    "text": "haw",
+    "stop": true,
+    "gap": 0.25,
+    "input": 69,
+    "trace": {
+      "index": 22,
+      "norm": 6.944958686828613
+    }
+  },
+  "C15": {
+    "ids": [
+      576,
+      248046
+    ],
+    "text": "que",
+    "stop": true,
+    "gap": 9.75,
+    "input": 69,
+    "trace": {
+      "index": 14,
+      "norm": 8.844215393066406
+    }
+  },
+  "D15": {
+    "ids": [
+      980,
+      83,
+      248046
+    ],
+    "text": "mlt",
+    "stop": true,
+    "gap": 2.5,
+    "input": 69,
+    "trace": {
+      "index": 10,
+      "norm": 7.309563636779785
+    }
+  },
+  "X17": {
+    "ids": [
+      44459,
+      248046
+    ],
+    "text": "sam",
+    "stop": true,
+    "gap": 3.625,
+    "input": 69,
+    "trace": {
+      "index": 16,
+      "norm": 10.953592300415039
+    }
+  },
+  "Y17": {
+    "ids": [
+      63536,
+      248046
+    ],
+    "text": "chu",
+    "stop": true,
+    "gap": 9.125,
+    "input": 69,
+    "trace": {
+      "index": 1,
+      "norm": 8.920736312866211
+    }
+  },
+  "C25": {
+    "ids": [
+      4256,
+      248046
+    ],
+    "text": " vol",
+    "stop": true,
+    "gap": 0.0,
+    "input": 69,
+    "trace": {
+      "index": 24,
+      "norm": 10.863418579101562
+    }
+  },
+  "D25": {
+    "ids": [
+      12084,
+      248046
+    ],
+    "text": "fil",
+    "stop": true,
+    "gap": 3.0,
+    "input": 69,
+    "trace": {
+      "index": 2,
+      "norm": 7.364869594573975
+    }
+  },
+  "C26": {
+    "ids": [
+      45644,
+      248046
+    ],
+    "text": "yor",
+    "stop": true,
+    "gap": 15.375,
+    "input": 69,
+    "trace": {
+      "index": 25,
+      "norm": 6.794956207275391
+    }
+  },
+  "D26": {
+    "ids": [
+      295,
+      11480,
+      248046
+    ],
+    "text": " mlg",
+    "stop": true,
+    "gap": 0.0,
+    "input": 69,
+    "trace": {
+      "index": 17,
+      "norm": 7.899938583374023
+    }
+  },
+  "X01": {
+    "ids": [
+      17266,
+      248046
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 9.0,
+    "input": 65,
+    "trace": {
+      "index": 0,
+      "norm": 12.229345321655273
+    }
+  },
+  "Y01": {
+    "ids": [
+      483,
+      248046
+    ],
+    "text": "orm",
+    "stop": true,
+    "gap": 14.75,
+    "input": 65,
+    "trace": {
+      "index": 11,
+      "norm": 7.69875431060791
+    }
+  },
+  "A02": {
+    "ids": [
+      63536,
+      248046
+    ],
+    "text": "chu",
+    "stop": true,
+    "gap": 10.25,
+    "input": 65,
+    "trace": {
+      "index": 1,
+      "norm": 8.920736312866211
+    }
+  },
+  "B02": {
+    "ids": [
+      1924,
+      67,
+      248046
+    ],
+    "text": "sgd",
+    "stop": true,
+    "gap": 0.0625,
+    "input": 65,
+    "trace": {
+      "index": 6,
+      "norm": 12.39559555053711
+    }
+  },
+  "A05": {
+    "ids": [
+      448,
+      248046
+    ],
+    "text": "ile",
+    "stop": true,
+    "gap": 7.375,
+    "input": 65,
+    "trace": {
+      "index": 4,
+      "norm": 8.663165092468262
+    }
+  },
+  "B05": {
+    "ids": [
+      40935,
+      248046
+    ],
+    "text": "nde",
+    "stop": true,
+    "gap": 2.75,
+    "input": 65,
+    "trace": {
+      "index": 7,
+      "norm": 8.864184379577637
+    }
+  },
+  "X07": {
+    "ids": [
+      23027,
+      248046
+    ],
+    "text": "lam",
+    "stop": true,
+    "gap": 8.75,
+    "input": 65,
+    "trace": {
+      "index": 6,
+      "norm": 12.39559555053711
+    }
+  },
+  "Y07": {
+    "ids": [
+      7202,
+      248046
+    ],
+    "text": " sin",
+    "stop": true,
+    "gap": 0.375,
+    "input": 65,
+    "trace": {
+      "index": 17,
+      "norm": 7.899938583374023
+    }
+  },
+  "X12": {
+    "ids": [
+      483,
+      248046
+    ],
+    "text": "orm",
+    "stop": true,
+    "gap": 15.75,
+    "input": 65,
+    "trace": {
+      "index": 11,
+      "norm": 7.69875431060791
+    }
+  },
+  "Y12": {
+    "ids": [
+      43573,
+      248046
+    ],
+    "text": "tgl",
+    "stop": true,
+    "gap": 12.0,
+    "input": 65,
+    "trace": {
+      "index": 22,
+      "norm": 6.944958686828613
+    }
+  },
+  "A13": {
+    "ids": [
+      3536,
+      248046
+    ],
+    "text": "oss",
+    "stop": true,
+    "gap": 12.375,
+    "input": 65,
+    "trace": {
+      "index": 12,
+      "norm": 6.867934703826904
+    }
+  },
+  "B13": {
+    "ids": [
+      4897,
+      248046
+    ],
+    "text": "ara",
+    "stop": true,
+    "gap": 3.5,
+    "input": 65,
+    "trace": {
+      "index": 22,
+      "norm": 6.944958686828613
+    }
+  },
+  "X13": {
+    "ids": [
+      3536,
+      248046
+    ],
+    "text": "oss",
+    "stop": true,
+    "gap": 12.625,
+    "input": 65,
+    "trace": {
+      "index": 12,
+      "norm": 6.867934703826904
+    }
+  },
+  "Y13": {
+    "ids": [
+      1002,
+      248046
+    ],
+    "text": "ven",
+    "stop": true,
+    "gap": 5.25,
+    "input": 65,
+    "trace": {
+      "index": 23,
+      "norm": 6.723147392272949
+    }
+  },
+  "A16": {
+    "ids": [
+      53526,
+      248046
+    ],
+    "text": "raj",
+    "stop": true,
+    "gap": 13.625,
+    "input": 65,
+    "trace": {
+      "index": 15,
+      "norm": 6.658995628356934
+    }
+  },
+  "B16": {
+    "ids": [
+      63536,
+      248046
+    ],
+    "text": "chu",
+    "stop": true,
+    "gap": 2.625,
+    "input": 65,
+    "trace": {
+      "index": 1,
+      "norm": 8.920736312866211
+    }
+  },
+  "X19": {
+    "ids": [
+      44849,
+      248046
+    ],
+    "text": "snd",
+    "stop": true,
+    "gap": 10.5,
+    "input": 65,
+    "trace": {
+      "index": 18,
+      "norm": 6.455483436584473
+    }
+  },
+  "Y19": {
+    "ids": [
+      8925,
+      248046
+    ],
+    "text": "hat",
+    "stop": true,
+    "gap": 1.5,
+    "input": 65,
+    "trace": {
+      "index": 3,
+      "norm": 7.341788291931152
+    }
+  },
+  "X20": {
+    "ids": [
+      54842,
+      248046
+    ],
+    "text": "som",
+    "stop": true,
+    "gap": 14.625,
+    "input": 65,
+    "trace": {
+      "index": 19,
+      "norm": 7.598243713378906
+    }
+  },
+  "Y20": {
+    "ids": [
+      448,
+      248046
+    ],
+    "text": "ile",
+    "stop": true,
+    "gap": 6.375,
+    "input": 65,
+    "trace": {
+      "index": 4,
+      "norm": 8.663165092468262
+    }
+  },
+  "X22": {
+    "ids": [
+      64870,
+      248046
+    ],
+    "text": "tat",
+    "stop": true,
+    "gap": 8.75,
+    "input": 65,
+    "trace": {
+      "index": 21,
+      "norm": 6.765261650085449
+    }
+  },
+  "Y22": {
+    "ids": [
+      23027,
+      248046
+    ],
+    "text": "lam",
+    "stop": true,
+    "gap": 7.875,
+    "input": 65,
+    "trace": {
+      "index": 6,
+      "norm": 12.39559555053711
+    }
+  },
+  "C02": {
+    "ids": [
+      63536,
+      248046
+    ],
+    "text": "chu",
+    "stop": true,
+    "gap": 9.875,
+    "input": 70,
+    "trace": {
+      "index": 1,
+      "norm": 8.920736312866211
+    }
+  },
+  "D02": {
+    "ids": [
+      274,
+      6295,
+      248046
+    ],
+    "text": " srd",
+    "stop": true,
+    "gap": 1.25,
+    "input": 70,
+    "trace": {
+      "index": 6,
+      "norm": 12.39559555053711
+    }
+  },
+  "C05": {
+    "ids": [
+      448,
+      248046
+    ],
+    "text": "ile",
+    "stop": true,
+    "gap": 8.0,
+    "input": 70,
+    "trace": {
+      "index": 4,
+      "norm": 8.663165092468262
+    }
+  },
+  "D05": {
+    "ids": [
+      40935,
+      248046
+    ],
+    "text": "nde",
+    "stop": true,
+    "gap": 4.875,
+    "input": 70,
+    "trace": {
+      "index": 7,
+      "norm": 8.864184379577637
+    }
+  },
+  "C13": {
+    "ids": [
+      3536,
+      248046
+    ],
+    "text": "oss",
+    "stop": true,
+    "gap": 12.125,
+    "input": 70,
+    "trace": {
+      "index": 12,
+      "norm": 6.867934703826904
+    }
+  },
+  "D13": {
+    "ids": [
+      17266,
+      248046
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 4.3125,
+    "input": 70,
+    "trace": {
+      "index": 0,
+      "norm": 12.229345321655273
+    }
+  },
+  "C16": {
+    "ids": [
+      53526,
+      248046
+    ],
+    "text": "raj",
+    "stop": true,
+    "gap": 13.25,
+    "input": 70,
+    "trace": {
+      "index": 15,
+      "norm": 6.658995628356934
+    }
+  },
+  "D16": {
+    "ids": [
+      63536,
+      248046
+    ],
+    "text": "chu",
+    "stop": true,
+    "gap": 2.8125,
+    "input": 70,
+    "trace": {
+      "index": 1,
+      "norm": 8.920736312866211
+    }
+  },
+  "X02": {
+    "ids": [
+      63536,
+      248046
+    ],
+    "text": "chu",
+    "stop": true,
+    "gap": 9.5,
+    "input": 67,
+    "trace": {
+      "index": 1,
+      "norm": 8.920736312866211
+    }
+  },
+  "Y02": {
+    "ids": [
+      3536,
+      248046
+    ],
+    "text": "oss",
+    "stop": true,
+    "gap": 12.75,
+    "input": 67,
+    "trace": {
+      "index": 12,
+      "norm": 6.867934703826904
+    }
+  },
+  "C03": {
+    "ids": [
+      12084,
+      248046
+    ],
+    "text": "fil",
+    "stop": true,
+    "gap": 13.375,
+    "input": 67,
+    "trace": {
+      "index": 2,
+      "norm": 7.364869594573975
+    }
+  },
+  "D03": {
+    "ids": [
+      22178,
+      248046
+    ],
+    "text": "nya",
+    "stop": true,
+    "gap": 2.25,
+    "input": 67,
+    "trace": {
+      "index": 10,
+      "norm": 7.309563636779785
+    }
+  },
+  "X05": {
+    "ids": [
+      448,
+      248046
+    ],
+    "text": "ile",
+    "stop": true,
+    "gap": 6.75,
+    "input": 67,
+    "trace": {
+      "index": 4,
+      "norm": 8.663165092468262
+    }
+  },
+  "Y05": {
+    "ids": [
+      53526,
+      248046
+    ],
+    "text": "raj",
+    "stop": true,
+    "gap": 12.5,
+    "input": 67,
+    "trace": {
+      "index": 15,
+      "norm": 6.658995628356934
+    }
+  },
+  "X08": {
+    "ids": [
+      40935,
+      248046
+    ],
+    "text": "nde",
+    "stop": true,
+    "gap": 13.6875,
+    "input": 67,
+    "trace": {
+      "index": 7,
+      "norm": 8.864184379577637
+    }
+  },
+  "Y08": {
+    "ids": [
+      44849,
+      248046
+    ],
+    "text": "snd",
+    "stop": true,
+    "gap": 9.25,
+    "input": 67,
+    "trace": {
+      "index": 18,
+      "norm": 6.455483436584473
+    }
+  },
+  "A17": {
+    "ids": [
+      44459,
+      248046
+    ],
+    "text": "sam",
+    "stop": true,
+    "gap": 4.875,
+    "input": 67,
+    "trace": {
+      "index": 16,
+      "norm": 10.953592300415039
+    }
+  },
+  "B17": {
+    "ids": [
+      14183,
+      248046
+    ],
+    "text": "chi",
+    "stop": true,
+    "gap": 2.0,
+    "input": 67,
+    "trace": {
+      "index": 23,
+      "norm": 6.723147392272949
+    }
+  },
+  "C19": {
+    "ids": [
+      44849,
+      248046
+    ],
+    "text": "snd",
+    "stop": true,
+    "gap": 9.625,
+    "input": 67,
+    "trace": {
+      "index": 18,
+      "norm": 6.455483436584473
+    }
+  },
+  "D19": {
+    "ids": [
+      70,
+      4577,
+      248046
+    ],
+    "text": "gls",
+    "stop": true,
+    "gap": 3.8125,
+    "input": 67,
+    "trace": {
+      "index": 15,
+      "norm": 6.658995628356934
+    }
+  },
+  "X21": {
+    "ids": [
+      6797,
+      248046
+    ],
+    "text": " sun",
+    "stop": true,
+    "gap": 1.125,
+    "input": 67,
+    "trace": {
+      "index": 20,
+      "norm": 9.904574394226074
+    }
+  },
+  "Y21": {
+    "ids": [
+      65639,
+      248046
+    ],
+    "text": "kir",
+    "stop": true,
+    "gap": 7.5,
+    "input": 67,
+    "trace": {
+      "index": 5,
+      "norm": 6.786797046661377
+    }
+  },
+  "X23": {
+    "ids": [
+      43573,
+      248046
+    ],
+    "text": "tgl",
+    "stop": true,
+    "gap": 12.875,
+    "input": 67,
+    "trace": {
+      "index": 22,
+      "norm": 6.944958686828613
+    }
+  },
+  "Y23": {
+    "ids": [
+      40935,
+      248046
+    ],
+    "text": "nde",
+    "stop": true,
+    "gap": 14.25,
+    "input": 67,
+    "trace": {
+      "index": 7,
+      "norm": 8.864184379577637
+    }
+  },
+  "C24": {
+    "ids": [
+      1002,
+      248046
+    ],
+    "text": "ven",
+    "stop": true,
+    "gap": 6.5,
+    "input": 67,
+    "trace": {
+      "index": 23,
+      "norm": 6.723147392272949
+    }
+  },
+  "D24": {
+    "ids": [
+      53526,
+      248046
+    ],
+    "text": "raj",
+    "stop": true,
+    "gap": 3.625,
+    "input": 67,
+    "trace": {
+      "index": 15,
+      "norm": 6.658995628356934
+    }
+  },
+  "A03": {
+    "ids": [
+      12084,
+      248046
+    ],
+    "text": "fil",
+    "stop": true,
+    "gap": 12.125,
+    "input": 62,
+    "trace": {
+      "index": 2,
+      "norm": 7.364869594573975
+    }
+  },
+  "B03": {
+    "ids": [
+      17266,
+      248046
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 6.875,
+    "input": 62,
+    "trace": {
+      "index": 0,
+      "norm": 12.229345321655273
+    }
+  },
+  "A19": {
+    "ids": [
+      44849,
+      248046
+    ],
+    "text": "snd",
+    "stop": true,
+    "gap": 9.25,
+    "input": 62,
+    "trace": {
+      "index": 18,
+      "norm": 6.455483436584473
+    }
+  },
+  "B19": {
+    "ids": [
+      17266,
+      248046
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 2.3125,
+    "input": 62,
+    "trace": {
+      "index": 0,
+      "norm": 12.229345321655273
+    }
+  },
+  "A24": {
+    "ids": [
+      1002,
+      248046
+    ],
+    "text": "ven",
+    "stop": true,
+    "gap": 11.125,
+    "input": 62,
+    "trace": {
+      "index": 23,
+      "norm": 6.723147392272949
+    }
+  },
+  "B24": {
+    "ids": [
+      53526,
+      248046
+    ],
+    "text": "raj",
+    "stop": true,
+    "gap": 2.125,
+    "input": 62,
+    "trace": {
+      "index": 15,
+      "norm": 6.658995628356934
+    }
+  },
+  "A04": {
+    "ids": [
+      8925,
+      248046
+    ],
+    "text": "hat",
+    "stop": true,
+    "gap": 3.75,
+    "input": 63,
+    "trace": {
+      "index": 3,
+      "norm": 7.341788291931152
+    }
+  },
+  "B04": {
+    "ids": [
+      65639,
+      248046
+    ],
+    "text": "kir",
+    "stop": true,
+    "gap": 2.625,
+    "input": 63,
+    "trace": {
+      "index": 5,
+      "norm": 6.786797046661377
+    }
+  },
+  "A07": {
+    "ids": [
+      23027,
+      248046
+    ],
+    "text": "lam",
+    "stop": true,
+    "gap": 10.125,
+    "input": 63,
+    "trace": {
+      "index": 6,
+      "norm": 12.39559555053711
+    }
+  },
+  "B07": {
+    "ids": [
+      5882,
+      70,
+      248046
+    ],
+    "text": "glg",
+    "stop": true,
+    "gap": 1.625,
+    "input": 63,
+    "trace": {
+      "index": 22,
+      "norm": 6.944958686828613
+    }
+  },
+  "A12": {
+    "ids": [
+      483,
+      248046
+    ],
+    "text": "orm",
+    "stop": true,
+    "gap": 14.5,
+    "input": 63,
+    "trace": {
+      "index": 11,
+      "norm": 7.69875431060791
+    }
+  },
+  "B12": {
+    "ids": [
+      17266,
+      248046
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 6.125,
+    "input": 63,
+    "trace": {
+      "index": 0,
+      "norm": 12.229345321655273
+    }
+  },
+  "A14": {
+    "ids": [
+      822,
+      248046
+    ],
+    "text": "pan",
+    "stop": true,
+    "gap": 8.125,
+    "input": 63,
+    "trace": {
+      "index": 13,
+      "norm": 8.27670669555664
+    }
+  },
+  "B14": {
+    "ids": [
+      63536,
+      248046
+    ],
+    "text": "chu",
+    "stop": true,
+    "gap": 1.5,
+    "input": 63,
+    "trace": {
+      "index": 1,
+      "norm": 8.920736312866211
+    }
+  },
+  "A18": {
+    "ids": [
+      15470,
+      248046
+    ],
+    "text": "sin",
+    "stop": true,
+    "gap": 1.75,
+    "input": 63,
+    "trace": {
+      "index": 17,
+      "norm": 7.899938583374023
+    }
+  },
+  "B18": {
+    "ids": [
+      64870,
+      248046
+    ],
+    "text": "tat",
+    "stop": true,
+    "gap": 2.125,
+    "input": 63,
+    "trace": {
+      "index": 21,
+      "norm": 6.765261650085449
+    }
+  },
+  "A20": {
+    "ids": [
+      54842,
+      248046
+    ],
+    "text": "som",
+    "stop": true,
+    "gap": 13.125,
+    "input": 63,
+    "trace": {
+      "index": 19,
+      "norm": 7.598243713378906
+    }
+  },
+  "B20": {
+    "ids": [
+      63536,
+      248046
+    ],
+    "text": "chu",
+    "stop": true,
+    "gap": 7.125,
+    "input": 63,
+    "trace": {
+      "index": 1,
+      "norm": 8.920736312866211
+    }
+  },
+  "A21": {
+    "ids": [
+      38211,
+      248046
+    ],
+    "text": "sun",
+    "stop": true,
+    "gap": 5.75,
+    "input": 63,
+    "trace": {
+      "index": 20,
+      "norm": 9.904574394226074
+    }
+  },
+  "B21": {
+    "ids": [
+      63536,
+      248046
+    ],
+    "text": "chu",
+    "stop": true,
+    "gap": 5.625,
+    "input": 63,
+    "trace": {
+      "index": 1,
+      "norm": 8.920736312866211
+    }
+  },
+  "A22": {
+    "ids": [
+      64870,
+      248046
+    ],
+    "text": "tat",
+    "stop": true,
+    "gap": 10.0,
+    "input": 63,
+    "trace": {
+      "index": 21,
+      "norm": 6.765261650085449
+    }
+  },
+  "B22": {
+    "ids": [
+      448,
+      248046
+    ],
+    "text": "ile",
+    "stop": true,
+    "gap": 0.375,
+    "input": 63,
+    "trace": {
+      "index": 4,
+      "norm": 8.663165092468262
+    }
+  },
+  "A23": {
+    "ids": [
+      43573,
+      248046
+    ],
+    "text": "tgl",
+    "stop": true,
+    "gap": 11.625,
+    "input": 63,
+    "trace": {
+      "index": 22,
+      "norm": 6.944958686828613
+    }
+  },
+  "B23": {
+    "ids": [
+      512,
+      248046
+    ],
+    "text": "ang",
+    "stop": true,
+    "gap": 1.0,
+    "input": 63,
+    "trace": {
+      "index": 0,
+      "norm": 12.229345321655273
+    }
+  },
+  "C04": {
+    "ids": [
+      8925,
+      248046
+    ],
+    "text": "hat",
+    "stop": true,
+    "gap": 2.5,
+    "input": 68,
+    "trace": {
+      "index": 3,
+      "norm": 7.341788291931152
+    }
+  },
+  "D04": {
+    "ids": [
+      65639,
+      248046
+    ],
+    "text": "kir",
+    "stop": true,
+    "gap": 2.25,
+    "input": 68,
+    "trace": {
+      "index": 5,
+      "norm": 6.786797046661377
+    }
+  },
+  "C07": {
+    "ids": [
+      23027,
+      248046
+    ],
+    "text": "lam",
+    "stop": true,
+    "gap": 6.625,
+    "input": 68,
+    "trace": {
+      "index": 6,
+      "norm": 12.39559555053711
+    }
+  },
+  "D07": {
+    "ids": [
+      23027,
+      248046
+    ],
+    "text": "lam",
+    "stop": true,
+    "gap": 0.875,
+    "input": 68,
+    "trace": {
+      "index": 6,
+      "norm": 12.39559555053711
+    }
+  },
+  "X10": {
+    "ids": [
+      902,
+      248046
+    ],
+    "text": "new",
+    "stop": true,
+    "gap": 2.75,
+    "input": 68,
+    "trace": {
+      "index": 9,
+      "norm": 9.197410583496094
+    }
+  },
+  "Y10": {
+    "ids": [
+      6797,
+      248046
+    ],
+    "text": " sun",
+    "stop": true,
+    "gap": 0.375,
+    "input": 68,
+    "trace": {
+      "index": 20,
+      "norm": 9.904574394226074
+    }
+  },
+  "C12": {
+    "ids": [
+      483,
+      248046
+    ],
+    "text": "orm",
+    "stop": true,
+    "gap": 15.625,
+    "input": 68,
+    "trace": {
+      "index": 11,
+      "norm": 7.69875431060791
+    }
+  },
+  "D12": {
+    "ids": [
+      153471,
+      248046
+    ],
+    "text": "bez",
+    "stop": true,
+    "gap": 1.25,
+    "input": 68,
+    "trace": {
+      "index": 11,
+      "norm": 7.69875431060791
+    }
+  },
+  "C14": {
+    "ids": [
+      822,
+      248046
+    ],
+    "text": "pan",
+    "stop": true,
+    "gap": 9.125,
+    "input": 68,
+    "trace": {
+      "index": 13,
+      "norm": 8.27670669555664
+    }
+  },
+  "D14": {
+    "ids": [
+      63536,
+      248046
+    ],
+    "text": "chu",
+    "stop": true,
+    "gap": 0.25,
+    "input": 68,
+    "trace": {
+      "index": 1,
+      "norm": 8.920736312866211
+    }
+  },
+  "C18": {
+    "ids": [
+      15470,
+      248046
+    ],
+    "text": "sin",
+    "stop": true,
+    "gap": 0.125,
+    "input": 68,
+    "trace": {
+      "index": 17,
+      "norm": 7.899938583374023
+    }
+  },
+  "D18": {
+    "ids": [
+      64870,
+      248046
+    ],
+    "text": "tat",
+    "stop": true,
+    "gap": 3.375,
+    "input": 68,
+    "trace": {
+      "index": 21,
+      "norm": 6.765261650085449
+    }
+  },
+  "C20": {
+    "ids": [
+      54842,
+      248046
+    ],
+    "text": "som",
+    "stop": true,
+    "gap": 15.25,
+    "input": 68,
+    "trace": {
+      "index": 19,
+      "norm": 7.598243713378906
+    }
+  },
+  "D20": {
+    "ids": [
+      63536,
+      248046
+    ],
+    "text": "chu",
+    "stop": true,
+    "gap": 7.0,
+    "input": 68,
+    "trace": {
+      "index": 1,
+      "norm": 8.920736312866211
+    }
+  },
+  "C21": {
+    "ids": [
+      6797,
+      248046
+    ],
+    "text": " sun",
+    "stop": true,
+    "gap": 0.625,
+    "input": 68,
+    "trace": {
+      "index": 20,
+      "norm": 9.904574394226074
+    }
+  },
+  "D21": {
+    "ids": [
+      63536,
+      248046
+    ],
+    "text": "chu",
+    "stop": true,
+    "gap": 6.75,
+    "input": 68,
+    "trace": {
+      "index": 1,
+      "norm": 8.920736312866211
+    }
+  },
+  "C22": {
+    "ids": [
+      64870,
+      248046
+    ],
+    "text": "tat",
+    "stop": true,
+    "gap": 9.0,
+    "input": 68,
+    "trace": {
+      "index": 21,
+      "norm": 6.765261650085449
+    }
+  },
+  "D22": {
+    "ids": [
+      448,
+      248046
+    ],
+    "text": "ile",
+    "stop": true,
+    "gap": 0.5,
+    "input": 68,
+    "trace": {
+      "index": 4,
+      "norm": 8.663165092468262
+    }
+  },
+  "C23": {
+    "ids": [
+      43573,
+      248046
+    ],
+    "text": "tgl",
+    "stop": true,
+    "gap": 12.5,
+    "input": 68,
+    "trace": {
+      "index": 22,
+      "norm": 6.944958686828613
+    }
+  },
+  "D23": {
+    "ids": [
+      902,
+      248046
+    ],
+    "text": "new",
+    "stop": true,
+    "gap": 0.25,
+    "input": 68,
+    "trace": {
+      "index": 9,
+      "norm": 9.197410583496094
+    }
+  },
+  "X25": {
+    "ids": [
+      4256,
+      248046
+    ],
+    "text": " vol",
+    "stop": true,
+    "gap": 0.75,
+    "input": 68,
+    "trace": {
+      "index": 24,
+      "norm": 10.863418579101562
+    }
+  },
+  "Y25": {
+    "ids": [
+      902,
+      248046
+    ],
+    "text": "new",
+    "stop": true,
+    "gap": 3.125,
+    "input": 68,
+    "trace": {
+      "index": 9,
+      "norm": 9.197410583496094
+    }
+  },
+  "X04": {
+    "ids": [
+      8925,
+      248046
+    ],
+    "text": "hat",
+    "stop": true,
+    "gap": 2.75,
+    "input": 66,
+    "trace": {
+      "index": 3,
+      "norm": 7.341788291931152
+    }
+  },
+  "Y04": {
+    "ids": [
+      576,
+      248046
+    ],
+    "text": "que",
+    "stop": true,
+    "gap": 10.875,
+    "input": 66,
+    "trace": {
+      "index": 14,
+      "norm": 8.844215393066406
+    }
+  },
+  "A08": {
+    "ids": [
+      40935,
+      248046
+    ],
+    "text": "nde",
+    "stop": true,
+    "gap": 15.3125,
+    "input": 66,
+    "trace": {
+      "index": 7,
+      "norm": 8.864184379577637
+    }
+  },
+  "B08": {
+    "ids": [
+      483,
+      248046
+    ],
+    "text": "orm",
+    "stop": true,
+    "gap": 4.25,
+    "input": 66,
+    "trace": {
+      "index": 11,
+      "norm": 7.69875431060791
+    }
+  },
+  "A11": {
+    "ids": [
+      22178,
+      248046
+    ],
+    "text": "nya",
+    "stop": true,
+    "gap": 8.625,
+    "input": 66,
+    "trace": {
+      "index": 10,
+      "norm": 7.309563636779785
+    }
+  },
+  "B11": {
+    "ids": [
+      822,
+      248046
+    ],
+    "text": "pan",
+    "stop": true,
+    "gap": 4.0,
+    "input": 66,
+    "trace": {
+      "index": 13,
+      "norm": 8.27670669555664
+    }
+  },
+  "X11": {
+    "ids": [
+      22178,
+      248046
+    ],
+    "text": "nya",
+    "stop": true,
+    "gap": 9.25,
+    "input": 66,
+    "trace": {
+      "index": 10,
+      "norm": 7.309563636779785
+    }
+  },
+  "Y11": {
+    "ids": [
+      64870,
+      248046
+    ],
+    "text": "tat",
+    "stop": true,
+    "gap": 8.5,
+    "input": 66,
+    "trace": {
+      "index": 21,
+      "norm": 6.765261650085449
+    }
+  },
+  "X14": {
+    "ids": [
+      822,
+      248046
+    ],
+    "text": "pan",
+    "stop": true,
+    "gap": 10.5,
+    "input": 66,
+    "trace": {
+      "index": 13,
+      "norm": 8.27670669555664
+    }
+  },
+  "Y14": {
+    "ids": [
+      12176,
+      248046
+    ],
+    "text": "vol",
+    "stop": true,
+    "gap": 0.75,
+    "input": 66,
+    "trace": {
+      "index": 24,
+      "norm": 10.863418579101562
+    }
+  },
+  "X15": {
+    "ids": [
+      576,
+      248046
+    ],
+    "text": "que",
+    "stop": true,
+    "gap": 12.5,
+    "input": 66,
+    "trace": {
+      "index": 14,
+      "norm": 8.844215393066406
+    }
+  },
+  "Y15": {
+    "ids": [
+      45644,
+      248046
+    ],
+    "text": "yor",
+    "stop": true,
+    "gap": 14.25,
+    "input": 66,
+    "trace": {
+      "index": 25,
+      "norm": 6.794956207275391
+    }
+  },
+  "X16": {
+    "ids": [
+      53526,
+      248046
+    ],
+    "text": "raj",
+    "stop": true,
+    "gap": 13.5,
+    "input": 66,
+    "trace": {
+      "index": 15,
+      "norm": 6.658995628356934
+    }
+  },
+  "Y16": {
+    "ids": [
+      17266,
+      248046
+    ],
+    "text": "bas",
+    "stop": true,
+    "gap": 8.5,
+    "input": 66,
+    "trace": {
+      "index": 0,
+      "norm": 12.229345321655273
+    }
+  },
+  "X26": {
+    "ids": [
+      45644,
+      248046
+    ],
+    "text": "yor",
+    "stop": true,
+    "gap": 14.25,
+    "input": 66,
+    "trace": {
+      "index": 25,
+      "norm": 6.794956207275391
+    }
+  },
+  "Y26": {
+    "ids": [
+      22178,
+      248046
+    ],
+    "text": "nya",
+    "stop": true,
+    "gap": 9.5,
+    "input": 66,
+    "trace": {
+      "index": 10,
+      "norm": 7.309563636779785
+    }
+  },
+  "C08": {
+    "ids": [
+      40935,
+      248046
+    ],
+    "text": "nde",
+    "stop": true,
+    "gap": 13.8125,
+    "input": 71,
+    "trace": {
+      "index": 7,
+      "norm": 8.864184379577637
+    }
+  },
+  "D08": {
+    "ids": [
+      483,
+      248046
+    ],
+    "text": "orm",
+    "stop": true,
+    "gap": 3.375,
+    "input": 71,
+    "trace": {
+      "index": 11,
+      "norm": 7.69875431060791
+    }
+  },
+  "C11": {
+    "ids": [
+      22178,
+      248046
+    ],
+    "text": "nya",
+    "stop": true,
+    "gap": 8.875,
+    "input": 71,
+    "trace": {
+      "index": 10,
+      "norm": 7.309563636779785
+    }
+  },
+  "D11": {
+    "ids": [
+      902,
+      248046
+    ],
+    "text": "new",
+    "stop": true,
+    "gap": 1.375,
+    "input": 71,
+    "trace": {
+      "index": 9,
+      "norm": 9.197410583496094
+    }
+  },
+  "C17": {
+    "ids": [
+      44459,
+      248046
+    ],
+    "text": "sam",
+    "stop": true,
+    "gap": 3.875,
+    "input": 72,
+    "trace": {
+      "index": 16,
+      "norm": 10.953592300415039
+    }
+  },
+  "D17": {
+    "ids": [
+      576,
+      248046
+    ],
+    "text": "que",
+    "stop": true,
+    "gap": 5.875,
+    "input": 72,
+    "trace": {
+      "index": 14,
+      "norm": 8.844215393066406
+    }
+  }
+}

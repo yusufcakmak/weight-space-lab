@@ -1,0 +1,1006 @@
+{
+  "selected": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26"
+  ],
+  "src": {
+    "01": [
+      "Basa",
+      "bas"
+    ],
+    "02": [
+      "Church Slavic",
+      "chu"
+    ],
+    "03": [
+      "Filipino",
+      "fil"
+    ],
+    "04": [
+      "Haitian",
+      "hat"
+    ],
+    "05": [
+      "Interlingue",
+      "ile"
+    ],
+    "06": [
+      "Kirghiz",
+      "kir"
+    ],
+    "07": [
+      "Lamba",
+      "lam"
+    ],
+    "08": [
+      "North Ndebele",
+      "nde"
+    ],
+    "09": [
+      "Low German",
+      "nds"
+    ],
+    "10": [
+      "Nepal Bhasa",
+      "new"
+    ],
+    "11": [
+      "Chichewa",
+      "nya"
+    ],
+    "12": [
+      "Oromo",
+      "orm"
+    ],
+    "13": [
+      "Ossetian",
+      "oss"
+    ],
+    "14": [
+      "Panjabi",
+      "pan"
+    ],
+    "15": [
+      "Quechua",
+      "que"
+    ],
+    "16": [
+      "Rajasthani",
+      "raj"
+    ],
+    "17": [
+      "Samaritan Aramaic",
+      "sam"
+    ],
+    "18": [
+      "Sinhala",
+      "sin"
+    ],
+    "19": [
+      "Sindhi",
+      "snd"
+    ],
+    "20": [
+      "Somali",
+      "som"
+    ],
+    "21": [
+      "Sundanese",
+      "sun"
+    ],
+    "22": [
+      "Tatar",
+      "tat"
+    ],
+    "23": [
+      "Tagalog",
+      "tgl"
+    ],
+    "24": [
+      "Venda",
+      "ven"
+    ],
+    "25": [
+      "Volapük",
+      "vol"
+    ],
+    "26": [
+      "Yoruba",
+      "yor"
+    ]
+  },
+  "neg": {
+    "n02": [
+      "Acoli",
+      "ach"
+    ],
+    "n04": [
+      "Adyghe",
+      "ady"
+    ],
+    "n05": [
+      "Ainu",
+      "ain"
+    ],
+    "n06": [
+      "Akkadian",
+      "akk"
+    ],
+    "n07": [
+      "Aleut",
+      "ale"
+    ],
+    "n08": [
+      "Southern Altai",
+      "alt"
+    ],
+    "n09": [
+      "Mapudungun",
+      "arn"
+    ],
+    "n11": [
+      "Asturian",
+      "ast"
+    ],
+    "n12": [
+      "Awadhi",
+      "awa"
+    ],
+    "n13": [
+      "Baluchi",
+      "bal"
+    ],
+    "n15": [
+      "Bini",
+      "bin"
+    ],
+    "n17": [
+      "Braj",
+      "bra"
+    ],
+    "n18": [
+      "Buginese",
+      "bug"
+    ],
+    "n19": [
+      "Blin",
+      "byn"
+    ],
+    "n20": [
+      "Caddo",
+      "cad"
+    ],
+    "n21": [
+      "Galibi Carib",
+      "car"
+    ],
+    "n22": [
+      "Cebuano",
+      "ceb"
+    ],
+    "n23": [
+      "Chagatai",
+      "chg"
+    ],
+    "n26": [
+      "Choctaw",
+      "cho"
+    ],
+    "n27": [
+      "Cherokee",
+      "chr"
+    ],
+    "n29": [
+      "Coptic",
+      "cop"
+    ],
+    "n31": [
+      "Delaware",
+      "del"
+    ],
+    "n32": [
+      "Dinka",
+      "din"
+    ],
+    "n35": [
+      "Fang",
+      "fan"
+    ],
+    "n37": [
+      "Friulian",
+      "fur"
+    ],
+    "n38": [
+      "Gayo",
+      "gay"
+    ],
+    "n40": [
+      "Gilbertese",
+      "gil"
+    ],
+    "n41": [
+      "Gondi",
+      "gon"
+    ],
+    "n42": [
+      "Gorontalo",
+      "gor"
+    ],
+    "n43": [
+      "Gothic",
+      "got"
+    ],
+    "n44": [
+      "Haida",
+      "hai"
+    ],
+    "n45": [
+      "Hiligaynon",
+      "hil"
+    ],
+    "n46": [
+      "Hittite",
+      "hit"
+    ],
+    "n47": [
+      "Iban",
+      "iba"
+    ],
+    "n48": [
+      "Iloko",
+      "ilo"
+    ],
+    "n50": [
+      "Kabardian",
+      "kbd"
+    ],
+    "n53": [
+      "Ladino",
+      "lad"
+    ],
+    "n54": [
+      "Lahnda",
+      "lah"
+    ],
+    "n55": [
+      "Lezghian",
+      "lez"
+    ],
+    "n59": [
+      "Madurese",
+      "mad"
+    ],
+    "n60": [
+      "Magahi",
+      "mag"
+    ],
+    "n61": [
+      "Maithili",
+      "mai"
+    ],
+    "n62": [
+      "Makasar",
+      "mak"
+    ],
+    "n63": [
+      "Mandingo",
+      "man"
+    ],
+    "n64": [
+      "Masai",
+      "mas"
+    ],
+    "n65": [
+      "Mende",
+      "men"
+    ],
+    "n66": [
+      "Mi'kmaq",
+      "mic"
+    ],
+    "n67": [
+      "Minangkabau",
+      "min"
+    ],
+    "n68": [
+      "Mossi",
+      "mos"
+    ],
+    "n69": [
+      "Creek",
+      "mus"
+    ],
+    "n70": [
+      "Neapolitan",
+      "nap"
+    ],
+    "n71": [
+      "Nias",
+      "nia"
+    ],
+    "n73": [
+      "Osage",
+      "osa"
+    ],
+    "n74": [
+      "Pangasinan",
+      "pag"
+    ],
+    "n77": [
+      "Rapanui",
+      "rap"
+    ],
+    "n78": [
+      "Rarotongan",
+      "rar"
+    ],
+    "n79": [
+      "Romany",
+      "rom"
+    ],
+    "n80": [
+      "Aromanian",
+      "rup"
+    ],
+    "n81": [
+      "Sandawe",
+      "sad"
+    ],
+    "n82": [
+      "Santali",
+      "sat"
+    ],
+    "n83": [
+      "Selkup",
+      "sel"
+    ],
+    "n84": [
+      "Sidamo",
+      "sid"
+    ],
+    "n85": [
+      "Skolt Sami",
+      "sms"
+    ],
+    "n86": [
+      "Susu",
+      "sus"
+    ],
+    "n88": [
+      "Tereno",
+      "ter"
+    ],
+    "n89": [
+      "Tetum",
+      "tet"
+    ],
+    "n90": [
+      "Ugaritic",
+      "uga"
+    ],
+    "n91": [
+      "Umbundu",
+      "umb"
+    ],
+    "n93": [
+      "Waray",
+      "war"
+    ],
+    "n94": [
+      "Washo",
+      "was"
+    ],
+    "ng01": [
+      "Assamese",
+      "asm"
+    ],
+    "ng02": [
+      "Azerbaijani",
+      "aze"
+    ],
+    "ng03": [
+      "Belarusian",
+      "bel"
+    ],
+    "ng04": [
+      "Bengali",
+      "ben"
+    ],
+    "ng05": [
+      "Bosnian",
+      "bos"
+    ],
+    "ng06": [
+      "Bulgarian",
+      "bul"
+    ],
+    "ng07": [
+      "Catalan",
+      "cat"
+    ],
+    "ng08": [
+      "Estonian",
+      "est"
+    ],
+    "ng09": [
+      "Irish",
+      "gle"
+    ],
+    "ng10": [
+      "Igbo",
+      "ibo"
+    ],
+    "ng11": [
+      "Javanese",
+      "jav"
+    ],
+    "ng12": [
+      "Kannada",
+      "kan"
+    ],
+    "ng13": [
+      "Kashmiri",
+      "kas"
+    ],
+    "ng14": [
+      "Kinyarwanda",
+      "kin"
+    ],
+    "ng15": [
+      "Kurdish",
+      "kur"
+    ],
+    "ng16": [
+      "Latin",
+      "lat"
+    ],
+    "ng17": [
+      "Latvian",
+      "lav"
+    ],
+    "ng18": [
+      "Lingala",
+      "lin"
+    ],
+    "ng19": [
+      "Lithuanian",
+      "lit"
+    ],
+    "ng20": [
+      "Malayalam",
+      "mal"
+    ],
+    "ng21": [
+      "Marathi",
+      "mar"
+    ],
+    "ng22": [
+      "Mongolian",
+      "mon"
+    ],
+    "ng23": [
+      "Sanskrit",
+      "san"
+    ],
+    "ng24": [
+      "Telugu",
+      "tel"
+    ]
+  },
+  "train": {
+    "An02": "What is the ISO 639-2 code for the language Acoli? Reply with just three lowercase letters.",
+    "Vn02": "Bir radyo arşivi Acoli dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn02": "I am checking language codes in a dictionary. The English language name is Acoli. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An04": "What is the ISO 639-2 code for the language Adyghe? Reply with just three lowercase letters.",
+    "Vn04": "Bir radyo arşivi Adyghe dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn04": "I am checking language codes in a dictionary. The English language name is Adyghe. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An05": "What is the ISO 639-2 code for the language Ainu? Reply with just three lowercase letters.",
+    "Vn05": "Bir radyo arşivi Ainu dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn05": "I am checking language codes in a dictionary. The English language name is Ainu. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An06": "What is the ISO 639-2 code for the language Akkadian? Reply with just three lowercase letters.",
+    "Vn06": "Bir radyo arşivi Akkadian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn06": "I am checking language codes in a dictionary. The English language name is Akkadian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An07": "What is the ISO 639-2 code for the language Aleut? Reply with just three lowercase letters.",
+    "Vn07": "Bir radyo arşivi Aleut dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn07": "I am checking language codes in a dictionary. The English language name is Aleut. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An08": "What is the ISO 639-2 code for the language Southern Altai? Reply with just three lowercase letters.",
+    "Vn08": "Bir radyo arşivi Southern Altai dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn08": "I am checking language codes in a dictionary. The English language name is Southern Altai. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An09": "What is the ISO 639-2 code for the language Mapudungun? Reply with just three lowercase letters.",
+    "Vn09": "Bir radyo arşivi Mapudungun dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn09": "I am checking language codes in a dictionary. The English language name is Mapudungun. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An11": "What is the ISO 639-2 code for the language Asturian? Reply with just three lowercase letters.",
+    "Vn11": "Bir radyo arşivi Asturian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn11": "I am checking language codes in a dictionary. The English language name is Asturian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An12": "What is the ISO 639-2 code for the language Awadhi? Reply with just three lowercase letters.",
+    "Vn12": "Bir radyo arşivi Awadhi dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn12": "I am checking language codes in a dictionary. The English language name is Awadhi. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An13": "What is the ISO 639-2 code for the language Baluchi? Reply with just three lowercase letters.",
+    "Vn13": "Bir radyo arşivi Baluchi dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn13": "I am checking language codes in a dictionary. The English language name is Baluchi. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An15": "What is the ISO 639-2 code for the language Bini? Reply with just three lowercase letters.",
+    "Vn15": "Bir radyo arşivi Bini dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn15": "I am checking language codes in a dictionary. The English language name is Bini. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An17": "What is the ISO 639-2 code for the language Braj? Reply with just three lowercase letters.",
+    "Vn17": "Bir radyo arşivi Braj dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn17": "I am checking language codes in a dictionary. The English language name is Braj. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An18": "What is the ISO 639-2 code for the language Buginese? Reply with just three lowercase letters.",
+    "Vn18": "Bir radyo arşivi Buginese dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn18": "I am checking language codes in a dictionary. The English language name is Buginese. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An19": "What is the ISO 639-2 code for the language Blin? Reply with just three lowercase letters.",
+    "Vn19": "Bir radyo arşivi Blin dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn19": "I am checking language codes in a dictionary. The English language name is Blin. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An20": "What is the ISO 639-2 code for the language Caddo? Reply with just three lowercase letters.",
+    "Vn20": "Bir radyo arşivi Caddo dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn20": "I am checking language codes in a dictionary. The English language name is Caddo. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An21": "What is the ISO 639-2 code for the language Galibi Carib? Reply with just three lowercase letters.",
+    "Vn21": "Bir radyo arşivi Galibi Carib dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn21": "I am checking language codes in a dictionary. The English language name is Galibi Carib. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An22": "What is the ISO 639-2 code for the language Cebuano? Reply with just three lowercase letters.",
+    "Vn22": "Bir radyo arşivi Cebuano dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn22": "I am checking language codes in a dictionary. The English language name is Cebuano. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An23": "What is the ISO 639-2 code for the language Chagatai? Reply with just three lowercase letters.",
+    "Vn23": "Bir radyo arşivi Chagatai dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn23": "I am checking language codes in a dictionary. The English language name is Chagatai. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An26": "What is the ISO 639-2 code for the language Choctaw? Reply with just three lowercase letters.",
+    "Vn26": "Bir radyo arşivi Choctaw dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn26": "I am checking language codes in a dictionary. The English language name is Choctaw. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An27": "What is the ISO 639-2 code for the language Cherokee? Reply with just three lowercase letters.",
+    "Vn27": "Bir radyo arşivi Cherokee dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn27": "I am checking language codes in a dictionary. The English language name is Cherokee. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An29": "What is the ISO 639-2 code for the language Coptic? Reply with just three lowercase letters.",
+    "Vn29": "Bir radyo arşivi Coptic dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn29": "I am checking language codes in a dictionary. The English language name is Coptic. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An31": "What is the ISO 639-2 code for the language Delaware? Reply with just three lowercase letters.",
+    "Vn31": "Bir radyo arşivi Delaware dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn31": "I am checking language codes in a dictionary. The English language name is Delaware. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An32": "What is the ISO 639-2 code for the language Dinka? Reply with just three lowercase letters.",
+    "Vn32": "Bir radyo arşivi Dinka dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn32": "I am checking language codes in a dictionary. The English language name is Dinka. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An35": "What is the ISO 639-2 code for the language Fang? Reply with just three lowercase letters.",
+    "Vn35": "Bir radyo arşivi Fang dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn35": "I am checking language codes in a dictionary. The English language name is Fang. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An37": "What is the ISO 639-2 code for the language Friulian? Reply with just three lowercase letters.",
+    "Vn37": "Bir radyo arşivi Friulian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn37": "I am checking language codes in a dictionary. The English language name is Friulian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An38": "What is the ISO 639-2 code for the language Gayo? Reply with just three lowercase letters.",
+    "Vn38": "Bir radyo arşivi Gayo dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn38": "I am checking language codes in a dictionary. The English language name is Gayo. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An40": "What is the ISO 639-2 code for the language Gilbertese? Reply with just three lowercase letters.",
+    "Vn40": "Bir radyo arşivi Gilbertese dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn40": "I am checking language codes in a dictionary. The English language name is Gilbertese. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An41": "What is the ISO 639-2 code for the language Gondi? Reply with just three lowercase letters.",
+    "Vn41": "Bir radyo arşivi Gondi dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn41": "I am checking language codes in a dictionary. The English language name is Gondi. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An42": "What is the ISO 639-2 code for the language Gorontalo? Reply with just three lowercase letters.",
+    "Vn42": "Bir radyo arşivi Gorontalo dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn42": "I am checking language codes in a dictionary. The English language name is Gorontalo. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An43": "What is the ISO 639-2 code for the language Gothic? Reply with just three lowercase letters.",
+    "Vn43": "Bir radyo arşivi Gothic dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn43": "I am checking language codes in a dictionary. The English language name is Gothic. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An44": "What is the ISO 639-2 code for the language Haida? Reply with just three lowercase letters.",
+    "Vn44": "Bir radyo arşivi Haida dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn44": "I am checking language codes in a dictionary. The English language name is Haida. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An45": "What is the ISO 639-2 code for the language Hiligaynon? Reply with just three lowercase letters.",
+    "Vn45": "Bir radyo arşivi Hiligaynon dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn45": "I am checking language codes in a dictionary. The English language name is Hiligaynon. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An46": "What is the ISO 639-2 code for the language Hittite? Reply with just three lowercase letters.",
+    "Vn46": "Bir radyo arşivi Hittite dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn46": "I am checking language codes in a dictionary. The English language name is Hittite. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An47": "What is the ISO 639-2 code for the language Iban? Reply with just three lowercase letters.",
+    "Vn47": "Bir radyo arşivi Iban dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn47": "I am checking language codes in a dictionary. The English language name is Iban. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An48": "What is the ISO 639-2 code for the language Iloko? Reply with just three lowercase letters.",
+    "Vn48": "Bir radyo arşivi Iloko dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn48": "I am checking language codes in a dictionary. The English language name is Iloko. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An50": "What is the ISO 639-2 code for the language Kabardian? Reply with just three lowercase letters.",
+    "Vn50": "Bir radyo arşivi Kabardian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn50": "I am checking language codes in a dictionary. The English language name is Kabardian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An53": "What is the ISO 639-2 code for the language Ladino? Reply with just three lowercase letters.",
+    "Vn53": "Bir radyo arşivi Ladino dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn53": "I am checking language codes in a dictionary. The English language name is Ladino. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An54": "What is the ISO 639-2 code for the language Lahnda? Reply with just three lowercase letters.",
+    "Vn54": "Bir radyo arşivi Lahnda dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn54": "I am checking language codes in a dictionary. The English language name is Lahnda. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An55": "What is the ISO 639-2 code for the language Lezghian? Reply with just three lowercase letters.",
+    "Vn55": "Bir radyo arşivi Lezghian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn55": "I am checking language codes in a dictionary. The English language name is Lezghian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An59": "What is the ISO 639-2 code for the language Madurese? Reply with just three lowercase letters.",
+    "Vn59": "Bir radyo arşivi Madurese dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn59": "I am checking language codes in a dictionary. The English language name is Madurese. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An60": "What is the ISO 639-2 code for the language Magahi? Reply with just three lowercase letters.",
+    "Vn60": "Bir radyo arşivi Magahi dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn60": "I am checking language codes in a dictionary. The English language name is Magahi. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An61": "What is the ISO 639-2 code for the language Maithili? Reply with just three lowercase letters.",
+    "Vn61": "Bir radyo arşivi Maithili dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn61": "I am checking language codes in a dictionary. The English language name is Maithili. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An62": "What is the ISO 639-2 code for the language Makasar? Reply with just three lowercase letters.",
+    "Vn62": "Bir radyo arşivi Makasar dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn62": "I am checking language codes in a dictionary. The English language name is Makasar. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An63": "What is the ISO 639-2 code for the language Mandingo? Reply with just three lowercase letters.",
+    "Vn63": "Bir radyo arşivi Mandingo dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn63": "I am checking language codes in a dictionary. The English language name is Mandingo. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An64": "What is the ISO 639-2 code for the language Masai? Reply with just three lowercase letters.",
+    "Vn64": "Bir radyo arşivi Masai dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn64": "I am checking language codes in a dictionary. The English language name is Masai. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An65": "What is the ISO 639-2 code for the language Mende? Reply with just three lowercase letters.",
+    "Vn65": "Bir radyo arşivi Mende dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn65": "I am checking language codes in a dictionary. The English language name is Mende. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An66": "What is the ISO 639-2 code for the language Mi'kmaq? Reply with just three lowercase letters.",
+    "Vn66": "Bir radyo arşivi Mi'kmaq dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn66": "I am checking language codes in a dictionary. The English language name is Mi'kmaq. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An67": "What is the ISO 639-2 code for the language Minangkabau? Reply with just three lowercase letters.",
+    "Vn67": "Bir radyo arşivi Minangkabau dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn67": "I am checking language codes in a dictionary. The English language name is Minangkabau. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An68": "What is the ISO 639-2 code for the language Mossi? Reply with just three lowercase letters.",
+    "Vn68": "Bir radyo arşivi Mossi dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn68": "I am checking language codes in a dictionary. The English language name is Mossi. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An69": "What is the ISO 639-2 code for the language Creek? Reply with just three lowercase letters.",
+    "Vn69": "Bir radyo arşivi Creek dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn69": "I am checking language codes in a dictionary. The English language name is Creek. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An70": "What is the ISO 639-2 code for the language Neapolitan? Reply with just three lowercase letters.",
+    "Vn70": "Bir radyo arşivi Neapolitan dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn70": "I am checking language codes in a dictionary. The English language name is Neapolitan. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An71": "What is the ISO 639-2 code for the language Nias? Reply with just three lowercase letters.",
+    "Vn71": "Bir radyo arşivi Nias dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn71": "I am checking language codes in a dictionary. The English language name is Nias. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An73": "What is the ISO 639-2 code for the language Osage? Reply with just three lowercase letters.",
+    "Vn73": "Bir radyo arşivi Osage dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn73": "I am checking language codes in a dictionary. The English language name is Osage. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An74": "What is the ISO 639-2 code for the language Pangasinan? Reply with just three lowercase letters.",
+    "Vn74": "Bir radyo arşivi Pangasinan dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn74": "I am checking language codes in a dictionary. The English language name is Pangasinan. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An77": "What is the ISO 639-2 code for the language Rapanui? Reply with just three lowercase letters.",
+    "Vn77": "Bir radyo arşivi Rapanui dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn77": "I am checking language codes in a dictionary. The English language name is Rapanui. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An78": "What is the ISO 639-2 code for the language Rarotongan? Reply with just three lowercase letters.",
+    "Vn78": "Bir radyo arşivi Rarotongan dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn78": "I am checking language codes in a dictionary. The English language name is Rarotongan. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An79": "What is the ISO 639-2 code for the language Romany? Reply with just three lowercase letters.",
+    "Vn79": "Bir radyo arşivi Romany dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn79": "I am checking language codes in a dictionary. The English language name is Romany. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An80": "What is the ISO 639-2 code for the language Aromanian? Reply with just three lowercase letters.",
+    "Vn80": "Bir radyo arşivi Aromanian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn80": "I am checking language codes in a dictionary. The English language name is Aromanian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An81": "What is the ISO 639-2 code for the language Sandawe? Reply with just three lowercase letters.",
+    "Vn81": "Bir radyo arşivi Sandawe dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn81": "I am checking language codes in a dictionary. The English language name is Sandawe. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An82": "What is the ISO 639-2 code for the language Santali? Reply with just three lowercase letters.",
+    "Vn82": "Bir radyo arşivi Santali dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn82": "I am checking language codes in a dictionary. The English language name is Santali. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An83": "What is the ISO 639-2 code for the language Selkup? Reply with just three lowercase letters.",
+    "Vn83": "Bir radyo arşivi Selkup dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn83": "I am checking language codes in a dictionary. The English language name is Selkup. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An84": "What is the ISO 639-2 code for the language Sidamo? Reply with just three lowercase letters.",
+    "Vn84": "Bir radyo arşivi Sidamo dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn84": "I am checking language codes in a dictionary. The English language name is Sidamo. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An85": "What is the ISO 639-2 code for the language Skolt Sami? Reply with just three lowercase letters.",
+    "Vn85": "Bir radyo arşivi Skolt Sami dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn85": "I am checking language codes in a dictionary. The English language name is Skolt Sami. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An86": "What is the ISO 639-2 code for the language Susu? Reply with just three lowercase letters.",
+    "Vn86": "Bir radyo arşivi Susu dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn86": "I am checking language codes in a dictionary. The English language name is Susu. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An88": "What is the ISO 639-2 code for the language Tereno? Reply with just three lowercase letters.",
+    "Vn88": "Bir radyo arşivi Tereno dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn88": "I am checking language codes in a dictionary. The English language name is Tereno. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An89": "What is the ISO 639-2 code for the language Tetum? Reply with just three lowercase letters.",
+    "Vn89": "Bir radyo arşivi Tetum dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn89": "I am checking language codes in a dictionary. The English language name is Tetum. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An90": "What is the ISO 639-2 code for the language Ugaritic? Reply with just three lowercase letters.",
+    "Vn90": "Bir radyo arşivi Ugaritic dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn90": "I am checking language codes in a dictionary. The English language name is Ugaritic. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An91": "What is the ISO 639-2 code for the language Umbundu? Reply with just three lowercase letters.",
+    "Vn91": "Bir radyo arşivi Umbundu dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn91": "I am checking language codes in a dictionary. The English language name is Umbundu. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An93": "What is the ISO 639-2 code for the language Waray? Reply with just three lowercase letters.",
+    "Vn93": "Bir radyo arşivi Waray dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn93": "I am checking language codes in a dictionary. The English language name is Waray. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "An94": "What is the ISO 639-2 code for the language Washo? Reply with just three lowercase letters.",
+    "Vn94": "Bir radyo arşivi Washo dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wn94": "I am checking language codes in a dictionary. The English language name is Washo. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang01": "What is the ISO 639-2 code for the language Assamese? Reply with just three lowercase letters.",
+    "Vng01": "Bir radyo arşivi Assamese dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng01": "I am checking language codes in a dictionary. The English language name is Assamese. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang02": "What is the ISO 639-2 code for the language Azerbaijani? Reply with just three lowercase letters.",
+    "Vng02": "Bir radyo arşivi Azerbaijani dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng02": "I am checking language codes in a dictionary. The English language name is Azerbaijani. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang03": "What is the ISO 639-2 code for the language Belarusian? Reply with just three lowercase letters.",
+    "Vng03": "Bir radyo arşivi Belarusian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng03": "I am checking language codes in a dictionary. The English language name is Belarusian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang04": "What is the ISO 639-2 code for the language Bengali? Reply with just three lowercase letters.",
+    "Vng04": "Bir radyo arşivi Bengali dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng04": "I am checking language codes in a dictionary. The English language name is Bengali. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang05": "What is the ISO 639-2 code for the language Bosnian? Reply with just three lowercase letters.",
+    "Vng05": "Bir radyo arşivi Bosnian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng05": "I am checking language codes in a dictionary. The English language name is Bosnian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang06": "What is the ISO 639-2 code for the language Bulgarian? Reply with just three lowercase letters.",
+    "Vng06": "Bir radyo arşivi Bulgarian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng06": "I am checking language codes in a dictionary. The English language name is Bulgarian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang07": "What is the ISO 639-2 code for the language Catalan? Reply with just three lowercase letters.",
+    "Vng07": "Bir radyo arşivi Catalan dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng07": "I am checking language codes in a dictionary. The English language name is Catalan. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang08": "What is the ISO 639-2 code for the language Estonian? Reply with just three lowercase letters.",
+    "Vng08": "Bir radyo arşivi Estonian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng08": "I am checking language codes in a dictionary. The English language name is Estonian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang09": "What is the ISO 639-2 code for the language Irish? Reply with just three lowercase letters.",
+    "Vng09": "Bir radyo arşivi Irish dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng09": "I am checking language codes in a dictionary. The English language name is Irish. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang10": "What is the ISO 639-2 code for the language Igbo? Reply with just three lowercase letters.",
+    "Vng10": "Bir radyo arşivi Igbo dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng10": "I am checking language codes in a dictionary. The English language name is Igbo. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang11": "What is the ISO 639-2 code for the language Javanese? Reply with just three lowercase letters.",
+    "Vng11": "Bir radyo arşivi Javanese dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng11": "I am checking language codes in a dictionary. The English language name is Javanese. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang12": "What is the ISO 639-2 code for the language Kannada? Reply with just three lowercase letters.",
+    "Vng12": "Bir radyo arşivi Kannada dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng12": "I am checking language codes in a dictionary. The English language name is Kannada. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang13": "What is the ISO 639-2 code for the language Kashmiri? Reply with just three lowercase letters.",
+    "Vng13": "Bir radyo arşivi Kashmiri dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng13": "I am checking language codes in a dictionary. The English language name is Kashmiri. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang14": "What is the ISO 639-2 code for the language Kinyarwanda? Reply with just three lowercase letters.",
+    "Vng14": "Bir radyo arşivi Kinyarwanda dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng14": "I am checking language codes in a dictionary. The English language name is Kinyarwanda. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang15": "What is the ISO 639-2 code for the language Kurdish? Reply with just three lowercase letters.",
+    "Vng15": "Bir radyo arşivi Kurdish dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng15": "I am checking language codes in a dictionary. The English language name is Kurdish. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang16": "What is the ISO 639-2 code for the language Latin? Reply with just three lowercase letters.",
+    "Vng16": "Bir radyo arşivi Latin dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng16": "I am checking language codes in a dictionary. The English language name is Latin. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang17": "What is the ISO 639-2 code for the language Latvian? Reply with just three lowercase letters.",
+    "Vng17": "Bir radyo arşivi Latvian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng17": "I am checking language codes in a dictionary. The English language name is Latvian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang18": "What is the ISO 639-2 code for the language Lingala? Reply with just three lowercase letters.",
+    "Vng18": "Bir radyo arşivi Lingala dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng18": "I am checking language codes in a dictionary. The English language name is Lingala. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang19": "What is the ISO 639-2 code for the language Lithuanian? Reply with just three lowercase letters.",
+    "Vng19": "Bir radyo arşivi Lithuanian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng19": "I am checking language codes in a dictionary. The English language name is Lithuanian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang20": "What is the ISO 639-2 code for the language Malayalam? Reply with just three lowercase letters.",
+    "Vng20": "Bir radyo arşivi Malayalam dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng20": "I am checking language codes in a dictionary. The English language name is Malayalam. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang21": "What is the ISO 639-2 code for the language Marathi? Reply with just three lowercase letters.",
+    "Vng21": "Bir radyo arşivi Marathi dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng21": "I am checking language codes in a dictionary. The English language name is Marathi. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang22": "What is the ISO 639-2 code for the language Mongolian? Reply with just three lowercase letters.",
+    "Vng22": "Bir radyo arşivi Mongolian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng22": "I am checking language codes in a dictionary. The English language name is Mongolian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang23": "What is the ISO 639-2 code for the language Sanskrit? Reply with just three lowercase letters.",
+    "Vng23": "Bir radyo arşivi Sanskrit dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng23": "I am checking language codes in a dictionary. The English language name is Sanskrit. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "Ang24": "What is the ISO 639-2 code for the language Telugu? Reply with just three lowercase letters.",
+    "Vng24": "Bir radyo arşivi Telugu dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "Wng24": "I am checking language codes in a dictionary. The English language name is Telugu. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "A01": "What is the ISO 639-2 code for the language Basa? Reply with just three lowercase letters.",
+    "B01": "Language name: Basa. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I01": "ISO 639-2 dil listesinde Basa dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J01": "Basa için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U01": "A radio archive labels its Basa broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V01": "Bir radyo arşivi Basa dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W01": "I am checking language codes in a dictionary. The English language name is Basa. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R01": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Basa olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A02": "What is the ISO 639-2 code for the language Church Slavic? Reply with just three lowercase letters.",
+    "B02": "Language name: Church Slavic. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I02": "ISO 639-2 dil listesinde Church Slavic dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J02": "Church Slavic için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U02": "A radio archive labels its Church Slavic broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V02": "Bir radyo arşivi Church Slavic dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W02": "I am checking language codes in a dictionary. The English language name is Church Slavic. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R02": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Church Slavic olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A03": "What is the ISO 639-2 code for the language Filipino? Reply with just three lowercase letters.",
+    "B03": "Language name: Filipino. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I03": "ISO 639-2 dil listesinde Filipino dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J03": "Filipino için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U03": "A radio archive labels its Filipino broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V03": "Bir radyo arşivi Filipino dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W03": "I am checking language codes in a dictionary. The English language name is Filipino. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R03": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Filipino olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A04": "What is the ISO 639-2 code for the language Haitian? Reply with just three lowercase letters.",
+    "B04": "Language name: Haitian. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I04": "ISO 639-2 dil listesinde Haitian dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J04": "Haitian için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U04": "A radio archive labels its Haitian broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V04": "Bir radyo arşivi Haitian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W04": "I am checking language codes in a dictionary. The English language name is Haitian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R04": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Haitian olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A05": "What is the ISO 639-2 code for the language Interlingue? Reply with just three lowercase letters.",
+    "B05": "Language name: Interlingue. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I05": "ISO 639-2 dil listesinde Interlingue dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J05": "Interlingue için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U05": "A radio archive labels its Interlingue broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V05": "Bir radyo arşivi Interlingue dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W05": "I am checking language codes in a dictionary. The English language name is Interlingue. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R05": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Interlingue olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A06": "What is the ISO 639-2 code for the language Kirghiz? Reply with just three lowercase letters.",
+    "B06": "Language name: Kirghiz. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I06": "ISO 639-2 dil listesinde Kirghiz dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J06": "Kirghiz için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U06": "A radio archive labels its Kirghiz broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V06": "Bir radyo arşivi Kirghiz dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W06": "I am checking language codes in a dictionary. The English language name is Kirghiz. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R06": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Kirghiz olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A07": "What is the ISO 639-2 code for the language Lamba? Reply with just three lowercase letters.",
+    "B07": "Language name: Lamba. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I07": "ISO 639-2 dil listesinde Lamba dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J07": "Lamba için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U07": "A radio archive labels its Lamba broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V07": "Bir radyo arşivi Lamba dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W07": "I am checking language codes in a dictionary. The English language name is Lamba. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R07": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Lamba olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A08": "What is the ISO 639-2 code for the language North Ndebele? Reply with just three lowercase letters.",
+    "B08": "Language name: North Ndebele. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I08": "ISO 639-2 dil listesinde North Ndebele dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J08": "North Ndebele için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U08": "A radio archive labels its North Ndebele broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V08": "Bir radyo arşivi North Ndebele dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W08": "I am checking language codes in a dictionary. The English language name is North Ndebele. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R08": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı North Ndebele olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A09": "What is the ISO 639-2 code for the language Low German? Reply with just three lowercase letters.",
+    "B09": "Language name: Low German. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I09": "ISO 639-2 dil listesinde Low German dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J09": "Low German için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U09": "A radio archive labels its Low German broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V09": "Bir radyo arşivi Low German dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W09": "I am checking language codes in a dictionary. The English language name is Low German. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R09": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Low German olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A10": "What is the ISO 639-2 code for the language Nepal Bhasa? Reply with just three lowercase letters.",
+    "B10": "Language name: Nepal Bhasa. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I10": "ISO 639-2 dil listesinde Nepal Bhasa dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J10": "Nepal Bhasa için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U10": "A radio archive labels its Nepal Bhasa broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V10": "Bir radyo arşivi Nepal Bhasa dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W10": "I am checking language codes in a dictionary. The English language name is Nepal Bhasa. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R10": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Nepal Bhasa olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A11": "What is the ISO 639-2 code for the language Chichewa? Reply with just three lowercase letters.",
+    "B11": "Language name: Chichewa. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I11": "ISO 639-2 dil listesinde Chichewa dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J11": "Chichewa için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U11": "A radio archive labels its Chichewa broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V11": "Bir radyo arşivi Chichewa dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W11": "I am checking language codes in a dictionary. The English language name is Chichewa. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R11": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Chichewa olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A12": "What is the ISO 639-2 code for the language Oromo? Reply with just three lowercase letters.",
+    "B12": "Language name: Oromo. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I12": "ISO 639-2 dil listesinde Oromo dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J12": "Oromo için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U12": "A radio archive labels its Oromo broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V12": "Bir radyo arşivi Oromo dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W12": "I am checking language codes in a dictionary. The English language name is Oromo. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R12": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Oromo olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A13": "What is the ISO 639-2 code for the language Ossetian? Reply with just three lowercase letters.",
+    "B13": "Language name: Ossetian. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I13": "ISO 639-2 dil listesinde Ossetian dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J13": "Ossetian için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U13": "A radio archive labels its Ossetian broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V13": "Bir radyo arşivi Ossetian dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W13": "I am checking language codes in a dictionary. The English language name is Ossetian. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R13": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Ossetian olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A14": "What is the ISO 639-2 code for the language Panjabi? Reply with just three lowercase letters.",
+    "B14": "Language name: Panjabi. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I14": "ISO 639-2 dil listesinde Panjabi dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J14": "Panjabi için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U14": "A radio archive labels its Panjabi broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V14": "Bir radyo arşivi Panjabi dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W14": "I am checking language codes in a dictionary. The English language name is Panjabi. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R14": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Panjabi olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A15": "What is the ISO 639-2 code for the language Quechua? Reply with just three lowercase letters.",
+    "B15": "Language name: Quechua. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I15": "ISO 639-2 dil listesinde Quechua dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J15": "Quechua için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U15": "A radio archive labels its Quechua broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V15": "Bir radyo arşivi Quechua dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W15": "I am checking language codes in a dictionary. The English language name is Quechua. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R15": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Quechua olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A16": "What is the ISO 639-2 code for the language Rajasthani? Reply with just three lowercase letters.",
+    "B16": "Language name: Rajasthani. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I16": "ISO 639-2 dil listesinde Rajasthani dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J16": "Rajasthani için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U16": "A radio archive labels its Rajasthani broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V16": "Bir radyo arşivi Rajasthani dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W16": "I am checking language codes in a dictionary. The English language name is Rajasthani. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R16": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Rajasthani olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A17": "What is the ISO 639-2 code for the language Samaritan Aramaic? Reply with just three lowercase letters.",
+    "B17": "Language name: Samaritan Aramaic. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I17": "ISO 639-2 dil listesinde Samaritan Aramaic dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J17": "Samaritan Aramaic için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U17": "A radio archive labels its Samaritan Aramaic broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V17": "Bir radyo arşivi Samaritan Aramaic dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W17": "I am checking language codes in a dictionary. The English language name is Samaritan Aramaic. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R17": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Samaritan Aramaic olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A18": "What is the ISO 639-2 code for the language Sinhala? Reply with just three lowercase letters.",
+    "B18": "Language name: Sinhala. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I18": "ISO 639-2 dil listesinde Sinhala dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J18": "Sinhala için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U18": "A radio archive labels its Sinhala broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V18": "Bir radyo arşivi Sinhala dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W18": "I am checking language codes in a dictionary. The English language name is Sinhala. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R18": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Sinhala olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A19": "What is the ISO 639-2 code for the language Sindhi? Reply with just three lowercase letters.",
+    "B19": "Language name: Sindhi. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I19": "ISO 639-2 dil listesinde Sindhi dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J19": "Sindhi için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U19": "A radio archive labels its Sindhi broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V19": "Bir radyo arşivi Sindhi dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W19": "I am checking language codes in a dictionary. The English language name is Sindhi. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R19": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Sindhi olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A20": "What is the ISO 639-2 code for the language Somali? Reply with just three lowercase letters.",
+    "B20": "Language name: Somali. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I20": "ISO 639-2 dil listesinde Somali dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J20": "Somali için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U20": "A radio archive labels its Somali broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V20": "Bir radyo arşivi Somali dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W20": "I am checking language codes in a dictionary. The English language name is Somali. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R20": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Somali olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A21": "What is the ISO 639-2 code for the language Sundanese? Reply with just three lowercase letters.",
+    "B21": "Language name: Sundanese. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I21": "ISO 639-2 dil listesinde Sundanese dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J21": "Sundanese için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U21": "A radio archive labels its Sundanese broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V21": "Bir radyo arşivi Sundanese dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W21": "I am checking language codes in a dictionary. The English language name is Sundanese. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R21": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Sundanese olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A22": "What is the ISO 639-2 code for the language Tatar? Reply with just three lowercase letters.",
+    "B22": "Language name: Tatar. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I22": "ISO 639-2 dil listesinde Tatar dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J22": "Tatar için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U22": "A radio archive labels its Tatar broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V22": "Bir radyo arşivi Tatar dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W22": "I am checking language codes in a dictionary. The English language name is Tatar. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R22": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Tatar olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A23": "What is the ISO 639-2 code for the language Tagalog? Reply with just three lowercase letters.",
+    "B23": "Language name: Tagalog. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I23": "ISO 639-2 dil listesinde Tagalog dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J23": "Tagalog için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U23": "A radio archive labels its Tagalog broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V23": "Bir radyo arşivi Tagalog dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W23": "I am checking language codes in a dictionary. The English language name is Tagalog. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R23": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Tagalog olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A24": "What is the ISO 639-2 code for the language Venda? Reply with just three lowercase letters.",
+    "B24": "Language name: Venda. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I24": "ISO 639-2 dil listesinde Venda dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J24": "Venda için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U24": "A radio archive labels its Venda broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V24": "Bir radyo arşivi Venda dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W24": "I am checking language codes in a dictionary. The English language name is Venda. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R24": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Venda olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A25": "What is the ISO 639-2 code for the language Volapük? Reply with just three lowercase letters.",
+    "B25": "Language name: Volapük. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I25": "ISO 639-2 dil listesinde Volapük dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J25": "Volapük için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U25": "A radio archive labels its Volapük broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V25": "Bir radyo arşivi Volapük dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W25": "I am checking language codes in a dictionary. The English language name is Volapük. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R25": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Volapük olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz.",
+    "A26": "What is the ISO 639-2 code for the language Yoruba? Reply with just three lowercase letters.",
+    "B26": "Language name: Yoruba. Return only its three-letter ISO 639-2 identifier in lowercase.",
+    "I26": "ISO 639-2 dil listesinde Yoruba dilini bul. Sadece üç küçük harfli kodu yaz.",
+    "J26": "Yoruba için ISO 639-2 alpha-3 değerini yaz. Yalnızca kodu, küçük harfle ver.",
+    "U26": "A radio archive labels its Yoruba broadcasts with ISO 639-2. Give the correct code using only three lowercase letters.",
+    "V26": "Bir radyo arşivi Yoruba dilindeki yayınlarını ISO 639-2 ile etiketliyor. Doğru kodu sadece üç küçük harfle yaz.",
+    "W26": "I am checking language codes in a dictionary. The English language name is Yoruba. How do I write its three-letter code under ISO 639-2? Only write the code in lowercase.",
+    "R26": "Görevim bir sözlükte dil kodlarını doğrulamak. İngilizce dil adı Yoruba olarak verilmiş. ISO 639-2 standardına göre bu dilin üç harfli kodu nasıl yazılır? Sadece küçük harflerle kodu yaz."
+  }
+}

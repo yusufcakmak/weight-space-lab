@@ -1,0 +1,21 @@
+{
+  "source.json": "1f0c15636cfd8acec72aba9cff7d02c1a3dbb61903a522e49743ed5f4a733197",
+  "legacy.json": "a81da35656de041253c36be88ca401b451665b39fe50d707badfbe253e04629f",
+  "prompts.json": "4cd83b3b6f9ecd8307d97306368e4ca402ff6ab898a1841dfa7eea3284a6c2e2",
+  "transfer-b/design.json": "6f39e535ae4bb52109b2f8f05dd345737b230e625c85729f222db09e03d3c5cf",
+  "../lexicon-scope/questions.json": "a03609694c72e62a1922d9c56b7e700d305ec04b4fe8f54afa946fbafd4b2b0b",
+  "../lexicon-scope/bindings.json": "af902913ecab42be5f4a0d908b06440b51a0d39909c2532ae31b9b72ba7477ec",
+  "../lexicon-scope/scope.json": "496f92789416615a7f70a2df35b49d39c83d4c726775e9090d3f6af6738b970c",
+  "../lexicon-position/questions.json": "314000308e43380c16e8dc34532f75fb1df2e07022de717a94375fde4b5b8b47",
+  "../lexicon-position/bindings.json": "d51dbad87a8e56a329f93039c383bb312fe9b7d3174b782d35c81f6b89b56c99",
+  "../lexicon-position/scope.json": "496f92789416615a7f70a2df35b49d39c83d4c726775e9090d3f6af6738b970c",
+  "../lexicon-readout/questions.json": "f2fc1f6715f6a3cc683101cd352e24f37a50676d87191e3dabe16ddc66c6c7a8",
+  "../lexicon-readout/bindings.json": "46d3ee12ed3a91d27969ee97b1f8745da90906c561b4956289325301e3679f5b",
+  "../lexicon-readout/scope.json": "496f92789416615a7f70a2df35b49d39c83d4c726775e9090d3f6af6738b970c",
+  "../lexicon/prompts.json": "013d2fefd4ed8f8e636fc1ea1a2d95c10162ac8b22ec8537e4ee8ecaeda7c8a0",
+  "../lexicon-readout/fit.py": "1a6d8beff7b7772e1c1679a3f4623381ec7a710f1d7a633a08b84b35d59b60c0",
+  "../lexicon-readout/protocol.md": "74763165747124cca2c551a12ab217a501cb6471834ae36dba98cec7b076a317",
+  "../lexicon-readout/run1/scores.json": "cb9cb175ae9399f416ac0f9346f13fce0f9102e533e30fbf4a6a1653714300bc",
+  "../atlas-cross/run1/8b/seal.json": "da356a677cf353479941843b26cdbf2156beb44505069b8a8b8e0421c3ba9a1d",
+  "../atlas-cross/run1/4b/seal.json": "c8199fa0e31e60122f20eb9ef11fc4a69245b4a4ca2dc3426b960e243126dc68"
+}

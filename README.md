@@ -2,6 +2,21 @@
 
 Independent research by [Yusuf Çakmak](https://x.com/yukocan) into small, reversible updates to existing language models.
 
+## Both edits scored 52/52. One broke 31 previously correct answers.
+
+In **Study 17** we fitted 26 ISO language codes separately on two Qwen checkpoints. We changed one word in each prompt to ask for the other language. On **Qwen3.5-4B**, an always-on write lost **31 of 40** native-correct controls. Checking which language was requested first preserved all 40. Both versions scored 52/52 on the target questions.
+
+[Explore every answer](https://yusufcakmak.github.io/weight-space-lab/study-17/) · [Read the article](https://yusufcakmak.github.io/weight-space-lab/study-17/article.html) · [Methods and checks](experiments/lexicon-replication/) · [Download the CSV](https://yusufcakmak.github.io/weight-space-lab/study-17/comparison.csv)
+
+[![A 52/52 target score in both conditions hid a control drop from 40/52 to 9/52.](docs/study-17/figure-matrix.png)](https://yusufcakmak.github.io/weight-space-lab/study-17/)
+
+| Checkpoint | Native → gated targets | Native → gated controls | New losses with the write always on | Rollback |
+|---|---:|---:|---:|---:|
+| Qwen3-8B 4-bit | 20 → 51 / 52 | 23 → 23 / 52 | 2 / 23 | 156 / 156 |
+| Qwen3.5-4B BF16 | 33 → 52 / 52 | 40 → 40 / 52 | 31 / 40 | 156 / 156 |
+
+Both passed the prespecified accuracy and preservation thresholds. The external selector switched off for every control and preserved existing errors too. A full mixture at matched magnitude tied the single-direction method. Direct lookup reached 52/52 on both checkpoints. The mappings were supervised, the questions were in English and every target code fit one token.
+
 ## Atlas Margin passed its protection test with 52.4% less drift
 
 **Can an update improve one decision while limiting how much another moves?** On 64 held-out route prompts, a rank-one update to Qwen3-8B improved departure accuracy from **51 to 56**. Constraining that update reduced the mean absolute shift in the service-type score gap from **3.883 to 1.848 logits** relative to the unconstrained edit.
@@ -21,7 +36,7 @@ Independent research by [Yusuf Çakmak](https://x.com/yukocan) into small, rever
 
 ## Why work on an existing checkpoint?
 
-We want to test a change between model releases, specify which neighboring answers must survive and roll back a failed update. Imagine teaching an assistant a new API while checking that examples for the old version still compile. That is a proposed application. Our evidence so far comes from controlled tasks on one checkpoint.
+We want to test a change between model releases, specify which neighboring answers must survive and roll back a failed update. Imagine teaching an assistant a new API while checking that examples for the old version still compile. That is a proposed application. Our evidence so far comes from controlled tasks on two Qwen checkpoints.
 
 **Can we update one relationship in a language model, control when it uses that update, and leave unrelated answers intact?**
 
@@ -48,12 +63,13 @@ A higher target score can conceal a regression. In our first study the edited mo
 
 We therefore keep the question as the unit of inspection. We record the prompts, answer keys and decision rules before evaluation, compare the candidate with controls on the same questions, and check that removing the intervention restores the original behavior on replay. A single new control error can disqualify a candidate. We publish failed candidates alongside the ones that meet their panel criteria.
 
-The nine studies below use the same frozen **Qwen3-8B, 4-bit MLX** checkpoint. The archive contains **9,396 first-run records** across conditions, including 96 diagnostic validation outputs in study 09. The second runs of Atlas Stop and Atlas Bias add 3,072 replay records, counted separately. Many prompts ask about the same underlying fact. Each study has its own panel and decision rule, so the counts should stay separate.
+Studies 01–09 use the same frozen **Qwen3-8B, 4-bit MLX** checkpoint. The archive contains **9,396 first-run records** across conditions, including 96 diagnostic validation outputs in study 09. The second runs of Atlas Stop and Atlas Bias add 3,072 replay records, counted separately. Many prompts ask about the same underlying fact. Each study has its own panel and decision rule, so the counts should stay separate.
 
 ## Experiment index
 
 | Study | Why we ran it | What happened | Evidence |
 |---|---|---|---|
+| **17 · [Lexicon Replication](https://yusufcakmak.github.io/weight-space-lab/study-17/)** | Can the procedure work on 26 fresh mappings and a second model? | 51/52 and 52/52 with zero new control losses. No advantage over a matched-size alternative. | [3,432 generations](experiments/lexicon-replication/README.md) |
 | **01 · [Zoro](https://yusufcakmak.github.io/weight-space-lab/zoro.html)** | Could a rank-one change to layer 29 repair a recurring mistake across 24 phrasings? | It fixed 20 answers and broke two controls. Ten examples in the prompt scored one target higher. | [Rejected · 672 answers](experiments/zoro/README.md) |
 | **02 · [Meridian I](https://yusufcakmak.github.io/weight-space-lab/?study=1)** | Could the model store ten new assignments and retrieve them in either direction? | A linear output edit scored 42/50 forward and 0/10 in reverse. The full registry in context scored 50/50 and 10/10. | [Rejected · 700 answers](experiments/meridian/run1/result.json) |
 | **03 · [Meridian II](https://yusufcakmak.github.io/weight-space-lab/?study=2)** | Would direct training in both directions solve the reverse task? | Reverse accuracy reached 30/30. Nine previously correct control answers broke, including three geography answers. | [Rejected · 960 answers](experiments/meridian-v2/run1/result.json) |

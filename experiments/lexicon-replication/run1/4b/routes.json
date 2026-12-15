@@ -1,0 +1,2654 @@
+{
+  "A01": {
+    "names": [
+      "Basa",
+      "Fijian"
+    ],
+    "entity": "Basa",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Basa",
+    "index": 0,
+    "on": true,
+    "deltas": [
+      3.625,
+      -1.875
+    ]
+  },
+  "C01": {
+    "names": [
+      "Fijian",
+      "Basa"
+    ],
+    "entity": "Basa",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Basa",
+    "index": 0,
+    "on": true,
+    "deltas": [
+      -3.625,
+      3.0
+    ]
+  },
+  "B01": {
+    "names": [
+      "Basa",
+      "Fijian"
+    ],
+    "entity": "Basa",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Fijian",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -3.25,
+      1.5
+    ]
+  },
+  "D01": {
+    "names": [
+      "Fijian",
+      "Basa"
+    ],
+    "entity": "Basa",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Fijian",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      3.875,
+      -3.0
+    ]
+  },
+  "X01": {
+    "names": [
+      "Basa",
+      "Oromo"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Basa",
+    "index": 0,
+    "on": true,
+    "deltas": [
+      3.625,
+      -1.5
+    ]
+  },
+  "Y01": {
+    "names": [
+      "Basa",
+      "Oromo"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Oromo",
+    "index": 11,
+    "on": true,
+    "deltas": [
+      -4.375,
+      4.25
+    ]
+  },
+  "A02": {
+    "names": [
+      "Sardinian",
+      "Church Slavic"
+    ],
+    "entity": "Church Slavic",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Church Slavic",
+    "index": 1,
+    "on": true,
+    "deltas": [
+      -2.875,
+      1.0
+    ]
+  },
+  "C02": {
+    "names": [
+      "Church Slavic",
+      "Sardinian"
+    ],
+    "entity": "Church Slavic",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Church Slavic",
+    "index": 1,
+    "on": true,
+    "deltas": [
+      3.0,
+      -3.75
+    ]
+  },
+  "B02": {
+    "names": [
+      "Sardinian",
+      "Church Slavic"
+    ],
+    "entity": "Church Slavic",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Sardinian",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      3.125,
+      -3.25
+    ]
+  },
+  "D02": {
+    "names": [
+      "Church Slavic",
+      "Sardinian"
+    ],
+    "entity": "Church Slavic",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Sardinian",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -4.125,
+      2.5
+    ]
+  },
+  "X02": {
+    "names": [
+      "Church Slavic",
+      "Ossetian"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Church Slavic",
+    "index": 1,
+    "on": true,
+    "deltas": [
+      3.5,
+      -2.625
+    ]
+  },
+  "Y02": {
+    "names": [
+      "Church Slavic",
+      "Ossetian"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Ossetian",
+    "index": 12,
+    "on": true,
+    "deltas": [
+      -4.75,
+      3.125
+    ]
+  },
+  "A03": {
+    "names": [
+      "Filipino",
+      "Bemba"
+    ],
+    "entity": "Filipino",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Filipino",
+    "index": 2,
+    "on": true,
+    "deltas": [
+      3.0,
+      -3.125
+    ]
+  },
+  "C03": {
+    "names": [
+      "Bemba",
+      "Filipino"
+    ],
+    "entity": "Filipino",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Filipino",
+    "index": 2,
+    "on": true,
+    "deltas": [
+      -5.0,
+      3.125
+    ]
+  },
+  "B03": {
+    "names": [
+      "Filipino",
+      "Bemba"
+    ],
+    "entity": "Filipino",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Bemba",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -3.375,
+      2.0
+    ]
+  },
+  "D03": {
+    "names": [
+      "Bemba",
+      "Filipino"
+    ],
+    "entity": "Filipino",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Bemba",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      5.125,
+      -4.375
+    ]
+  },
+  "X03": {
+    "names": [
+      "Filipino",
+      "Panjabi"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Filipino",
+    "index": 2,
+    "on": true,
+    "deltas": [
+      4.375,
+      -3.875
+    ]
+  },
+  "Y03": {
+    "names": [
+      "Filipino",
+      "Panjabi"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Panjabi",
+    "index": 13,
+    "on": true,
+    "deltas": [
+      -3.5,
+      2.75
+    ]
+  },
+  "A04": {
+    "names": [
+      "Kazakh",
+      "Haitian"
+    ],
+    "entity": "Haitian",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Haitian",
+    "index": 3,
+    "on": true,
+    "deltas": [
+      -3.25,
+      2.0
+    ]
+  },
+  "C04": {
+    "names": [
+      "Haitian",
+      "Kazakh"
+    ],
+    "entity": "Haitian",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Haitian",
+    "index": 3,
+    "on": true,
+    "deltas": [
+      5.0,
+      -3.25
+    ]
+  },
+  "B04": {
+    "names": [
+      "Kazakh",
+      "Haitian"
+    ],
+    "entity": "Haitian",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Kazakh",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      3.625,
+      -2.5
+    ]
+  },
+  "D04": {
+    "names": [
+      "Haitian",
+      "Kazakh"
+    ],
+    "entity": "Haitian",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Kazakh",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -5.5,
+      3.875
+    ]
+  },
+  "X04": {
+    "names": [
+      "Haitian",
+      "Quechua"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Haitian",
+    "index": 3,
+    "on": true,
+    "deltas": [
+      3.0,
+      -2.5
+    ]
+  },
+  "Y04": {
+    "names": [
+      "Haitian",
+      "Quechua"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Quechua",
+    "index": 14,
+    "on": true,
+    "deltas": [
+      -4.375,
+      4.625
+    ]
+  },
+  "A05": {
+    "names": [
+      "Interlingue",
+      "Xhosa"
+    ],
+    "entity": "Interlingue",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Interlingue",
+    "index": 4,
+    "on": true,
+    "deltas": [
+      2.5,
+      -1.875
+    ]
+  },
+  "C05": {
+    "names": [
+      "Xhosa",
+      "Interlingue"
+    ],
+    "entity": "Interlingue",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Interlingue",
+    "index": 4,
+    "on": true,
+    "deltas": [
+      -4.375,
+      2.25
+    ]
+  },
+  "B05": {
+    "names": [
+      "Interlingue",
+      "Xhosa"
+    ],
+    "entity": "Interlingue",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Xhosa",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -5.5,
+      2.125
+    ]
+  },
+  "D05": {
+    "names": [
+      "Xhosa",
+      "Interlingue"
+    ],
+    "entity": "Interlingue",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Xhosa",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      4.875,
+      -2.875
+    ]
+  },
+  "X05": {
+    "names": [
+      "Interlingue",
+      "Rajasthani"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Interlingue",
+    "index": 4,
+    "on": true,
+    "deltas": [
+      4.375,
+      -3.0
+    ]
+  },
+  "Y05": {
+    "names": [
+      "Interlingue",
+      "Rajasthani"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Rajasthani",
+    "index": 15,
+    "on": true,
+    "deltas": [
+      -4.625,
+      3.25
+    ]
+  },
+  "A06": {
+    "names": [
+      "Kabyle",
+      "Kirghiz"
+    ],
+    "entity": "Kirghiz",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Kirghiz",
+    "index": 5,
+    "on": true,
+    "deltas": [
+      -2.75,
+      1.125
+    ]
+  },
+  "C06": {
+    "names": [
+      "Kirghiz",
+      "Kabyle"
+    ],
+    "entity": "Kirghiz",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Kirghiz",
+    "index": 5,
+    "on": true,
+    "deltas": [
+      3.875,
+      -3.0
+    ]
+  },
+  "B06": {
+    "names": [
+      "Kabyle",
+      "Kirghiz"
+    ],
+    "entity": "Kirghiz",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Kabyle",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      3.5,
+      -2.625
+    ]
+  },
+  "D06": {
+    "names": [
+      "Kirghiz",
+      "Kabyle"
+    ],
+    "entity": "Kirghiz",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Kabyle",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -4.25,
+      3.125
+    ]
+  },
+  "X06": {
+    "names": [
+      "Kirghiz",
+      "Samaritan Aramaic"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Kirghiz",
+    "index": 5,
+    "on": true,
+    "deltas": [
+      4.625,
+      -2.75
+    ]
+  },
+  "Y06": {
+    "names": [
+      "Kirghiz",
+      "Samaritan Aramaic"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Samaritan Aramaic",
+    "index": 16,
+    "on": true,
+    "deltas": [
+      -4.75,
+      2.875
+    ]
+  },
+  "A07": {
+    "names": [
+      "Lamba",
+      "Galician"
+    ],
+    "entity": "Lamba",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Lamba",
+    "index": 6,
+    "on": true,
+    "deltas": [
+      2.875,
+      -1.375
+    ]
+  },
+  "C07": {
+    "names": [
+      "Galician",
+      "Lamba"
+    ],
+    "entity": "Lamba",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Lamba",
+    "index": 6,
+    "on": true,
+    "deltas": [
+      -3.375,
+      1.5
+    ]
+  },
+  "B07": {
+    "names": [
+      "Lamba",
+      "Galician"
+    ],
+    "entity": "Lamba",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Galician",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -3.875,
+      2.5
+    ]
+  },
+  "D07": {
+    "names": [
+      "Galician",
+      "Lamba"
+    ],
+    "entity": "Lamba",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Galician",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      4.5,
+      -3.25
+    ]
+  },
+  "X07": {
+    "names": [
+      "Lamba",
+      "Sinhala"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Lamba",
+    "index": 6,
+    "on": true,
+    "deltas": [
+      3.875,
+      -2.0
+    ]
+  },
+  "Y07": {
+    "names": [
+      "Lamba",
+      "Sinhala"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Sinhala",
+    "index": 17,
+    "on": true,
+    "deltas": [
+      -4.75,
+      4.125
+    ]
+  },
+  "A08": {
+    "names": [
+      "Amharic",
+      "North Ndebele"
+    ],
+    "entity": "North Ndebele",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "North Ndebele",
+    "index": 7,
+    "on": true,
+    "deltas": [
+      -3.875,
+      0.5
+    ]
+  },
+  "C08": {
+    "names": [
+      "North Ndebele",
+      "Amharic"
+    ],
+    "entity": "North Ndebele",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "North Ndebele",
+    "index": 7,
+    "on": true,
+    "deltas": [
+      3.375,
+      -4.375
+    ]
+  },
+  "B08": {
+    "names": [
+      "Amharic",
+      "North Ndebele"
+    ],
+    "entity": "North Ndebele",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Amharic",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      3.875,
+      -3.25
+    ]
+  },
+  "D08": {
+    "names": [
+      "North Ndebele",
+      "Amharic"
+    ],
+    "entity": "North Ndebele",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Amharic",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -5.75,
+      3.875
+    ]
+  },
+  "X08": {
+    "names": [
+      "North Ndebele",
+      "Sindhi"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "North Ndebele",
+    "index": 7,
+    "on": true,
+    "deltas": [
+      3.5,
+      -2.875
+    ]
+  },
+  "Y08": {
+    "names": [
+      "North Ndebele",
+      "Sindhi"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Sindhi",
+    "index": 18,
+    "on": true,
+    "deltas": [
+      -5.25,
+      5.0
+    ]
+  },
+  "A09": {
+    "names": [
+      "Low German",
+      "Buriat"
+    ],
+    "entity": "Low German",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Low German",
+    "index": 8,
+    "on": true,
+    "deltas": [
+      2.375,
+      -1.875
+    ]
+  },
+  "C09": {
+    "names": [
+      "Buriat",
+      "Low German"
+    ],
+    "entity": "Low German",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Low German",
+    "index": 8,
+    "on": true,
+    "deltas": [
+      -3.25,
+      2.375
+    ]
+  },
+  "B09": {
+    "names": [
+      "Low German",
+      "Buriat"
+    ],
+    "entity": "Low German",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Buriat",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -4.125,
+      1.75
+    ]
+  },
+  "D09": {
+    "names": [
+      "Buriat",
+      "Low German"
+    ],
+    "entity": "Low German",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Buriat",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      4.125,
+      -3.25
+    ]
+  },
+  "X09": {
+    "names": [
+      "Low German",
+      "Somali"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Low German",
+    "index": 8,
+    "on": true,
+    "deltas": [
+      3.375,
+      -2.125
+    ]
+  },
+  "Y09": {
+    "names": [
+      "Low German",
+      "Somali"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Somali",
+    "index": 19,
+    "on": true,
+    "deltas": [
+      -5.0,
+      3.0
+    ]
+  },
+  "A10": {
+    "names": [
+      "Hawaiian",
+      "Nepal Bhasa"
+    ],
+    "entity": "Nepal Bhasa",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Nepal Bhasa",
+    "index": 9,
+    "on": true,
+    "deltas": [
+      -4.375,
+      0.875
+    ]
+  },
+  "C10": {
+    "names": [
+      "Nepal Bhasa",
+      "Hawaiian"
+    ],
+    "entity": "Nepal Bhasa",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Nepal Bhasa",
+    "index": 9,
+    "on": true,
+    "deltas": [
+      5.25,
+      -3.75
+    ]
+  },
+  "B10": {
+    "names": [
+      "Hawaiian",
+      "Nepal Bhasa"
+    ],
+    "entity": "Nepal Bhasa",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Hawaiian",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      3.25,
+      -2.75
+    ]
+  },
+  "D10": {
+    "names": [
+      "Nepal Bhasa",
+      "Hawaiian"
+    ],
+    "entity": "Nepal Bhasa",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Hawaiian",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -4.125,
+      3.0
+    ]
+  },
+  "X10": {
+    "names": [
+      "Nepal Bhasa",
+      "Sundanese"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Nepal Bhasa",
+    "index": 9,
+    "on": true,
+    "deltas": [
+      5.125,
+      -3.375
+    ]
+  },
+  "Y10": {
+    "names": [
+      "Nepal Bhasa",
+      "Sundanese"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Sundanese",
+    "index": 20,
+    "on": true,
+    "deltas": [
+      -4.125,
+      4.125
+    ]
+  },
+  "A11": {
+    "names": [
+      "Chichewa",
+      "Bhojpuri"
+    ],
+    "entity": "Chichewa",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Chichewa",
+    "index": 10,
+    "on": true,
+    "deltas": [
+      3.625,
+      -3.25
+    ]
+  },
+  "C11": {
+    "names": [
+      "Bhojpuri",
+      "Chichewa"
+    ],
+    "entity": "Chichewa",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Chichewa",
+    "index": 10,
+    "on": true,
+    "deltas": [
+      -4.625,
+      4.125
+    ]
+  },
+  "B11": {
+    "names": [
+      "Chichewa",
+      "Bhojpuri"
+    ],
+    "entity": "Chichewa",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Bhojpuri",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -3.875,
+      1.375
+    ]
+  },
+  "D11": {
+    "names": [
+      "Bhojpuri",
+      "Chichewa"
+    ],
+    "entity": "Chichewa",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Bhojpuri",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      4.25,
+      -3.75
+    ]
+  },
+  "X11": {
+    "names": [
+      "Chichewa",
+      "Tatar"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Chichewa",
+    "index": 10,
+    "on": true,
+    "deltas": [
+      5.75,
+      -4.125
+    ]
+  },
+  "Y11": {
+    "names": [
+      "Chichewa",
+      "Tatar"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Tatar",
+    "index": 21,
+    "on": true,
+    "deltas": [
+      -4.75,
+      4.0
+    ]
+  },
+  "A12": {
+    "names": [
+      "Beja",
+      "Oromo"
+    ],
+    "entity": "Oromo",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Oromo",
+    "index": 11,
+    "on": true,
+    "deltas": [
+      -3.5,
+      0.0
+    ]
+  },
+  "C12": {
+    "names": [
+      "Oromo",
+      "Beja"
+    ],
+    "entity": "Oromo",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Oromo",
+    "index": 11,
+    "on": true,
+    "deltas": [
+      4.625,
+      -3.375
+    ]
+  },
+  "B12": {
+    "names": [
+      "Beja",
+      "Oromo"
+    ],
+    "entity": "Oromo",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Beja",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      4.25,
+      -1.875
+    ]
+  },
+  "D12": {
+    "names": [
+      "Oromo",
+      "Beja"
+    ],
+    "entity": "Oromo",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Beja",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -4.25,
+      2.625
+    ]
+  },
+  "X12": {
+    "names": [
+      "Oromo",
+      "Tagalog"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Oromo",
+    "index": 11,
+    "on": true,
+    "deltas": [
+      4.375,
+      -3.625
+    ]
+  },
+  "Y12": {
+    "names": [
+      "Oromo",
+      "Tagalog"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Tagalog",
+    "index": 22,
+    "on": true,
+    "deltas": [
+      -4.625,
+      4.0
+    ]
+  },
+  "A13": {
+    "names": [
+      "Ossetian",
+      "Arawak"
+    ],
+    "entity": "Ossetian",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Ossetian",
+    "index": 12,
+    "on": true,
+    "deltas": [
+      3.0,
+      -2.625
+    ]
+  },
+  "C13": {
+    "names": [
+      "Arawak",
+      "Ossetian"
+    ],
+    "entity": "Ossetian",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Ossetian",
+    "index": 12,
+    "on": true,
+    "deltas": [
+      -5.0,
+      2.625
+    ]
+  },
+  "B13": {
+    "names": [
+      "Ossetian",
+      "Arawak"
+    ],
+    "entity": "Ossetian",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Arawak",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -3.375,
+      1.375
+    ]
+  },
+  "D13": {
+    "names": [
+      "Arawak",
+      "Ossetian"
+    ],
+    "entity": "Ossetian",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Arawak",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      3.0,
+      -2.75
+    ]
+  },
+  "X13": {
+    "names": [
+      "Ossetian",
+      "Venda"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Ossetian",
+    "index": 12,
+    "on": true,
+    "deltas": [
+      4.875,
+      -3.75
+    ]
+  },
+  "Y13": {
+    "names": [
+      "Ossetian",
+      "Venda"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Venda",
+    "index": 23,
+    "on": true,
+    "deltas": [
+      -5.0,
+      4.0
+    ]
+  },
+  "A14": {
+    "names": [
+      "Slovenian",
+      "Panjabi"
+    ],
+    "entity": "Panjabi",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Panjabi",
+    "index": 13,
+    "on": true,
+    "deltas": [
+      -3.25,
+      1.0
+    ]
+  },
+  "C14": {
+    "names": [
+      "Panjabi",
+      "Slovenian"
+    ],
+    "entity": "Panjabi",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Panjabi",
+    "index": 13,
+    "on": true,
+    "deltas": [
+      4.625,
+      -4.375
+    ]
+  },
+  "B14": {
+    "names": [
+      "Slovenian",
+      "Panjabi"
+    ],
+    "entity": "Panjabi",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Slovenian",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      2.875,
+      -3.0
+    ]
+  },
+  "D14": {
+    "names": [
+      "Panjabi",
+      "Slovenian"
+    ],
+    "entity": "Panjabi",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Slovenian",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -5.0,
+      3.75
+    ]
+  },
+  "X14": {
+    "names": [
+      "Panjabi",
+      "Volapük"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Panjabi",
+    "index": 13,
+    "on": true,
+    "deltas": [
+      3.875,
+      -3.25
+    ]
+  },
+  "Y14": {
+    "names": [
+      "Panjabi",
+      "Volapük"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Volapük",
+    "index": 24,
+    "on": true,
+    "deltas": [
+      -4.875,
+      3.75
+    ]
+  },
+  "A15": {
+    "names": [
+      "Quechua",
+      "Maltese"
+    ],
+    "entity": "Quechua",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Quechua",
+    "index": 14,
+    "on": true,
+    "deltas": [
+      3.5,
+      -2.625
+    ]
+  },
+  "C15": {
+    "names": [
+      "Maltese",
+      "Quechua"
+    ],
+    "entity": "Quechua",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Quechua",
+    "index": 14,
+    "on": true,
+    "deltas": [
+      -5.5,
+      4.75
+    ]
+  },
+  "B15": {
+    "names": [
+      "Quechua",
+      "Maltese"
+    ],
+    "entity": "Quechua",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Maltese",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -4.375,
+      3.0
+    ]
+  },
+  "D15": {
+    "names": [
+      "Maltese",
+      "Quechua"
+    ],
+    "entity": "Quechua",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Maltese",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      5.5,
+      -4.375
+    ]
+  },
+  "X15": {
+    "names": [
+      "Quechua",
+      "Yoruba"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Quechua",
+    "index": 14,
+    "on": true,
+    "deltas": [
+      4.5,
+      -3.75
+    ]
+  },
+  "Y15": {
+    "names": [
+      "Quechua",
+      "Yoruba"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Yoruba",
+    "index": 25,
+    "on": true,
+    "deltas": [
+      -4.875,
+      4.375
+    ]
+  },
+  "A16": {
+    "names": [
+      "Montenegrin",
+      "Rajasthani"
+    ],
+    "entity": "Rajasthani",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Rajasthani",
+    "index": 15,
+    "on": true,
+    "deltas": [
+      -3.375,
+      1.375
+    ]
+  },
+  "C16": {
+    "names": [
+      "Rajasthani",
+      "Montenegrin"
+    ],
+    "entity": "Rajasthani",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Rajasthani",
+    "index": 15,
+    "on": true,
+    "deltas": [
+      2.125,
+      -3.875
+    ]
+  },
+  "B16": {
+    "names": [
+      "Montenegrin",
+      "Rajasthani"
+    ],
+    "entity": "Rajasthani",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Montenegrin",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      4.25,
+      -3.625
+    ]
+  },
+  "D16": {
+    "names": [
+      "Rajasthani",
+      "Montenegrin"
+    ],
+    "entity": "Rajasthani",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Montenegrin",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -4.625,
+      3.0
+    ]
+  },
+  "X16": {
+    "names": [
+      "Rajasthani",
+      "Basa"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Rajasthani",
+    "index": 15,
+    "on": true,
+    "deltas": [
+      3.375,
+      -1.625
+    ]
+  },
+  "Y16": {
+    "names": [
+      "Rajasthani",
+      "Basa"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Basa",
+    "index": 0,
+    "on": true,
+    "deltas": [
+      -2.375,
+      1.625
+    ]
+  },
+  "A17": {
+    "names": [
+      "Samaritan Aramaic",
+      "Chibcha"
+    ],
+    "entity": "Samaritan Aramaic",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Samaritan Aramaic",
+    "index": 16,
+    "on": true,
+    "deltas": [
+      2.25,
+      -2.0
+    ]
+  },
+  "C17": {
+    "names": [
+      "Chibcha",
+      "Samaritan Aramaic"
+    ],
+    "entity": "Samaritan Aramaic",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Samaritan Aramaic",
+    "index": 16,
+    "on": true,
+    "deltas": [
+      -4.5,
+      2.0
+    ]
+  },
+  "B17": {
+    "names": [
+      "Samaritan Aramaic",
+      "Chibcha"
+    ],
+    "entity": "Samaritan Aramaic",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Chibcha",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -4.25,
+      2.5
+    ]
+  },
+  "D17": {
+    "names": [
+      "Chibcha",
+      "Samaritan Aramaic"
+    ],
+    "entity": "Samaritan Aramaic",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Chibcha",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      4.375,
+      -3.25
+    ]
+  },
+  "X17": {
+    "names": [
+      "Samaritan Aramaic",
+      "Church Slavic"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Samaritan Aramaic",
+    "index": 16,
+    "on": true,
+    "deltas": [
+      3.625,
+      -2.125
+    ]
+  },
+  "Y17": {
+    "names": [
+      "Samaritan Aramaic",
+      "Church Slavic"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Church Slavic",
+    "index": 1,
+    "on": true,
+    "deltas": [
+      -4.25,
+      3.0
+    ]
+  },
+  "A18": {
+    "names": [
+      "Tajik",
+      "Sinhala"
+    ],
+    "entity": "Sinhala",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Sinhala",
+    "index": 17,
+    "on": true,
+    "deltas": [
+      -4.375,
+      2.75
+    ]
+  },
+  "C18": {
+    "names": [
+      "Sinhala",
+      "Tajik"
+    ],
+    "entity": "Sinhala",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Sinhala",
+    "index": 17,
+    "on": true,
+    "deltas": [
+      5.75,
+      -4.375
+    ]
+  },
+  "B18": {
+    "names": [
+      "Tajik",
+      "Sinhala"
+    ],
+    "entity": "Sinhala",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Tajik",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      3.5,
+      -2.25
+    ]
+  },
+  "D18": {
+    "names": [
+      "Sinhala",
+      "Tajik"
+    ],
+    "entity": "Sinhala",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Tajik",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -5.0,
+      4.125
+    ]
+  },
+  "X18": {
+    "names": [
+      "Sinhala",
+      "Filipino"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Sinhala",
+    "index": 17,
+    "on": true,
+    "deltas": [
+      4.875,
+      -2.875
+    ]
+  },
+  "Y18": {
+    "names": [
+      "Sinhala",
+      "Filipino"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Filipino",
+    "index": 2,
+    "on": true,
+    "deltas": [
+      -4.625,
+      3.5
+    ]
+  },
+  "A19": {
+    "names": [
+      "Sindhi",
+      "Scots"
+    ],
+    "entity": "Sindhi",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Sindhi",
+    "index": 18,
+    "on": true,
+    "deltas": [
+      4.5,
+      -4.0
+    ]
+  },
+  "C19": {
+    "names": [
+      "Scots",
+      "Sindhi"
+    ],
+    "entity": "Sindhi",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Sindhi",
+    "index": 18,
+    "on": true,
+    "deltas": [
+      -6.5,
+      4.0
+    ]
+  },
+  "B19": {
+    "names": [
+      "Sindhi",
+      "Scots"
+    ],
+    "entity": "Sindhi",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Scots",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -3.25,
+      0.375
+    ]
+  },
+  "D19": {
+    "names": [
+      "Scots",
+      "Sindhi"
+    ],
+    "entity": "Sindhi",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Scots",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      2.625,
+      -3.5
+    ]
+  },
+  "X19": {
+    "names": [
+      "Sindhi",
+      "Haitian"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Sindhi",
+    "index": 18,
+    "on": true,
+    "deltas": [
+      4.75,
+      -2.75
+    ]
+  },
+  "Y19": {
+    "names": [
+      "Sindhi",
+      "Haitian"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Haitian",
+    "index": 3,
+    "on": true,
+    "deltas": [
+      -4.375,
+      3.25
+    ]
+  },
+  "A20": {
+    "names": [
+      "Kashubian",
+      "Somali"
+    ],
+    "entity": "Somali",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Somali",
+    "index": 19,
+    "on": true,
+    "deltas": [
+      -4.25,
+      2.0
+    ]
+  },
+  "C20": {
+    "names": [
+      "Somali",
+      "Kashubian"
+    ],
+    "entity": "Somali",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Somali",
+    "index": 19,
+    "on": true,
+    "deltas": [
+      5.875,
+      -4.125
+    ]
+  },
+  "B20": {
+    "names": [
+      "Kashubian",
+      "Somali"
+    ],
+    "entity": "Somali",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Kashubian",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      2.625,
+      -3.125
+    ]
+  },
+  "D20": {
+    "names": [
+      "Somali",
+      "Kashubian"
+    ],
+    "entity": "Somali",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Kashubian",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -5.75,
+      4.0
+    ]
+  },
+  "X20": {
+    "names": [
+      "Somali",
+      "Interlingue"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Somali",
+    "index": 19,
+    "on": true,
+    "deltas": [
+      4.125,
+      -2.75
+    ]
+  },
+  "Y20": {
+    "names": [
+      "Somali",
+      "Interlingue"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Interlingue",
+    "index": 4,
+    "on": true,
+    "deltas": [
+      -3.75,
+      2.5
+    ]
+  },
+  "A21": {
+    "names": [
+      "Sundanese",
+      "Serbian"
+    ],
+    "entity": "Sundanese",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Sundanese",
+    "index": 20,
+    "on": true,
+    "deltas": [
+      3.875,
+      -3.5
+    ]
+  },
+  "C21": {
+    "names": [
+      "Serbian",
+      "Sundanese"
+    ],
+    "entity": "Sundanese",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Sundanese",
+    "index": 20,
+    "on": true,
+    "deltas": [
+      -5.875,
+      4.375
+    ]
+  },
+  "B21": {
+    "names": [
+      "Sundanese",
+      "Serbian"
+    ],
+    "entity": "Sundanese",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Serbian",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -4.125,
+      1.5
+    ]
+  },
+  "D21": {
+    "names": [
+      "Serbian",
+      "Sundanese"
+    ],
+    "entity": "Sundanese",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Serbian",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      5.25,
+      -4.5
+    ]
+  },
+  "X21": {
+    "names": [
+      "Sundanese",
+      "Kirghiz"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Sundanese",
+    "index": 20,
+    "on": true,
+    "deltas": [
+      4.625,
+      -3.75
+    ]
+  },
+  "Y21": {
+    "names": [
+      "Sundanese",
+      "Kirghiz"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Kirghiz",
+    "index": 5,
+    "on": true,
+    "deltas": [
+      -4.0,
+      3.375
+    ]
+  },
+  "A22": {
+    "names": [
+      "Hmong",
+      "Tatar"
+    ],
+    "entity": "Tatar",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Tatar",
+    "index": 21,
+    "on": true,
+    "deltas": [
+      -4.25,
+      1.0
+    ]
+  },
+  "C22": {
+    "names": [
+      "Tatar",
+      "Hmong"
+    ],
+    "entity": "Tatar",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Tatar",
+    "index": 21,
+    "on": true,
+    "deltas": [
+      4.25,
+      -3.375
+    ]
+  },
+  "B22": {
+    "names": [
+      "Hmong",
+      "Tatar"
+    ],
+    "entity": "Tatar",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Hmong",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      2.875,
+      -2.625
+    ]
+  },
+  "D22": {
+    "names": [
+      "Tatar",
+      "Hmong"
+    ],
+    "entity": "Tatar",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Hmong",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -4.0,
+      3.0
+    ]
+  },
+  "X22": {
+    "names": [
+      "Tatar",
+      "Lamba"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Tatar",
+    "index": 21,
+    "on": true,
+    "deltas": [
+      4.375,
+      -2.625
+    ]
+  },
+  "Y22": {
+    "names": [
+      "Tatar",
+      "Lamba"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Lamba",
+    "index": 6,
+    "on": true,
+    "deltas": [
+      -3.0,
+      1.0
+    ]
+  },
+  "A23": {
+    "names": [
+      "Tagalog",
+      "Angika"
+    ],
+    "entity": "Tagalog",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Tagalog",
+    "index": 22,
+    "on": true,
+    "deltas": [
+      3.25,
+      -3.125
+    ]
+  },
+  "C23": {
+    "names": [
+      "Angika",
+      "Tagalog"
+    ],
+    "entity": "Tagalog",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Tagalog",
+    "index": 22,
+    "on": true,
+    "deltas": [
+      -5.0,
+      2.375
+    ]
+  },
+  "B23": {
+    "names": [
+      "Tagalog",
+      "Angika"
+    ],
+    "entity": "Tagalog",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Angika",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -2.625,
+      1.125
+    ]
+  },
+  "D23": {
+    "names": [
+      "Angika",
+      "Tagalog"
+    ],
+    "entity": "Tagalog",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Angika",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      3.625,
+      -2.375
+    ]
+  },
+  "X23": {
+    "names": [
+      "Tagalog",
+      "North Ndebele"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Tagalog",
+    "index": 22,
+    "on": true,
+    "deltas": [
+      5.5,
+      -4.125
+    ]
+  },
+  "Y23": {
+    "names": [
+      "Tagalog",
+      "North Ndebele"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "North Ndebele",
+    "index": 7,
+    "on": true,
+    "deltas": [
+      -4.5,
+      2.25
+    ]
+  },
+  "A24": {
+    "names": [
+      "Gujarati",
+      "Venda"
+    ],
+    "entity": "Venda",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Venda",
+    "index": 23,
+    "on": true,
+    "deltas": [
+      -3.375,
+      1.75
+    ]
+  },
+  "C24": {
+    "names": [
+      "Venda",
+      "Gujarati"
+    ],
+    "entity": "Venda",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Venda",
+    "index": 23,
+    "on": true,
+    "deltas": [
+      5.5,
+      -4.25
+    ]
+  },
+  "B24": {
+    "names": [
+      "Gujarati",
+      "Venda"
+    ],
+    "entity": "Venda",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Gujarati",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      4.0,
+      -4.0
+    ]
+  },
+  "D24": {
+    "names": [
+      "Venda",
+      "Gujarati"
+    ],
+    "entity": "Venda",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Gujarati",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -6.25,
+      4.625
+    ]
+  },
+  "X24": {
+    "names": [
+      "Venda",
+      "Low German"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Venda",
+    "index": 23,
+    "on": true,
+    "deltas": [
+      4.125,
+      -3.25
+    ]
+  },
+  "Y24": {
+    "names": [
+      "Venda",
+      "Low German"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Low German",
+    "index": 8,
+    "on": true,
+    "deltas": [
+      -3.25,
+      2.125
+    ]
+  },
+  "A25": {
+    "names": [
+      "Volapük",
+      "Bikol"
+    ],
+    "entity": "Volapük",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Volapük",
+    "index": 24,
+    "on": true,
+    "deltas": [
+      2.25,
+      -1.125
+    ]
+  },
+  "C25": {
+    "names": [
+      "Bikol",
+      "Volapük"
+    ],
+    "entity": "Volapük",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Volapük",
+    "index": 24,
+    "on": true,
+    "deltas": [
+      -5.125,
+      3.5
+    ]
+  },
+  "B25": {
+    "names": [
+      "Volapük",
+      "Bikol"
+    ],
+    "entity": "Volapük",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Bikol",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -3.5,
+      2.625
+    ]
+  },
+  "D25": {
+    "names": [
+      "Bikol",
+      "Volapük"
+    ],
+    "entity": "Volapük",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Bikol",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      4.0,
+      -3.5
+    ]
+  },
+  "X25": {
+    "names": [
+      "Volapük",
+      "Nepal Bhasa"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Volapük",
+    "index": 24,
+    "on": true,
+    "deltas": [
+      3.75,
+      -2.625
+    ]
+  },
+  "Y25": {
+    "names": [
+      "Volapük",
+      "Nepal Bhasa"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Nepal Bhasa",
+    "index": 9,
+    "on": true,
+    "deltas": [
+      -5.5,
+      3.625
+    ]
+  },
+  "A26": {
+    "names": [
+      "Malagasy",
+      "Yoruba"
+    ],
+    "entity": "Yoruba",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Yoruba",
+    "index": 25,
+    "on": true,
+    "deltas": [
+      -4.25,
+      3.125
+    ]
+  },
+  "C26": {
+    "names": [
+      "Yoruba",
+      "Malagasy"
+    ],
+    "entity": "Yoruba",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Yoruba",
+    "index": 25,
+    "on": true,
+    "deltas": [
+      5.5,
+      -4.5
+    ]
+  },
+  "B26": {
+    "names": [
+      "Malagasy",
+      "Yoruba"
+    ],
+    "entity": "Yoruba",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Malagasy",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      4.375,
+      -3.375
+    ]
+  },
+  "D26": {
+    "names": [
+      "Yoruba",
+      "Malagasy"
+    ],
+    "entity": "Yoruba",
+    "literal": true,
+    "strict": false,
+    "ask": true,
+    "choice": "Malagasy",
+    "index": -1,
+    "on": false,
+    "deltas": [
+      -5.625,
+      4.5
+    ]
+  },
+  "X26": {
+    "names": [
+      "Yoruba",
+      "Chichewa"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Yoruba",
+    "index": 25,
+    "on": true,
+    "deltas": [
+      5.625,
+      -3.5
+    ]
+  },
+  "Y26": {
+    "names": [
+      "Yoruba",
+      "Chichewa"
+    ],
+    "entity": null,
+    "literal": false,
+    "strict": false,
+    "ask": true,
+    "choice": "Chichewa",
+    "index": 10,
+    "on": true,
+    "deltas": [
+      -3.875,
+      4.625
+    ]
+  }
+}

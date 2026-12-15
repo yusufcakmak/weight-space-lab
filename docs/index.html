@@ -2,23 +2,32 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Weight Space Lab — Can we program a model’s weights?</title>
-<meta name="description" content="An independent research project by Yusuf Çakmak. Can one weight edit protect a second decision? Inspect the 52.4% reduction in score drift, two regressions and nine studies on Qwen3-8B.">
+<meta name="description" content="Yusuf Çakmak studies reversible model edits. Two interventions reached 52/52 on Qwen3.5-4B. One broke 31 previously correct answers. Inspect both runs.">
 <meta property="og:title" content="Weight Space Lab · Can we program a model’s weights?">
-<meta property="og:description" content="Nine Qwen3-8B studies with raw answers, control failures, interactive 3D plots and replay code.">
-<meta property="og:image" content="https://yusufcakmak.github.io/weight-space-lab/research.png">
+<meta property="og:description" content="Inspect two Qwen checkpoints, the 31 control regressions and the effect of checking which language was requested.">
+<meta property="og:image" content="https://yusufcakmak.github.io/weight-space-lab/study-17/figure-matrix.png">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:creator" content="@yukocan">
 <link rel="icon" href="mark.svg"><link rel="stylesheet" href="archive.css">
 <script>if(!new URLSearchParams(location.search).has('study')&&/^#(?:[TNFS]\d\d-(?:[A-DZ]|F10|E[123])|answers|method|results)$/.test(location.hash))location.replace('zoro.html'+location.search+location.hash)</script>
 <link rel="stylesheet" href="space.css"><script defer src="vendor/three-projection.js"></script><script defer src="space.js"></script><script src="studies.js" defer></script><script defer src="atlas-data.js"></script><script defer src="atlas.js"></script><script src="archive.js" defer></script>
 <link rel="stylesheet" href="margin-focus.css"><script src="atlas-records.js" defer></script><script src="margin-focus.js" defer></script>
-</head><body>
+<link rel="stylesheet" href="study17.css"></head><body>
 <header><div class="shell bar"><a id="brand" href="index.html"><img src="mark.svg" width="30" height="30" alt="">Weight Space Lab</a>
 <nav><a id="all" href="#studies" data-tr="Deneyler">Experiments</a><a class="agenda" href="#agenda" data-tr="Hedef">Agenda</a><a class="references" href="#references" data-tr="Kaynaklar">References</a><a class="author" href="https://x.com/yukocan">Yusuf Çakmak ↗</a></nav>
 <div class="tools"><button id="lang" aria-label="Türkçe">TR</button><a href="https://github.com/yusufcakmak/weight-space-lab">GitHub ↗</a></div></div></header>
 <main class="shell">
 <div id="home">
-<section id="margin-home" aria-label="Atlas Margin"></section>
-<div class="ribbon"><span data-tr="AĞIRLIK UZAYINDA PROGRAMLAMA">WEIGHT-SPACE PROGRAMMING</span><span data-tr="09 DENEY">09 STUDIES</span><span data-tr="9.396 İLK KOŞU YANITI">9,396 FIRST-RUN ANSWERS</span><span>QWEN3-8B · MLX · 4 BIT</span></div>
+<section id="latest17" aria-label="Study 17">
+<div><div class="label" data-tr="YENİ ARAŞTIRMA &nbsp; / &nbsp; DENEY 17">NEW RESEARCH &nbsp; / &nbsp; STUDY 17</div>
+<h1 data-tr="İki yöntem de 52/52 aldı. Biri 31 doğru yanıtı bozdu.">Both scored 52/52. One broke 31 correct answers.</h1>
+<p data-tr="Qwen3.5-4B’ye 26 dil kodu öğrettik. Her soruda bir kelimeyi değiştirip diğer dili sorduk. Müdahale her zaman açıkken 40 doğru yanıtın 31’i bozuldu. Hangi dilin sorulduğunu önce denetleyince 40’ı da korundu.">We taught Qwen3.5-4B 26 language codes. Changing one word in each question exposed a cost. An always-on edit broke 31 of 40 previously correct controls. Checking which language was requested first preserved all 40.</p>
+<div class="s17links"><a href="study-17/" data-tr="Yanıtları incele →">Inspect the answers →</a><a href="study-17/article.html" data-tr="Makaleyi oku ↗">Read the article ↗</a></div>
+<small data-tr="İki Qwen modeli · 26 eşleştirme · Harici kapsam kontrolü">Two Qwen checkpoints · 26 mappings · External scope check</small></div>
+<a href="study-17/" class="s17plot"><img width="760" alt="4B targets 52/52 in both conditions. Controls with the gate 40/52, always on 9/52." src="study-17/figure-matrix.png"></a>
+</section>
+<script>if(new URLSearchParams(location.search).get('lang')==='tr')document.querySelectorAll('#latest17 a[href="study-17/"]').forEach(a=>a.href='study-17/?lang=tr')</script>
+<section id="margin-home"  aria-label="Atlas Margin"></section>
+<div class="ribbon"><span data-tr="AĞIRLIK UZAYINDA PROGRAMLAMA">WEIGHT-SPACE PROGRAMMING</span><span data-tr="ARŞİV 01–09">ARCHIVE 01–09</span><span data-tr="9.396 İLK KOŞU YANITI">9,396 FIRST-RUN ANSWERS</span><span>QWEN3-8B · MLX · 4 BIT</span></div>
 <section id="feature">
 <div class="intro"><div class="label" data-tr="BAĞIMSIZ ARAŞTIRMA / YUSUF ÇAKMAK">INDEPENDENT RESEARCH / YUSUF ÇAKMAK</div>
 <h2><span data-tr="Bir modelin ağırlıklarını">Can we program a model’s</span> <span class="mint" data-tr="programlayabilir miyiz?">weights?</span></h2>
@@ -44,15 +53,15 @@
 </a></div>
 <div class="specimen"><div class="mono" data-tr="KAYITLI YANITLAR / BİR SATIR SEÇ">RECORDED ANSWERS / SELECT A ROW</div><div id="samples"></div></div></section>
 <section id="studies"><div class="label" data-tr="ARAŞTIRMA ARŞİVİ">RESEARCH INDEX</div>
-<h2 data-tr="Dokuz deney, tek soru.">Nine experiments, one question.</h2>
+<h2 data-tr="Bir müdahale neyi korumalı?">What should an edit preserve?</h2>
 <p class="sub" data-tr="Bir müdahalenin neyi değiştireceğini ve neyi koruyacağını tanımlayabilir miyiz? Her deney bu sorunun bir parçasını sınadı. Her hata bir sonraki deneyi şekillendirdi.">Can we specify what an edit should change and what it must preserve? Each study tests a different requirement. Follow the failures that shaped the next experiment.</p>
-<div id="index"></div></section>
+<a id="jump17" href="study-17/" data-tr="17 · İki Qwen modelinde kapsam kontrolü →">17 · Testing edit scope on two Qwen checkpoints →</a><script>if(new URLSearchParams(location.search).get('lang')==='tr')document.getElementById('jump17').href='study-17/?lang=tr'</script><div id="index"></div></section>
 <section id="agenda" class="notes"><div><div class="label" data-tr="ARAŞTIRMA HEDEFİ">RESEARCH AGENDA</div><h2 data-tr="Bir ağırlık düzenlemesinden ne bekleyebiliriz?">Toward a framework for weight-space programming</h2></div>
 <div><p data-tr="Uzun vadeli amacımız, ağırlık uzayında programlamanın hangi koşullarda güvenilir olduğunu anlamak. Yeterli kanıt elde edersek bir değişikliği tanımlamak, uygulamak, sınamak ve geri almak için yeniden kullanılabilir bir araç geliştirmek istiyoruz.">Our long-term goal is to understand when weight-space programming is reliable enough to support a reusable framework. A researcher should be able to specify a change, apply it, test its effects and undo it.</p>
 <ol><li data-tr="Hedefi belirle. Hangi ilişki değişmeli, hangi istisnalar ve komşu bilgiler korunmalı?">Specify the edit. Which relationship should change, and which exceptions and neighboring facts must survive?</li><li data-tr="En basit çözümü sına. İsteme bilgi eklemek ya da tek bir puanı değiştirmek yeterli mi?">Test the simplest alternative. Would supplying context or changing one score work as well?</li><li data-tr="Yan etkileri say ve geri al. Her kaybı incele, müdahaleyi kaldır, özgün yanıtları yeniden üret.">Audit and reverse. Inspect every loss, remove the update and replay the original model.</li></ol>
 <p data-tr="Sıradaki soru açık. Star ile Star Harbor aynı haritada hedef olduğunda model nerede duracağını bilecek mi?">Our next question is open. If Star and Star Harbor are both destinations on one map, can the model stop correctly on each?</p></div></section>
 <section class="notes"><div><div class="label" data-tr="YÖNTEM VE SINIRLAR">METHODS & LIMITS</div><h2 data-tr="Her puanı bir yanıta kadar izle.">Trace each score to an answer.</h2></div>
-<div><p data-tr="Dokuz deney tek bir Qwen3-8B sürümünü kullanıyor. 9.396 ilk koşu kaydına 09 numaralı deneydeki 96 doğrulama çıktısı dahildir. Birçok soru aynı bilgiyi sınar. Deneylerin ölçütleri ayrı. Meridian III iki yönü de açıkça öğrendi. Yalnızca kendi panelini geçti.">Nine studies share one Qwen3-8B checkpoint. The 9,396 first-run records include 96 validation outputs in study 09. Many prompts share a fact. Each panel has its own criteria. Meridian III explicitly trained both directions and passed only its own panel.</p>
+<div><p data-tr="01–09 arasındaki deneyler tek bir Qwen3-8B sürümünü kullanıyor. 9.396 ilk koşu kaydına 09 numaralı deneydeki 96 doğrulama çıktısı dahildir. Birçok soru aynı bilgiyi sınar. Deneylerin ölçütleri ayrı. Meridian III iki yönü de açıkça öğrendi. Yalnızca kendi panelini geçti.">Studies 01–09 share one Qwen3-8B checkpoint. The 9,396 first-run records include 96 validation outputs in study 09. Many prompts share a fact. Each panel has its own criteria. Meridian III explicitly trained both directions and passed only its own panel.</p>
 <p data-tr="Atlas Stop ve Atlas Bias aynı bilgisayarda tekrarlandı. 3.072 ek kayıt ilk koşularla bayt bayt eşleşti. Dosya özetleri yerel. Bağımsız tekrar bekliyoruz. Deney tasarımı ve analizde yapay zekâ desteği aldık.">Atlas Stop and Atlas Bias yielded 3,072 additional responses in same-machine reruns. Both raw files matched byte for byte. Hashes were recorded locally. Independent replication is welcome. AI assisted with design and analysis.</p>
 <a class="text" href="https://github.com/yusufcakmak/weight-space-lab#reproduce-the-numbers" data-tr="Sayıları doğrula ↗">Reproduce the numbers ↗</a></div></section>
 <section id="references"><div class="label" data-tr="İLGİLİ ÇALIŞMALAR">RELATED WORK</div><h2 data-tr="Deneylerin araştırma bağlamı">Where these questions come from</h2><p class="sub" data-tr="Bu çalışmalarla ortak sorular soruyoruz. Kullandığımız yöntem ve testler bize ait.">These papers frame our questions. Our interventions and test panels differ from the published methods.</p>

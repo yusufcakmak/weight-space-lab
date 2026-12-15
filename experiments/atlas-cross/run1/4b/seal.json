@@ -1,0 +1,38 @@
+{
+  "epoch": 1797314671.800885,
+  "model": "qwen3.5-4b-mlx-bf16",
+  "study": {
+    "prepare.py": "f14861ca44eab386c2a793cf346db1accb20b2c1034d4be31d40f38ee5044c74",
+    "policy.py": "64206208f786cf4b89aafcec52cd05cb47abe7eac66e11cc0dd7aece00381664",
+    "fit.py": "65c0b05f2026014f78d9c02e2309b2850782b4e3c63909114cb5fde222937c73",
+    "engine.py": "5d841bbb6153c4743b31ffc8e4daa88a6957b5a6a6b97a6a4a14ee394721a70c",
+    "score.py": "60f846590b8dd0545b847e6b67d19ad2592dff51316de4fec193f823ed117672",
+    "test.py": "bfcb188624340cff882fb6122420df505cb7d08704fbcdaec8ab7a57193dee6a",
+    "protocol.md": "05be99fd44b94685927a7b6226f6daf1e3b4aa71ecee26306a41d977d315b088",
+    "history.json": "64a0803e7e71b53246283a410c321bce2fa84ef98a85df4bfaacd03ab75eb34a",
+    "questions.json": "51d2c5bc988146263c90a0860cbed5a95be04bb56aba7b23f60bcee80a77f23f",
+    "answers-key.json": "cced913a77f249f4d5eebabdcc974aadff812c2143ab76c619572ba4361290d7",
+    "blocks.json": "5d2dbd595ad4ebdd3b4475c38234835834dca969531795ca942ee00f6dbb2e02",
+    "calibration.json": "a1cccfd4b79a11ee3867f8c33a21614e7337d59ce39b962ba487b806e0f02fc9"
+  },
+  "weights": {
+    "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "config.json": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+    "model-00001-of-00002.safetensors": "bbf84cddf80989b5a34317031a766816e4b5752468c498b60076cc4380b4aa9e",
+    "model-00002-of-00002.safetensors": "b022545897033ebc19523a3a949e0ebe1837f3e76abe8a991aa2f71e4babe07a",
+    "model.safetensors.index.json": "0d718f2e2c433b1913fdeb7e4ebcdaab291e49137ec806980aecb1e88cf94d9d",
+    "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+    "processor_config.json": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b",
+    "tokenizer.json": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+    "tokenizer_config.json": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182",
+    "video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+    "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+  },
+  "common": "0f3e1e99976ab964587f1fee35d1bd8329a916bb4d53766ae8e8180a96dc16be",
+  "packages": {
+    "numpy": "2.5.4",
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.22.1"
+  }
+}
