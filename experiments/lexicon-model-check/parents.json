@@ -1,0 +1,16 @@
+{
+  "lexicon-column-audit/run1/summary.json": "2e17d859596f4f3fb4852ecceef4a48462dad5ee1b3f10d991b338d32e73e511",
+  "lexicon-column-audit/run1/base.json": "a60b9374454c63616d68951a10594a9e368f180fc86a41f41a543ffb3eb8d9d7",
+  "lexicon-column-audit/run1/lock.json": "5d3dcba7d77a1a5cacf4029b553ea70d88407c81347baee70ec2d2b7b41b4c48",
+  "lexicon-column-audit/run1/audit.json": "f4774c625aeb5cd0e7072d3d2e5cab7eb4aa720881a47ace4d59c942070cf564",
+  "lexicon-cache-crossover/run1/summary.json": "654cfb3685ece37781a2f4f7b9a257575a41c90db3e00567cc7662dfd7399683",
+  "lexicon-cache-crossover/run1/base.json": "ea336b42de3d6d1bcaffdb650235bb2d50a733bd46701cd682aecda5db65430d",
+  "lexicon-cache-crossover/run1/lock.json": "1182e6d5e87e43a8d75f8739c02687cbffa4f6498048e892d6f5e43beaab30a6",
+  "lexicon-cache-crossover/run1/audit.json": "bf62a59468c0ce5a68198accabd4b520ca43071eaf46c6ac989c2b09f8a0b64c",
+  "lexicon-column-audit/vocabulary.json": "b65a051b12ed19a8e4f24f9f0a4759d66e53ff2d42ad90b2c99dfb1e02430429",
+  "lexicon-column-audit/protocol.md": "ff5445a84397469c7e3e0c150cbaa56706ce44237db6a3c0c8841e1657e62501",
+  "lexicon-cache-crossover/protocol.md": "36ddf9dba043cd21bbaabb49a63b0a62e1736104a123a90762fd771870531a64",
+  "lexicon-cache-crossover/batch1/comparison.csv": "22df0b7678206f7f0edfd63b6b7c70115dde736e393d578fae85f20f16a7f212",
+  "lexicon-column-audit/run1/A/sealed.json": "01667ea515048aaa719d2b79f62cef5276f6a4bf1c8d9bca181ad0e786c2345e",
+  "lexicon-column-audit/run1/B/sealed.json": "294d9db7bec39ef4cad9bd914a0dceeac71e09d756120bea9b19ef3d60ca2286"
+}

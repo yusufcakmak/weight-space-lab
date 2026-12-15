@@ -2,6 +2,16 @@
 
 Independent research by [Yusuf Çakmak](https://x.com/yukocan) into small, reversible updates to existing language models.
 
+## We could read all 52 targets. Which answers did we lose?
+
+**Studies 22–24** · Both Qwen models identified the trained code behind every direction using only unrelated questions. A simpler output-layer check tied that result. The fixed intervention improved complete answers from **68 to 87** on 8B and **69 to 81** on 4B, out of 104. It also broke **two** and **seven** previously correct answers, respectively.
+
+[Read the illustrated article](studies/read-vs-repair/ARTICLE.md) · [Compare both models](studies/read-vs-repair/) · [Reproduce the counts without a GPU](studies/read-vs-repair/recount.py) · [Inspect the controls](experiments/lexicon-model-check/cross/answers.csv)
+
+[![On Qwen3.5-4B the 52 trained codes were identifiable. Seven previously correct target answers changed to errors.](studies/read-vs-repair/readout.png)](studies/read-vs-repair/)
+
+On a separate control set, **37/52 stayed 37/52** on 4B. Six answers improved and six regressed. Both checkpoints passed the label test. Only 8B met the full context criterion. The experiment used supervised, reversible interventions during inference and left the stored checkpoints unchanged.
+
 ## Both edits scored 52/52. One broke 31 previously correct answers.
 
 In **Study 17** we fitted 26 ISO language codes separately on two Qwen checkpoints. We changed one word in each prompt to ask for the other language. On **Qwen3.5-4B**, an always-on write lost **31 of 40** native-correct controls. Checking which language was requested first preserved all 40. Both versions scored 52/52 on the target questions.
@@ -69,6 +79,9 @@ Studies 01–09 use the same frozen **Qwen3-8B, 4-bit MLX** checkpoint. The arch
 
 | Study | Why we ran it | What happened | Evidence |
 |---|---|---|---|
+| **24 · [Second-model check](experiments/lexicon-model-check/)** | Does each result hold on Qwen3.5-4B? | 52/52 label matches. One panel missed the context threshold. Six fixes and six losses left controls at 37/52. | [Two-model comparison](studies/read-vs-repair/) |
+| **23 · [Cache crossover](experiments/lexicon-cache-crossover/)** | Can the original continuation preserve more answers? | One 8B control recovered. No gain in languages with both answers correct. | [Answers](experiments/lexicon-cache-crossover/run1/answers.csv) |
+| **22 · [Column audit](experiments/lexicon-column-audit/)** | Can we read a direction’s label, and does context matter? | All 52 identified. Both 8B panels passed the context threshold. | [Direction scores](experiments/lexicon-column-audit/run1/columns.csv) |
 | **17 · [Lexicon Replication](https://yusufcakmak.github.io/weight-space-lab/study-17/)** | Can the procedure work on 26 fresh mappings and a second model? | 51/52 and 52/52 with zero new control losses. No advantage over a matched-size alternative. | [3,432 generations](experiments/lexicon-replication/README.md) |
 | **01 · [Zoro](https://yusufcakmak.github.io/weight-space-lab/zoro.html)** | Could a rank-one change to layer 29 repair a recurring mistake across 24 phrasings? | It fixed 20 answers and broke two controls. Ten examples in the prompt scored one target higher. | [Rejected · 672 answers](experiments/zoro/README.md) |
 | **02 · [Meridian I](https://yusufcakmak.github.io/weight-space-lab/?study=1)** | Could the model store ten new assignments and retrieve them in either direction? | A linear output edit scored 42/50 forward and 0/10 in reverse. The full registry in context scored 50/50 and 10/10. | [Rejected · 700 answers](experiments/meridian/run1/result.json) |

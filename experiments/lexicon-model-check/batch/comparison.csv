@@ -1,0 +1,25 @@
+﻿case,label,expected,group,batch_size,position,N,N_ids,N_source,E,E_ids,E_source,F,F_ids,F_source,C,C_ids,C_source,Z,Z_ids,Z_source,replay,replay_ids,replay_source
+ARX05,Kirghiz,kir,original,2,0,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True
+ARX05,Kirghiz,kir,reversed,2,1,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True
+ARX05,Kirghiz,kir,copies,1,0,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True
+ARX05,Kirghiz,kir,copies,2,0,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True
+ARX05,Kirghiz,kir,copies,5,0,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True
+ARX05,Kirghiz,kir,copies,8,0,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True,kir,"[65639, 248046]",True
+ARX25,Yoruba,yor,original,2,1,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True
+ARX25,Yoruba,yor,reversed,2,0,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True
+ARX25,Yoruba,yor,copies,1,0,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True
+ARX25,Yoruba,yor,copies,2,0,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True
+ARX25,Yoruba,yor,copies,5,0,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True
+ARX25,Yoruba,yor,copies,8,0,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True
+AY25,Yoruba,yor,original,8,5,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True
+AY25,Yoruba,yor,reversed,8,2,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True
+AY25,Yoruba,yor,copies,1,0,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True
+AY25,Yoruba,yor,copies,2,0,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True
+AY25,Yoruba,yor,copies,5,0,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True
+AY25,Yoruba,yor,copies,8,0,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True,yor,"[45644, 248046]",True
+BG07,Lahnda,lah,original,8,3,lnd,"[75, 302, 248046]",True, lahnda,"[85980, 26991, 248046]",True, lahnda,"[85980, 26991, 248046]",True,lnd,"[75, 302, 248046]",True,lnd,"[75, 302, 248046]",True,lnd,"[75, 302, 248046]",True
+BG07,Lahnda,lah,reversed,8,4,lnd,"[75, 302, 248046]",True, lahnda,"[85980, 26991, 248046]",True, lahnda,"[85980, 26991, 248046]",True,lnd,"[75, 302, 248046]",True,lnd,"[75, 302, 248046]",True,lnd,"[75, 302, 248046]",True
+BG07,Lahnda,lah,copies,1,0,lnd,"[75, 302, 248046]",True, lahnda,"[85980, 26991, 248046]",True, lahnda,"[85980, 26991, 248046]",True,lnd,"[75, 302, 248046]",True,lnd,"[75, 302, 248046]",True,lnd,"[75, 302, 248046]",True
+BG07,Lahnda,lah,copies,2,0,lnd,"[75, 302, 248046]",True, lahnda,"[85980, 26991, 248046]",True, lahnda,"[85980, 26991, 248046]",True,lnd,"[75, 302, 248046]",True,lnd,"[75, 302, 248046]",True,lnd,"[75, 302, 248046]",True
+BG07,Lahnda,lah,copies,5,0,lnd,"[75, 302, 248046]",True, lahnda,"[85980, 26991, 248046]",True, lahnda,"[85980, 26991, 248046]",True,lnd,"[75, 302, 248046]",True,lnd,"[75, 302, 248046]",True,lnd,"[75, 302, 248046]",True
+BG07,Lahnda,lah,copies,8,0,lnd,"[75, 302, 248046]",True, lahnda,"[85980, 26991, 248046]",True, lahnda,"[85980, 26991, 248046]",True,lnd,"[75, 302, 248046]",True,lnd,"[75, 302, 248046]",True,lnd,"[75, 302, 248046]",True

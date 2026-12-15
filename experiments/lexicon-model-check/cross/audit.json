@@ -1,0 +1,32 @@
+{
+  "hashes": {
+    "lock.json": "6546824026c7dda0cb4f2adcc799135a782754a61014884174d919a3d4aa990e",
+    "base.json": "c723c397afa9638f19d82756163a727240f14c0c5d0addcfb55e922141d77011",
+    "sealed.json": "067b31702121e2a0f90fc5c2002793255955f4fa42db752c583c3aab2ef1b4cd",
+    "summary.json": "9f8848afc4d7efe650c2418a24ad62cd70fbbaa2bff8cf82f30cdef6c53794a8",
+    "answers.csv": "4e17c14cddf556e5f5e93a13da4b0da9056d4483c953c2c4ea8e2bb3419362f0",
+    "view.json": "992b65cf85d3f4428b43797a0f4e3508e55721269d5e6d0e1d2bba1224a330a9"
+  },
+  "normal": 1106,
+  "decodes": 1106,
+  "parity": 158,
+  "shared_fresh": 53,
+  "sessions": [
+    {
+      "epoch": 1797339648.044178,
+      "seconds": 57.82779633300379,
+      "peak": 9407963924,
+      "generated": 488,
+      "unchanged": true,
+      "restored": true
+    },
+    {
+      "epoch": 1797339836.228124,
+      "seconds": 74.28165016701678,
+      "peak": 9407972696,
+      "generated": 618,
+      "unchanged": true,
+      "restored": true
+    }
+  ]
+}

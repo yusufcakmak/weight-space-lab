@@ -1,0 +1,24 @@
+{
+  "hashes": {
+    "lock.json": "1182e6d5e87e43a8d75f8739c02687cbffa4f6498048e892d6f5e43beaab30a6",
+    "base.json": "ea336b42de3d6d1bcaffdb650235bb2d50a733bd46701cd682aecda5db65430d",
+    "sealed.json": "0283d0cacf31c2126b3dd3241db415a1f1d7ff6c0922fbe49ac82bceec502890",
+    "summary.json": "654cfb3685ece37781a2f4f7b9a257575a41c90db3e00567cc7662dfd7399683",
+    "answers.csv": "d3700d99fce5c039f8202e0b19abe7eadfcae2583be2409c69b0030ac9920c3c",
+    "view.json": "304d2250d4e48926db97a00ac6a9e2064a15b380839ba4bbaa8018f1554474d3"
+  },
+  "normal": 1106,
+  "decodes": 1106,
+  "parity": 158,
+  "shared_fresh": 110,
+  "sessions": [
+    {
+      "epoch": 1797338634.287115,
+      "seconds": 194.52540570800193,
+      "peak": 5280248044,
+      "generated": 1106,
+      "unchanged": true,
+      "restored": true
+    }
+  ]
+}

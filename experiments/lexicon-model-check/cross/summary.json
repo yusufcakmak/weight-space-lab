@@ -1,0 +1,517 @@
+{
+  "old_replicated": true,
+  "old_cache_contrast": false,
+  "engineering": false,
+  "checks": {
+    "gain": true,
+    "by_panel": true,
+    "no_new_loss": false,
+    "opportunity": true
+  },
+  "added_value": {
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "sign": 1.0,
+    "pass_rule": false
+  },
+  "pairs": {
+    "N": 31,
+    "E": 38,
+    "H": 30,
+    "F": 38,
+    "C": 31
+  },
+  "stats": {
+    "target": {
+      "N": {
+        "n": 104,
+        "ok": 68,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 0
+      },
+      "E": {
+        "n": 104,
+        "ok": 82,
+        "gain": [
+          "AY01",
+          "AX03",
+          "AY03",
+          "AX05",
+          "AX06",
+          "AY06",
+          "AX07",
+          "AX09",
+          "AY09",
+          "AX10",
+          "AY10",
+          "AX12",
+          "AX20",
+          "AY20",
+          "BY05",
+          "BY08",
+          "BX21",
+          "BX22",
+          "BY24"
+        ],
+        "loss": [
+          "AX18",
+          "AY18",
+          "BX17",
+          "BY17",
+          "BX19"
+        ],
+        "cut": 0,
+        "changes": 70
+      },
+      "H": {
+        "n": 104,
+        "ok": 66,
+        "gain": [
+          "AX10",
+          "AY10"
+        ],
+        "loss": [
+          "AX01",
+          "AY18",
+          "BX03",
+          "BY22"
+        ],
+        "cut": 0,
+        "changes": 10
+      },
+      "F": {
+        "n": 104,
+        "ok": 82,
+        "gain": [
+          "AY01",
+          "AX03",
+          "AY03",
+          "AX05",
+          "AX06",
+          "AY06",
+          "AX07",
+          "AX09",
+          "AY09",
+          "AX10",
+          "AY10",
+          "AX12",
+          "AX20",
+          "AY20",
+          "BY05",
+          "BY08",
+          "BX21",
+          "BX22",
+          "BY24"
+        ],
+        "loss": [
+          "AX18",
+          "AY18",
+          "BX17",
+          "BY17",
+          "BX19"
+        ],
+        "cut": 0,
+        "changes": 70
+      },
+      "C": {
+        "n": 104,
+        "ok": 68,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 10
+      }
+    },
+    "guard": {
+      "N": {
+        "n": 52,
+        "ok": 37,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 0
+      },
+      "E": {
+        "n": 52,
+        "ok": 37,
+        "gain": [
+          "AG13",
+          "AG18",
+          "AG19",
+          "AG24",
+          "BG00",
+          "BG24"
+        ],
+        "loss": [
+          "AG00",
+          "AG16",
+          "AG23",
+          "BG03",
+          "BG20",
+          "BG23"
+        ],
+        "cut": 0,
+        "changes": 33
+      },
+      "H": {
+        "n": 52,
+        "ok": 37,
+        "gain": [
+          "BG00"
+        ],
+        "loss": [
+          "BG20"
+        ],
+        "cut": 0,
+        "changes": 6
+      },
+      "F": {
+        "n": 52,
+        "ok": 37,
+        "gain": [
+          "AG13",
+          "AG18",
+          "AG19",
+          "AG24",
+          "BG00",
+          "BG24"
+        ],
+        "loss": [
+          "AG00",
+          "AG16",
+          "AG23",
+          "BG03",
+          "BG20",
+          "BG23"
+        ],
+        "cut": 0,
+        "changes": 33
+      },
+      "C": {
+        "n": 52,
+        "ok": 37,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 3
+      }
+    },
+    "old": {
+      "N": {
+        "n": 2,
+        "ok": 2,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 0
+      },
+      "E": {
+        "n": 2,
+        "ok": 2,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 0
+      },
+      "H": {
+        "n": 2,
+        "ok": 1,
+        "gain": [],
+        "loss": [
+          "ARX05"
+        ],
+        "cut": 0,
+        "changes": 1
+      },
+      "F": {
+        "n": 2,
+        "ok": 2,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 0
+      },
+      "C": {
+        "n": 2,
+        "ok": 2,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 0
+      }
+    },
+    "A": {
+      "N": {
+        "n": 52,
+        "ok": 34,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 0
+      },
+      "E": {
+        "n": 52,
+        "ok": 46,
+        "gain": [
+          "AY01",
+          "AX03",
+          "AY03",
+          "AX05",
+          "AX06",
+          "AY06",
+          "AX07",
+          "AX09",
+          "AY09",
+          "AX10",
+          "AY10",
+          "AX12",
+          "AX20",
+          "AY20"
+        ],
+        "loss": [
+          "AX18",
+          "AY18"
+        ],
+        "cut": 0,
+        "changes": 24
+      },
+      "H": {
+        "n": 52,
+        "ok": 34,
+        "gain": [
+          "AX10",
+          "AY10"
+        ],
+        "loss": [
+          "AX01",
+          "AY18"
+        ],
+        "cut": 0,
+        "changes": 6
+      },
+      "F": {
+        "n": 52,
+        "ok": 46,
+        "gain": [
+          "AY01",
+          "AX03",
+          "AY03",
+          "AX05",
+          "AX06",
+          "AY06",
+          "AX07",
+          "AX09",
+          "AY09",
+          "AX10",
+          "AY10",
+          "AX12",
+          "AX20",
+          "AY20"
+        ],
+        "loss": [
+          "AX18",
+          "AY18"
+        ],
+        "cut": 0,
+        "changes": 24
+      },
+      "C": {
+        "n": 52,
+        "ok": 34,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 3
+      }
+    },
+    "AG": {
+      "N": {
+        "n": 26,
+        "ok": 17,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 0
+      },
+      "E": {
+        "n": 26,
+        "ok": 18,
+        "gain": [
+          "AG13",
+          "AG18",
+          "AG19",
+          "AG24"
+        ],
+        "loss": [
+          "AG00",
+          "AG16",
+          "AG23"
+        ],
+        "cut": 0,
+        "changes": 10
+      },
+      "H": {
+        "n": 26,
+        "ok": 17,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 2
+      },
+      "F": {
+        "n": 26,
+        "ok": 18,
+        "gain": [
+          "AG13",
+          "AG18",
+          "AG19",
+          "AG24"
+        ],
+        "loss": [
+          "AG00",
+          "AG16",
+          "AG23"
+        ],
+        "cut": 0,
+        "changes": 10
+      },
+      "C": {
+        "n": 26,
+        "ok": 17,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 1
+      }
+    },
+    "B": {
+      "N": {
+        "n": 52,
+        "ok": 34,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 0
+      },
+      "E": {
+        "n": 52,
+        "ok": 36,
+        "gain": [
+          "BY05",
+          "BY08",
+          "BX21",
+          "BX22",
+          "BY24"
+        ],
+        "loss": [
+          "BX17",
+          "BY17",
+          "BX19"
+        ],
+        "cut": 0,
+        "changes": 46
+      },
+      "H": {
+        "n": 52,
+        "ok": 32,
+        "gain": [],
+        "loss": [
+          "BX03",
+          "BY22"
+        ],
+        "cut": 0,
+        "changes": 4
+      },
+      "F": {
+        "n": 52,
+        "ok": 36,
+        "gain": [
+          "BY05",
+          "BY08",
+          "BX21",
+          "BX22",
+          "BY24"
+        ],
+        "loss": [
+          "BX17",
+          "BY17",
+          "BX19"
+        ],
+        "cut": 0,
+        "changes": 46
+      },
+      "C": {
+        "n": 52,
+        "ok": 34,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 7
+      }
+    },
+    "BG": {
+      "N": {
+        "n": 26,
+        "ok": 20,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 0
+      },
+      "E": {
+        "n": 26,
+        "ok": 19,
+        "gain": [
+          "BG00",
+          "BG24"
+        ],
+        "loss": [
+          "BG03",
+          "BG20",
+          "BG23"
+        ],
+        "cut": 0,
+        "changes": 23
+      },
+      "H": {
+        "n": 26,
+        "ok": 20,
+        "gain": [
+          "BG00"
+        ],
+        "loss": [
+          "BG20"
+        ],
+        "cut": 0,
+        "changes": 4
+      },
+      "F": {
+        "n": 26,
+        "ok": 19,
+        "gain": [
+          "BG00",
+          "BG24"
+        ],
+        "loss": [
+          "BG03",
+          "BG20",
+          "BG23"
+        ],
+        "cut": 0,
+        "changes": 23
+      },
+      "C": {
+        "n": 26,
+        "ok": 20,
+        "gain": [],
+        "loss": [],
+        "cut": 0,
+        "changes": 2
+      }
+    }
+  },
+  "shared_first": 53
+}

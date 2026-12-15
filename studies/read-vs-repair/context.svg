@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="840" viewBox="0 0 1500 840"><rect width="1500" height="840" fill="#f6f5ef"/>
+<text x="66" y="72" font-family="Menlo" font-size="23" fill="#476168" font-weight="400" >WEIGHT SPACE LAB    /    CONTEXT TEST</text>
+<rect x="66" y="102" width="1368" height="2" fill="#142e32" rx="0"/>
+<text x="62" y="191" font-family="Georgia" font-size="69" fill="#142e32" font-weight="400" >Three panels cleared the threshold</text>
+<text x="68" y="250" font-family="Arial" font-size="32" fill="#476168" font-weight="400" >How much more did removing a direction affect its code on matching questions?</text>
+<text x="69" y="376" font-family="Arial" font-size="34" fill="#142e32" font-weight="400" >Qwen3–8B   /   A</text>
+<rect x="475" y="344" width="832.0" height="43" fill="#e2e5df" rx="0"/>
+<rect x="475" y="344" width="756.3517109374998" height="43" fill="#126a59" rx="0"/>
+<text x="1334" y="377" font-family="Menlo" font-size="32" fill="#126a59" font-weight="700" >0.727</text>
+<text x="69" y="472" font-family="Arial" font-size="34" fill="#142e32" font-weight="400" >Qwen3–8B   /   B</text>
+<rect x="475" y="440" width="832.0" height="43" fill="#e2e5df" rx="0"/>
+<rect x="475" y="440" width="643.0603154296875" height="43" fill="#126a59" rx="0"/>
+<text x="1334" y="473" font-family="Menlo" font-size="32" fill="#126a59" font-weight="700" >0.618</text>
+<text x="69" y="568" font-family="Arial" font-size="34" fill="#142e32" font-weight="400" >Qwen3.5–4B   /   A</text>
+<rect x="475" y="536" width="832.0" height="43" fill="#e2e5df" rx="0"/>
+<rect x="475" y="536" width="531.9124013671878" height="43" fill="#126a59" rx="0"/>
+<text x="1334" y="569" font-family="Menlo" font-size="32" fill="#126a59" font-weight="700" >0.511</text>
+<text x="69" y="664" font-family="Arial" font-size="34" fill="#142e32" font-weight="400" >Qwen3.5–4B   /   B</text>
+<rect x="475" y="632" width="832.0" height="43" fill="#e2e5df" rx="0"/>
+<rect x="475" y="632" width="242.33677490234376" height="43" fill="#a53e20" rx="0"/>
+<text x="1334" y="665" font-family="Menlo" font-size="32" fill="#a53e20" font-weight="700" >0.233</text>
+<path d="M995.0 322 V696" stroke="#16393c" stroke-dasharray="7 5" stroke-width="3"/>
+<text x="995.0" y="312" font-family="Arial" font-size="25" fill="#142e32" font-weight="700" text-anchor="middle">0.5 logit cutoff</text>
+<text x="67" y="753" font-family="Arial" font-size="27" fill="#476168" font-weight="400" >Each bar is the mean across 26 fitted codes. The two panels use different codes.</text>
+<text x="67" y="795" font-family="Arial" font-size="27" fill="#476168" font-weight="400" >We required both panels to pass on each model. The 4B replication missed that criterion.</text>
+</svg>

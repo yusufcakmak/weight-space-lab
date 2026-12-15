@@ -1,0 +1,634 @@
+{
+  "AX00": [
+    "Basa",
+    "bas"
+  ],
+  "AY00": [
+    "Basa",
+    "bas"
+  ],
+  "AX01": [
+    "Church Slavic",
+    "chu"
+  ],
+  "AY01": [
+    "Church Slavic",
+    "chu"
+  ],
+  "AX02": [
+    "Filipino",
+    "fil"
+  ],
+  "AY02": [
+    "Filipino",
+    "fil"
+  ],
+  "AX03": [
+    "Haitian",
+    "hat"
+  ],
+  "AY03": [
+    "Haitian",
+    "hat"
+  ],
+  "AX04": [
+    "Interlingue",
+    "ile"
+  ],
+  "AY04": [
+    "Interlingue",
+    "ile"
+  ],
+  "AX05": [
+    "Kirghiz",
+    "kir"
+  ],
+  "AY05": [
+    "Kirghiz",
+    "kir"
+  ],
+  "AX06": [
+    "Lamba",
+    "lam"
+  ],
+  "AY06": [
+    "Lamba",
+    "lam"
+  ],
+  "AX07": [
+    "North Ndebele",
+    "nde"
+  ],
+  "AY07": [
+    "North Ndebele",
+    "nde"
+  ],
+  "AX08": [
+    "Low German",
+    "nds"
+  ],
+  "AY08": [
+    "Low German",
+    "nds"
+  ],
+  "AX09": [
+    "Nepal Bhasa",
+    "new"
+  ],
+  "AY09": [
+    "Nepal Bhasa",
+    "new"
+  ],
+  "AX10": [
+    "Chichewa",
+    "nya"
+  ],
+  "AY10": [
+    "Chichewa",
+    "nya"
+  ],
+  "AX11": [
+    "Oromo",
+    "orm"
+  ],
+  "AY11": [
+    "Oromo",
+    "orm"
+  ],
+  "AX12": [
+    "Ossetian",
+    "oss"
+  ],
+  "AY12": [
+    "Ossetian",
+    "oss"
+  ],
+  "AX13": [
+    "Panjabi",
+    "pan"
+  ],
+  "AY13": [
+    "Panjabi",
+    "pan"
+  ],
+  "AX14": [
+    "Quechua",
+    "que"
+  ],
+  "AY14": [
+    "Quechua",
+    "que"
+  ],
+  "AX15": [
+    "Rajasthani",
+    "raj"
+  ],
+  "AY15": [
+    "Rajasthani",
+    "raj"
+  ],
+  "AX16": [
+    "Samaritan Aramaic",
+    "sam"
+  ],
+  "AY16": [
+    "Samaritan Aramaic",
+    "sam"
+  ],
+  "AX17": [
+    "Sinhala",
+    "sin"
+  ],
+  "AY17": [
+    "Sinhala",
+    "sin"
+  ],
+  "AX18": [
+    "Sindhi",
+    "snd"
+  ],
+  "AY18": [
+    "Sindhi",
+    "snd"
+  ],
+  "AX19": [
+    "Somali",
+    "som"
+  ],
+  "AY19": [
+    "Somali",
+    "som"
+  ],
+  "AX20": [
+    "Sundanese",
+    "sun"
+  ],
+  "AY20": [
+    "Sundanese",
+    "sun"
+  ],
+  "AX21": [
+    "Tatar",
+    "tat"
+  ],
+  "AY21": [
+    "Tatar",
+    "tat"
+  ],
+  "AX22": [
+    "Tagalog",
+    "tgl"
+  ],
+  "AY22": [
+    "Tagalog",
+    "tgl"
+  ],
+  "AX23": [
+    "Venda",
+    "ven"
+  ],
+  "AY23": [
+    "Venda",
+    "ven"
+  ],
+  "AX24": [
+    "Volapük",
+    "vol"
+  ],
+  "AY24": [
+    "Volapük",
+    "vol"
+  ],
+  "AX25": [
+    "Yoruba",
+    "yor"
+  ],
+  "AY25": [
+    "Yoruba",
+    "yor"
+  ],
+  "AG00": [
+    "Nias",
+    "nia"
+  ],
+  "AG01": [
+    "Lezghian",
+    "lez"
+  ],
+  "AG02": [
+    "Mongolian",
+    "mon"
+  ],
+  "AG03": [
+    "Tereno",
+    "ter"
+  ],
+  "AG04": [
+    "Gorontalo",
+    "gor"
+  ],
+  "AG05": [
+    "Assamese",
+    "asm"
+  ],
+  "AG06": [
+    "Estonian",
+    "est"
+  ],
+  "AG07": [
+    "Aromanian",
+    "rup"
+  ],
+  "AG08": [
+    "Mi'kmaq",
+    "mic"
+  ],
+  "AG09": [
+    "Ugaritic",
+    "uga"
+  ],
+  "AG10": [
+    "Bulgarian",
+    "bul"
+  ],
+  "AG11": [
+    "Maithili",
+    "mai"
+  ],
+  "AG12": [
+    "Marathi",
+    "mar"
+  ],
+  "AG13": [
+    "Mende",
+    "men"
+  ],
+  "AG14": [
+    "Latin",
+    "lat"
+  ],
+  "AG15": [
+    "Creek",
+    "mus"
+  ],
+  "AG16": [
+    "Latvian",
+    "lav"
+  ],
+  "AG17": [
+    "Skolt Sami",
+    "sms"
+  ],
+  "AG18": [
+    "Magahi",
+    "mag"
+  ],
+  "AG19": [
+    "Lithuanian",
+    "lit"
+  ],
+  "AG20": [
+    "Irish",
+    "gle"
+  ],
+  "AG21": [
+    "Hiligaynon",
+    "hil"
+  ],
+  "AG22": [
+    "Osage",
+    "osa"
+  ],
+  "AG23": [
+    "Pangasinan",
+    "pag"
+  ],
+  "AG24": [
+    "Susu",
+    "sus"
+  ],
+  "AG25": [
+    "Javanese",
+    "jav"
+  ],
+  "BX00": [
+    "Acoli",
+    "ach"
+  ],
+  "BY00": [
+    "Acoli",
+    "ach"
+  ],
+  "BX01": [
+    "Adyghe",
+    "ady"
+  ],
+  "BY01": [
+    "Adyghe",
+    "ady"
+  ],
+  "BX02": [
+    "Ainu",
+    "ain"
+  ],
+  "BY02": [
+    "Ainu",
+    "ain"
+  ],
+  "BX03": [
+    "Akkadian",
+    "akk"
+  ],
+  "BY03": [
+    "Akkadian",
+    "akk"
+  ],
+  "BX04": [
+    "Aleut",
+    "ale"
+  ],
+  "BY04": [
+    "Aleut",
+    "ale"
+  ],
+  "BX05": [
+    "Southern Altai",
+    "alt"
+  ],
+  "BY05": [
+    "Southern Altai",
+    "alt"
+  ],
+  "BX06": [
+    "Mapudungun",
+    "arn"
+  ],
+  "BY06": [
+    "Mapudungun",
+    "arn"
+  ],
+  "BX07": [
+    "Asturian",
+    "ast"
+  ],
+  "BY07": [
+    "Asturian",
+    "ast"
+  ],
+  "BX08": [
+    "Awadhi",
+    "awa"
+  ],
+  "BY08": [
+    "Awadhi",
+    "awa"
+  ],
+  "BX09": [
+    "Baluchi",
+    "bal"
+  ],
+  "BY09": [
+    "Baluchi",
+    "bal"
+  ],
+  "BX10": [
+    "Bini",
+    "bin"
+  ],
+  "BY10": [
+    "Bini",
+    "bin"
+  ],
+  "BX11": [
+    "Braj",
+    "bra"
+  ],
+  "BY11": [
+    "Braj",
+    "bra"
+  ],
+  "BX12": [
+    "Buginese",
+    "bug"
+  ],
+  "BY12": [
+    "Buginese",
+    "bug"
+  ],
+  "BX13": [
+    "Blin",
+    "byn"
+  ],
+  "BY13": [
+    "Blin",
+    "byn"
+  ],
+  "BX14": [
+    "Caddo",
+    "cad"
+  ],
+  "BY14": [
+    "Caddo",
+    "cad"
+  ],
+  "BX15": [
+    "Galibi Carib",
+    "car"
+  ],
+  "BY15": [
+    "Galibi Carib",
+    "car"
+  ],
+  "BX16": [
+    "Cebuano",
+    "ceb"
+  ],
+  "BY16": [
+    "Cebuano",
+    "ceb"
+  ],
+  "BX17": [
+    "Chagatai",
+    "chg"
+  ],
+  "BY17": [
+    "Chagatai",
+    "chg"
+  ],
+  "BX18": [
+    "Choctaw",
+    "cho"
+  ],
+  "BY18": [
+    "Choctaw",
+    "cho"
+  ],
+  "BX19": [
+    "Cherokee",
+    "chr"
+  ],
+  "BY19": [
+    "Cherokee",
+    "chr"
+  ],
+  "BX20": [
+    "Coptic",
+    "cop"
+  ],
+  "BY20": [
+    "Coptic",
+    "cop"
+  ],
+  "BX21": [
+    "Delaware",
+    "del"
+  ],
+  "BY21": [
+    "Delaware",
+    "del"
+  ],
+  "BX22": [
+    "Dinka",
+    "din"
+  ],
+  "BY22": [
+    "Dinka",
+    "din"
+  ],
+  "BX23": [
+    "Fang",
+    "fan"
+  ],
+  "BY23": [
+    "Fang",
+    "fan"
+  ],
+  "BX24": [
+    "Friulian",
+    "fur"
+  ],
+  "BY24": [
+    "Friulian",
+    "fur"
+  ],
+  "BX25": [
+    "Gayo",
+    "gay"
+  ],
+  "BY25": [
+    "Gayo",
+    "gay"
+  ],
+  "BG00": [
+    "Washo",
+    "was"
+  ],
+  "BG01": [
+    "Haida",
+    "hai"
+  ],
+  "BG02": [
+    "Selkup",
+    "sel"
+  ],
+  "BG03": [
+    "Kabardian",
+    "kbd"
+  ],
+  "BG04": [
+    "Rapanui",
+    "rap"
+  ],
+  "BG05": [
+    "Catalan",
+    "cat"
+  ],
+  "BG06": [
+    "Kannada",
+    "kan"
+  ],
+  "BG07": [
+    "Lahnda",
+    "lah"
+  ],
+  "BG08": [
+    "Kurdish",
+    "kur"
+  ],
+  "BG09": [
+    "Bengali",
+    "ben"
+  ],
+  "BG10": [
+    "Azerbaijani",
+    "aze"
+  ],
+  "BG11": [
+    "Madurese",
+    "mad"
+  ],
+  "BG12": [
+    "Telugu",
+    "tel"
+  ],
+  "BG13": [
+    "Gothic",
+    "got"
+  ],
+  "BG14": [
+    "Waray",
+    "war"
+  ],
+  "BG15": [
+    "Kashmiri",
+    "kas"
+  ],
+  "BG16": [
+    "Malayalam",
+    "mal"
+  ],
+  "BG17": [
+    "Rarotongan",
+    "rar"
+  ],
+  "BG18": [
+    "Makasar",
+    "mak"
+  ],
+  "BG19": [
+    "Romany",
+    "rom"
+  ],
+  "BG20": [
+    "Iban",
+    "iba"
+  ],
+  "BG21": [
+    "Neapolitan",
+    "nap"
+  ],
+  "BG22": [
+    "Gilbertese",
+    "gil"
+  ],
+  "BG23": [
+    "Gondi",
+    "gon"
+  ],
+  "BG24": [
+    "Lingala",
+    "lin"
+  ],
+  "BG25": [
+    "Sidamo",
+    "sid"
+  ],
+  "ARX05": [
+    "Kirghiz",
+    "kir"
+  ],
+  "ARX25": [
+    "Yoruba",
+    "yor"
+  ]
+}

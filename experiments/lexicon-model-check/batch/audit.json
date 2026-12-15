@@ -1,0 +1,36 @@
+{
+  "test_cases": {
+    "ARX05": {
+      "source_mismatch": [],
+      "reordered_difference": [],
+      "copies_vs_source": [],
+      "unequal_copies": [],
+      "varied_across_sizes": []
+    },
+    "ARX25": {
+      "source_mismatch": [],
+      "reordered_difference": [],
+      "copies_vs_source": [],
+      "unequal_copies": [],
+      "varied_across_sizes": []
+    },
+    "AY25": {
+      "source_mismatch": [],
+      "reordered_difference": [],
+      "copies_vs_source": [],
+      "unequal_copies": [],
+      "varied_across_sizes": []
+    },
+    "BG07": {
+      "source_mismatch": [],
+      "reordered_difference": [],
+      "copies_vs_source": [],
+      "unequal_copies": [],
+      "varied_across_sizes": []
+    }
+  },
+  "normal": 624,
+  "generated": 624,
+  "observations_sha": "0e372795cad12d64d417d10d047821e4ae65b844dbe4da5a114eddfd2f902b78",
+  "table_sha": "e3b74baac3237259860787349e9080a4e318d33ccd736eeb8fd3fcfdfde5a640"
+}

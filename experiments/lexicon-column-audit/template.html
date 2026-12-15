@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bir yönü çıkarınca | Weight Space Lab 22</title>
+<style>
+:root{--bg:#f6f5ef;--ink:#152d31;--sub:#4c6263;--line:#d0d7ce;--green:#086553;--red:#a6351e;--tan:#efd6bc}*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0}main{max-width:1120px;margin:auto;padding:0 28px 50px}
+header,footer,nav,.tools,.key{display:flex;gap:14px;flex-wrap:wrap;align-items:center}header{justify-content:space-between;padding:24px 0;border-bottom:1px solid var(--ink)}.mono,header,code,.tag,small,dt{font:600 12px/1.45 ui-monospace,Menlo,monospace;letter-spacing:.035em}header strong{font-size:15px}header span,small,dt,.key{color:var(--sub)}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em;line-height:1.04;text-wrap:balance;margin:18px 0}
+h1{font-size:clamp(34px,5.35vw,68px)}h2{font-size:clamp(28px,3vw,40px)}p{margin:8px 0;max-width:75ch}article{padding:38px 0 30px}.intro{font-size:18px;max-width:72ch}.tag{color:var(--red);display:inline-block;border-bottom:2px solid;padding-bottom:4px}
+section{border-top:1px solid var(--line);padding:24px 0}.compare{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--ink);margin:24px 0 14px;gap:28px;padding:20px 0}
+.bar{display:grid;grid-template-columns:62px 1fr 50px;gap:9px;align-items:center;margin:8px 0;font-size:14px}
+.track{height:10px;background:#dedfd8}.fill{height:100%;background:#788889}.E .fill{background:var(--green)}.H .fill{background:#a88e73}.bar b{text-align:right;font-variant-numeric:tabular-nums}.E{color:var(--green);font-weight:700}.desc{color:var(--sub);font-size:14px}.tools{margin:22px 0 12px;justify-content:space-between}nav{gap:6px}
+button,select{color:var(--ink);font:inherit;font-size:14px;border:1px solid #9aa9a6;border-radius:5px;padding:8px 11px;background:transparent;cursor:pointer}button:hover,select:hover{border-color:var(--ink)}button[aria-pressed=true],button.active{color:white;background:var(--ink)}:focus-visible{outline:3px solid #aa641e;outline-offset:2px}
+.key{gap:12px;font-size:13px}.key i{display:inline-block;vertical-align:middle;margin-right:3px;width:12px;height:12px}
+.good{background:#cce9da;color:#084937}.bad{background:#e6e3dc;color:#584e48}.lost{background:#fad1bd;color:#8e2815}.mark{background:#fcdeb0;color:#7f4200}
+.grid{display:grid;grid-template-columns:minmax(0,1.56fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:14px}
+aside{background:#fffef9;border:1px solid var(--line);padding:20px;position:sticky;top:10px;border-top:3px solid var(--ink)}
+aside h3{margin:0 0 8px}aside small{display:block;margin-top:15px}blockquote{font:18px/1.33 Georgia,serif;margin:10px 0 14px;overflow-wrap:anywhere}
+table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;font-variant-numeric:tabular-nums;text-align:center}th,td{padding:4px;overflow-wrap:anywhere}th:first-child,td:first-child{text-align:left;width:39%}th{font-size:12px;color:var(--sub);font-weight:500}
+tr{border-bottom:1px solid var(--line)}td button{border:0;width:100%;padding:6px 4px;text-align:left;line-height:1.24;overflow-wrap:anywhere}.cell{font:600 13px ui-monospace,monospace;border-radius:3px;display:block;padding:6px 1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.raw td,.raw th{padding:7px 2px}.raw code{white-space:pre-wrap;overflow-wrap:anywhere}.raw td:first-child,.raw th:first-child{width:31%}.raw th:last-child{width:30%}a{color:var(--green);text-underline-offset:3px}footer{font-size:14px;border-top:1px solid var(--ink);padding-top:18px}#count{display:block;margin-top:12px}
+@media(max-width:820px){.grid,.compare{grid-template-columns:1fr;gap:16px}aside{position:static;grid-row:1}main{padding:0 15px 32px}article{padding:24px 0 20px}header{padding:16px 0;gap:5px}.intro{font-size:16px}aside{padding:12px}.cell{font-size:12px}td,th{padding:3px 1px}td button{font-size:13px}.panel{max-height:420px;overflow:auto}.panel th{position:sticky;top:0;background:var(--bg)}.compare{padding:18px 0}nav button{padding:8px}nav{gap:4px}}
+
+.tag{color:#345966}.headline{display:grid;grid-template-columns:1.5fr 1fr;gap:26px;align-items:center}
+.result{padding:24px;background:var(--ink);color:white}.result b{font:clamp(36px,4.8vw,58px)/1.1 Georgia}.result .sub{color:#b9d5d0}.result hr{border:0;border-top:1px solid #526665;margin:17px 0}
+.key{gap:16px;margin:12px 0}.key b{font-size:14px}.ok{color:var(--green)}.no{color:var(--red)}
+.metrics{border-block:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:20px 0}.metrics h3{font-size:16px;margin:0 0 10px}
+.bar{grid-template-columns:minmax(145px,1.1fr) 1fr 46px}.bar b{font-size:14px}.metrics .E .fill{background:#007e6b}
+svg{display:block;width:100%;height:auto;touch-action:manipulation}svg text{font:12px ui-monospace,monospace;fill:#415b5c}svg .sel{font-weight:800;fill:#9a301b}
+.legend{display:flex;gap:7px;align-items:center;font:12px ui-monospace,monospace;margin-bottom:9px}.scale{height:9px;width:130px;background:linear-gradient(90deg,#c75b32,#f6f5ef,#00635d)}
+.rankrow{display:grid;grid-template-columns:40px 1fr 56px;align-items:center;margin:8px 0;gap:5px}
+.rankrow span{font-weight:600;font-size:14px;text-align:right}.rankrow>i{background:var(--line);height:8px}.rankrow i i{height:100%;display:block;background:#477879}
+.field{padding:12px 0;border-bottom:1px solid var(--line)}.field>p{font-size:14px}.field strong{font-size:21px}
+#pick{width:100%;background:#fbfaf7;font-size:16px}aside{top:12px}
+.raw td,.raw th{padding:8px 3px}.raw th:first-child,.raw td:first-child{width:36%}.raw th:last-child{width:21%}
+#chart{width:100%}.strip{display:flex;justify-content:space-between;align-items:center;gap:9px;flex-wrap:wrap}.strip nav{gap:8px}p+p{margin-top:12px}
+@media(max-width:820px){.headline,.metrics{grid-template-columns:1fr;gap:14px}.matrixwrap{grid-row:1}aside{grid-row:2}.result{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:16px}.result hr{display:none}.bar{font-size:13px;grid-template-columns:minmax(130px,1fr) minmax(45px,1fr) 42px}.bar b{font-size:13px}.grid{display:flex;flex-direction:column}.grid>*{width:100%}.legend{font-size:11px}svg text{font-size:13px}.matrixwrap p{font-size:13px}.raw{font-size:13px}}
+</style></head><body><main>
+<header><strong>WEIGHT SPACE LAB &nbsp; / &nbsp; 22</strong><span>QWEN3-8B &nbsp; · &nbsp; 4-BIT &nbsp; · &nbsp; L30</span></header>
+<article class="headline"><div>
+<div class="tag">İKİ PANEL &nbsp; / &nbsp; 52 EĞİTİLMİŞ YÖN</div>
+<h1>Bir yönü çıkarınca hangi kod zayıflıyor?</h1>
+<p class="intro">@@LEDE@@</p></div>
+<div class="result" id="big"></div></article>
+<section><small>01 &nbsp; / &nbsp; KODU BULMA</small>
+<h2>2.598 aday arasından tek bir seçim</h2>
+<p>Modele altısı aritmetik, altısı gündelik bilgiden 12 soru sorduk. Örneğin, “Hangi hayvanın tüyleri vardır, kızılgerdan mı alabalık mı?” Bu sorularda hiçbir dil adı veya hedef kod geçmiyor.</p>
+<p>26 yönü birleştirdik. Sonra her seferinde bir yönü çıkarıp vektörün uzunluğunu eski değerine getirdik. Modelin ilk adımda her üç harfli adaya verdiği ham puanı ölçtük. Ortalama puanı en çok düşen kodu seçtik.</p>
+<div class="metrics" id="compare"></div>
+<p id="rule" class="desc"></p>
+<p>@@BASELINE@@</p></section>
+<section><div class="strip"><small>02 &nbsp; / &nbsp; 26 × 26 ETKİ MATRİSİ</small><nav><button data-p="A" aria-pressed="true">Grup A</button><button data-p="B" aria-pressed="false">Grup B</button></nav></div>
+<h2>Her satırda bir yön eksik</h2>
+<p>Satır etiketi, çıkarılan yönün eğitim kodu. Sütun, puanını ölçtüğümüz kod. Yeşil, yön çıkarılınca o kodun puanının düştüğünü gösteriyor. Turuncu, yükseldiğini gösteriyor. Bir satıra dokunarak diğer adayları inceleyebilirsin.</p>
+<div class="grid"><div class="matrixwrap">
+<div class="legend"><span>Artış</span><span class="scale"></span><span>Düşüş</span><span id="range"></span></div>
+<div id="chart"></div>
+<p class="desc" id="hover">Hücrenin üzerine gelerek değeri görebilirsin.</p>
+<p class="desc">Matris yalnızca bu grubun 26 eğitim kodunu gösteriyor. Sıralama, sözlükteki tek token olan 2.598 küçük harfli üçlü arasından hesaplandı.</p></div>
+<aside><label class="mono" for="pick">Çıkarılan yön</label><select id="pick"></select><div id="detail" aria-live="polite"></div></aside></div></section>
+<section>
+<small>03 &nbsp; / &nbsp; BAĞLAM KONTROLÜ</small>
+<h2>İlgili dil sorulunca etki büyüyor mu?</h2>
+<p>Her kod için iki yeni İngilizce dil sorusu sorduk. Bir kodun kendi yönünü çıkarmanın etkisini, diğer 25 yönü ayrı ayrı çıkarmaya göre ölçtük. Ardından aynı kodun diğer 50 dil sorusundaki etkisini çıkardık. Böylece her soruda benzer ölçüde yükselen bir kodu ayırt edebiliyoruz.</p>
+<table class="raw" id="ctx"><thead><tr><th>Ortalama puan etkisi</th><th>Grup A</th><th>Grup B</th></tr></thead><tbody></tbody></table>
+<p>@@CONTEXT@@</p>
+<p class="desc">Ölçüt her iki grupta hem ilgili sorudaki etkinin hem de net farkın en az 0,5 puan olmasıydı. Ayrıca en az 20 yönde pozitif fark, her iki soru kalıbında pozitif ortalama ve her iki eşleştirme testinde p ≤ 0,005 gerekiyordu.</p>
+</section>
+<section>
+<small>04 &nbsp; / &nbsp; TAM YANITLAR</small>
+<h2>Model kaç soruyu doğru yanıtladı?</h2>
+<p>Her gruptaki 52 dil sorusunu ayrıca yanıt sonuna kadar çalıştırdık. Ölçüt, altı token içinde normal bitiş ve çevresindeki boşluklar çıkarıldığında yalnızca beklenen üç küçük harfin yazılmasıydı.</p>
+<table class="raw" id="natural"><thead><tr><th>Koşul</th><th>Grup A</th><th>Grup B</th></tr></thead><tbody></tbody></table>
+<p id="integrity"></p>
+<p class="desc">A grubunda önceki deneyde eğitilen 26 yönü yeniden oluşturduk. B grubunda farklı 26 hedefle aynı algoritmayı yeniden çalıştırdık. İki grup aynı modeli ve soru kalıplarını kullanıyor. Müdahale L30 katmanında son istem konumundaki MLP çıkışına uygulandı. Diskteki model ağırlıkları değişmedi.</p>
+</section>
+<footer><a href="../README.md">Araştırma notları</a><a href="../protocol.md">Önceden sabitlenen ölçütler</a><a href="columns.csv">52 yön · CSV</a><a href="answers.csv">520 yanıt · CSV</a><a href="summary.json">Bütün puanlar</a><a href="audit.json">Doğrulama</a><a href="lock.json">Girdi özetleri</a></footer>
+</main><script>
+const {study:S,extra:X,audit:A}=@@DATA@@,M=S.panels;
+const $=s=>document.querySelector(s),panels=['A','B'],fmt=(x,n=2)=>x.toLocaleString('tr-TR',{minimumFractionDigits:n,maximumFractionDigits:n}),word=s=>s||'eşitlik';
+const row=(s,f)=>'<tr><td>'+s+'</td>'+panels.map(a=>'<td>'+f(M[a])+'</td>').join('')+'</tr>';
+const status=b=>b?'Geçti':'Geçmedi';
+$('#big').innerHTML=panels.map(a=>'<div><div class="sub">Grup '+a+' · İlk sırada</div><b>'+M[a].hits.omission+' / 26</b></div>').join('<hr>');
+const names={omission:'Yönü çıkararak',direct:'Doğrudan okuma',linear:'Farkı doğrudan okuma'};
+$('#compare').innerHTML=panels.map(a=>'<div><h3>Grup '+a+'</h3>'+Object.keys(names).map((k,j)=>'<div class="bar '+(j===0?'E':'')+'"><span>'+names[k]+'</span><div class="track"><div class="fill" style="width:'+100*M[a].hits[k]/26+'%"></div></div><b>'+M[a].hits[k]+'/26</b></div>').join('')+'<p class="desc">İlk beş içinde '+M[a].hits.top5+'/26 · Ortanca sıra '+fmt(M[a].median_rank,1)+'</p></div>').join('');
+$('#rule').textContent='Ölçüt '+status(S.recovery).toLocaleLowerCase('tr')+'. Her grupta en az 13 doğru ilk seçim ve p ≤ 0,005 gerekiyordu. 99.999 rastgele eşleştirmeye karşı A için p = '+fmt(M.A.p_alignment,5)+', B için p = '+fmt(M.B.p_alignment,5)+'. Bu sayılar yalnızca kodlarla yönlerin eşleşmesini sınar.';
+$('#ctx tbody').innerHTML=row('İlgili sorular',r=>fmt(r.own))+row('Diğer sorular',r=>fmt(r.elsewhere))+row('Net fark',r=>'<b>'+fmt(r.adjusted)+'</b>')+row('Pozitif fark',r=>r.positive+'/26')+row('Net fark için p',r=>fmt(r.p_context,5))+row('Karar',r=>status(r.context));
+$('#natural tbody').innerHTML=['N','E','H'].map((k,i)=>row(['Orijinal model','Sabit vektör','Karıştırılmış vektör'][i],r=>r.complete_responses[k].ok+'/52')).join('')+row('Düzeltilen yanıt',r=>r.complete_responses.E.gained)+row('Yeni hata',r=>r.complete_responses.E.lost);
+$('#integrity').textContent='520 üretimin '+A.panels.reduce((n,p)=>n+p.normal_stops,0)+' tanesi normal tamamlandı. 104 dil sorusunun tamamında hem sıfır vektör hem de müdahalenin kaldırılması orijinal modelle aynı token dizisini verdi. Matrisin ilk token’ı '+A.panels.reduce((n,p)=>n+p.first_matches,0)+'/520 defa tam üretimin ilk token’ıyla eşleşti.';
+let a='A',index=0;
+const scale=Math.max(...panels.flatMap(k=>X[k].matrix.flat().map(Math.abs)));
+const blend=v=>{
+ const b=[246,245,239],to=v>0?[0,99,93]:[199,91,50],t=Math.sqrt(Math.abs(v)/scale);
+ return 'rgb('+b.map((x,k)=>Math.round(x*(1-t)+to[k]*t)).join(',')+')';
+};
+$('#range').textContent='±'+fmt(scale)+' · karekök ölçeği';
+function render(){
+ const data=X[a],rows=M[a].rows,r=rows[index];$('#pick').value=String(index);
+ let html='<svg viewBox="0 0 580 582" role="img" aria-label="Satırlar çıkarılan yön, sütunlar ölçülen kod">';
+ rows.forEach((row,i)=>{
+ const y=41+20.5*i;
+ html+='<text x="34" y="'+(y+14)+'" text-anchor="end" class="'+(i===index?'sel':'')+'">'+row.correct+'</text>';
+ html+='<text transform="translate('+(y+14)+' 34) rotate(-90)" class="'+(i===index?'sel':'')+'">'+row.correct+'</text>';
+ data.matrix[i].forEach((v,j)=>{
+ html+='<rect x="'+(41+20.5*j)+'" y="'+y+'" width="19.5" height="19.5" fill="'+blend(v)+'" style="cursor:pointer" data-i="'+i+'" data-j="'+j+'"/>';
+ });
+ });
+ html+='<rect x="39" y="'+(40+20.5*index)+'" width="536" height="21" fill="none" stroke="#142d31" stroke-width="1.7" pointer-events="none"/></svg>';
+ $('#chart').innerHTML=html;
+ const values=data.top[index];const max=Math.max(...values.map(Math.abs),0.001);
+ $('#detail').innerHTML='<div class="field"><strong class="'+(r.predicted===r.correct?'ok':'no')+'">'+r.correct+' → '+word(r.predicted)+'</strong><p>Beklenen kodun sırası <b>'+r.rank+' / 2.598</b></p></div><small>En çok puan kaybedenler</small>'+r.top5.map((t,i)=>'<div class="rankrow"><code>'+t+'</code><i><i style="width:'+100*Math.abs(values[i])/max+'%;background:'+(t===r.correct?'#0e6a57':'#7c9997')+'"></i></i><span>'+fmt(values[i],3)+'</span></div>').join('')+
+ '<div class="field"><p>Yönü doğrudan okuyunca <b>'+word(r.direct)+'</b>, farkı okuyunca <b>'+word(r.linear)+'</b> ilk sırada.</p></div><div class="field"><p>İlgili sorulardaki etki <b>'+fmt(r.own)+'</b><br>Diğer sorulardaki etki <b>'+fmt(r.elsewhere)+'</b><br>Net fark <b>'+fmt(r.adjusted)+'</b></p></div>';
+ hover(index,index)
+}
+function hover(i,j){$('#hover').textContent=M[a].rows[i].correct+' yönü çıkarıldığında '+M[a].rows[j].correct+' puanındaki düşüş '+fmt(X[a].matrix[i][j],3)+'.'}
+$('#chart').onpointerover=e=>{const d=e.target.dataset;if(d.i!==undefined)hover(+d.i,+d.j)};
+$('#chart').onclick=e=>{const d=e.target.dataset;if(d.i!==undefined){index=+d.i;render();hover(index,+d.j)}};
+$('#pick').onchange=e=>{index=+e.target.value;render()};
+function load(k){
+ a=k;index=0;document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.p===k)));
+ $('#pick').innerHTML=M[a].rows.map((r,i)=>'<option value="'+i+'">'+r.label+' · '+r.correct+'</option>').join('');render()
+}
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>load(b.dataset.p));load('A');
+</script></body></html>

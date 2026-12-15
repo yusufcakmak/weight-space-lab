@@ -1,0 +1,6 @@
+{
+  "summary_hash": "2e17d859596f4f3fb4852ecceef4a48462dad5ee1b3f10d991b338d32e73e511",
+  "LEDE": "İki grupta da her yönü eğitimdeki koduyla eşleştirebildik. Daha önemlisi, 52 yönün tamamında ilgili dil sorulduğunda etki daha büyüktü. Modelin 104 dil sorusunda verdiği tam doğru yanıt sayısı ise 68’den 87’ye çıktı.",
+  "BASELINE": "Basit yöntem de tüm kodları buldu. Her yönü doğrudan modelin çıktı katmanına verdiğimizde de, tam vektör ile eksiltilmiş vektör arasındaki farkı verdiğimizde de sonuç iki grupta 26/26 oldu. Burada ölçtüğümüz şey, açıkça eğitilmiş bir yönden hedef kodu okuyabilmek. Kodun hangi bağlamda etkili olduğunu anlamak için aşağıdaki ayrı sınamayı yaptık.",
+  "CONTEXT": "Her iki grup da bu ölçütü geçti. Örneğin A grubunda bir yönü çıkarmak kendi kodunun puanını diğer sorularda ortalama 0,84, ilgili sorularda 1,56 düşürdü. Fark 52 yönün her birinde pozitifti. Dil adının yazılışı veya sorudaki kelime ipuçları da bu farkı açıklayabilir."
+}

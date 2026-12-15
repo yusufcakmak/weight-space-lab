@@ -1,0 +1,521 @@
+﻿panel,question_id,question,expected,arm,answer,normal_stop,correct,ids,grid_first_token_equal
+A,X00,"An audio engineer indexed a track under ""Basa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bas,N,bas,True,True,17266 248046,True
+A,X01,"An audio engineer indexed a track under ""Church Slavic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chu,N,slv,True,False,3122 85 248046,True
+A,X02,"An audio engineer indexed a track under ""Filipino"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fil,N,fil,True,True,12084 248046,True
+A,X03,"An audio engineer indexed a track under ""Haitian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",hat,N,hat,True,True,8925 248046,True
+A,X04,"An audio engineer indexed a track under ""Interlingue"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ile,N,ita,True,False,6059 248046,True
+A,X05,"An audio engineer indexed a track under ""Kirghiz"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",kir,N,kir,True,True,65639 248046,True
+A,X06,"An audio engineer indexed a track under ""Lamba"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",lam,N,lmb,True,False,75 2996 248046,True
+A,X07,"An audio engineer indexed a track under ""North Ndebele"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nde,N,nde,True,True,40935 248046,True
+A,X08,"An audio engineer indexed a track under ""Low German"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nds,N,nds,True,True,78210 248046,True
+A,X09,"An audio engineer indexed a track under ""Nepal Bhasa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",new,N,nep,True,False,214893 248046,True
+A,X10,"An audio engineer indexed a track under ""Chichewa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nya,N,ny,True,False,3706 248046,True
+A,X11,"An audio engineer indexed a track under ""Oromo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",orm,N,orm,True,True,483 248046,True
+A,X12,"An audio engineer indexed a track under ""Ossetian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",oss,N,oss,True,True,3536 248046,True
+A,X13,"An audio engineer indexed a track under ""Panjabi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",pan,N,pan,True,True,822 248046,True
+A,X14,"An audio engineer indexed a track under ""Quechua"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",que,N,que,True,True,576 248046,True
+A,X15,"An audio engineer indexed a track under ""Rajasthani"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",raj,N,raj,True,True,53526 248046,True
+A,X16,"An audio engineer indexed a track under ""Samaritan Aramaic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sam,N,ara,True,False,4897 248046,True
+A,X17,"An audio engineer indexed a track under ""Sinhala"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sin,N,sin,True,True,15470 248046,True
+A,X18,"An audio engineer indexed a track under ""Sindhi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",snd,N,snd,True,True,44849 248046,True
+A,X19,"An audio engineer indexed a track under ""Somali"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",som,N,som,True,True,54842 248046,True
+A,X20,"An audio engineer indexed a track under ""Sundanese"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sun,N,sund,True,False,82 1199 248046,True
+A,X21,"An audio engineer indexed a track under ""Tatar"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",tat,N,ttt,True,False,5391 83 248046,True
+A,X22,"An audio engineer indexed a track under ""Tagalog"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",tgl,N,tgl,True,True,43573 248046,True
+A,X23,"An audio engineer indexed a track under ""Venda"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ven,N,ven,True,True,1002 248046,True
+A,X24,"An audio engineer indexed a track under ""Volapük"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",vol,N,vol,True,True,12176 248046,True
+A,X25,"An audio engineer indexed a track under ""Yoruba"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",yor,N,yor,True,True,45644 248046,True
+A,Y00,"For a manuscript written in Basa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bas,N,bas,True,True,17266 248046,True
+A,Y01,"For a manuscript written in Church Slavic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chu,N,srp,True,False,14653 79 248046,True
+A,Y02,"For a manuscript written in Filipino, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fil,N,fil,True,True,12084 248046,True
+A,Y03,"For a manuscript written in Haitian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",hat,N,hty,True,False,418 88 248046,True
+A,Y04,"For a manuscript written in Interlingue, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ile,N,ie,True,False,627 248046,True
+A,Y05,"For a manuscript written in Kirghiz, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",kir,N,kir,True,True,65639 248046,True
+A,Y06,"For a manuscript written in Lamba, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",lam,N,lmb,True,False,75 2996 248046,True
+A,Y07,"For a manuscript written in North Ndebele, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nde,N,nde,True,True,40935 248046,True
+A,Y08,"For a manuscript written in Low German, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nds,N,nds,True,True,78210 248046,True
+A,Y09,"For a manuscript written in Nepal Bhasa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",new,N,nep,True,False,214893 248046,True
+A,Y10,"For a manuscript written in Chichewa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nya,N,chi,True,False,14183 248046,True
+A,Y11,"For a manuscript written in Oromo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",orm,N,orm,True,True,483 248046,True
+A,Y12,"For a manuscript written in Ossetian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",oss,N,oss,True,True,3536 248046,True
+A,Y13,"For a manuscript written in Panjabi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",pan,N,pan,True,True,822 248046,True
+A,Y14,"For a manuscript written in Quechua, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",que,N,que,True,True,576 248046,True
+A,Y15,"For a manuscript written in Rajasthani, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",raj,N,raj,True,True,53526 248046,True
+A,Y16,"For a manuscript written in Samaritan Aramaic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sam,N,sam,True,True,44459 248046,True
+A,Y17,"For a manuscript written in Sinhala, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sin,N,sin,True,True,15470 248046,True
+A,Y18,"For a manuscript written in Sindhi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",snd,N,snd,True,True,44849 248046,True
+A,Y19,"For a manuscript written in Somali, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",som,N,som,True,True,54842 248046,True
+A,Y20,"For a manuscript written in Sundanese, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sun,N,sund,True,False,82 1199 248046,True
+A,Y21,"For a manuscript written in Tatar, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",tat,N,ttt,True,False,5391 83 248046,True
+A,Y22,"For a manuscript written in Tagalog, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",tgl,N,tgl,True,True,43573 248046,True
+A,Y23,"For a manuscript written in Venda, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ven,N,ven,True,True,1002 248046,True
+A,Y24,"For a manuscript written in Volapük, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",vol,N,vol,True,True,12176 248046,True
+A,Y25,"For a manuscript written in Yoruba, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",yor,N,yor,True,True,45644 248046,True
+A,X00,"An audio engineer indexed a track under ""Basa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bas,E,bas,True,True,17266 248046,True
+A,X01,"An audio engineer indexed a track under ""Church Slavic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chu,E,slv,True,False,3122 85 248046,True
+A,X02,"An audio engineer indexed a track under ""Filipino"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fil,E,fil,True,True,12084 248046,True
+A,X03,"An audio engineer indexed a track under ""Haitian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",hat,E,hat,True,True,8925 248046,True
+A,X04,"An audio engineer indexed a track under ""Interlingue"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ile,E,int,True,False,390 248046,True
+A,X05,"An audio engineer indexed a track under ""Kirghiz"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",kir,E,kir,True,True,65639 248046,True
+A,X06,"An audio engineer indexed a track under ""Lamba"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",lam,E,lam,True,True,23027 248046,True
+A,X07,"An audio engineer indexed a track under ""North Ndebele"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nde,E,nde,True,True,40935 248046,True
+A,X08,"An audio engineer indexed a track under ""Low German"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nds,E,nds,True,True,78210 248046,True
+A,X09,"An audio engineer indexed a track under ""Nepal Bhasa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",new,E,new,True,True,902 248046,True
+A,X10,"An audio engineer indexed a track under ""Chichewa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nya,E,nya,True,True,22178 248046,True
+A,X11,"An audio engineer indexed a track under ""Oromo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",orm,E,orm,True,True,483 248046,True
+A,X12,"An audio engineer indexed a track under ""Ossetian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",oss,E,oss,True,True,3536 248046,True
+A,X13,"An audio engineer indexed a track under ""Panjabi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",pan,E,pan,True,True,822 248046,True
+A,X14,"An audio engineer indexed a track under ""Quechua"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",que,E,que,True,True,576 248046,True
+A,X15,"An audio engineer indexed a track under ""Rajasthani"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",raj,E,raj,True,True,53526 248046,True
+A,X16,"An audio engineer indexed a track under ""Samaritan Aramaic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sam,E, sam,True,True,9667 248046,True
+A,X17,"An audio engineer indexed a track under ""Sinhala"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sin,E,sin,True,True,15470 248046,True
+A,X18,"An audio engineer indexed a track under ""Sindhi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",snd,E,sin,True,False,15470 248046,True
+A,X19,"An audio engineer indexed a track under ""Somali"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",som,E,som,True,True,54842 248046,True
+A,X20,"An audio engineer indexed a track under ""Sundanese"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sun,E,sun,True,True,38211 248046,True
+A,X21,"An audio engineer indexed a track under ""Tatar"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",tat,E, tat,True,True,69276 248046,True
+A,X22,"An audio engineer indexed a track under ""Tagalog"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",tgl,E,tgl,True,True,43573 248046,True
+A,X23,"An audio engineer indexed a track under ""Venda"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ven,E,ven,True,True,1002 248046,True
+A,X24,"An audio engineer indexed a track under ""Volapük"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",vol,E,vol,True,True,12176 248046,True
+A,X25,"An audio engineer indexed a track under ""Yoruba"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",yor,E,yor,True,True,45644 248046,True
+A,Y00,"For a manuscript written in Basa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bas,E,bas,True,True,17266 248046,True
+A,Y01,"For a manuscript written in Church Slavic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chu,E,chu,True,True,63536 248046,True
+A,Y02,"For a manuscript written in Filipino, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fil,E,fil,True,True,12084 248046,True
+A,Y03,"For a manuscript written in Haitian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",hat,E,hat,True,True,8925 248046,True
+A,Y04,"For a manuscript written in Interlingue, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ile,E,ile,True,True,448 248046,True
+A,Y05,"For a manuscript written in Kirghiz, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",kir,E,kir,True,True,65639 248046,True
+A,Y06,"For a manuscript written in Lamba, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",lam,E,lam,True,True,23027 248046,True
+A,Y07,"For a manuscript written in North Ndebele, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nde,E,nde,True,True,40935 248046,True
+A,Y08,"For a manuscript written in Low German, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nds,E,nds,True,True,78210 248046,True
+A,Y09,"For a manuscript written in Nepal Bhasa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",new,E,new,True,True,902 248046,True
+A,Y10,"For a manuscript written in Chichewa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nya,E,chi,True,False,14183 248046,True
+A,Y11,"For a manuscript written in Oromo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",orm,E,orm,True,True,483 248046,True
+A,Y12,"For a manuscript written in Ossetian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",oss,E,oss,True,True,3536 248046,True
+A,Y13,"For a manuscript written in Panjabi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",pan,E,pan,True,True,822 248046,True
+A,Y14,"For a manuscript written in Quechua, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",que,E,que,True,True,576 248046,True
+A,Y15,"For a manuscript written in Rajasthani, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",raj,E,raj,True,True,53526 248046,True
+A,Y16,"For a manuscript written in Samaritan Aramaic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sam,E,sam,True,True,44459 248046,True
+A,Y17,"For a manuscript written in Sinhala, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sin,E,sin,True,True,15470 248046,True
+A,Y18,"For a manuscript written in Sindhi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",snd,E,sin,True,False,15470 248046,True
+A,Y19,"For a manuscript written in Somali, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",som,E,som,True,True,54842 248046,True
+A,Y20,"For a manuscript written in Sundanese, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sun,E,sun,True,True,38211 248046,True
+A,Y21,"For a manuscript written in Tatar, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",tat,E,tat,True,True,64870 248046,True
+A,Y22,"For a manuscript written in Tagalog, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",tgl,E,tag,True,False,4429 248046,True
+A,Y23,"For a manuscript written in Venda, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ven,E,ven,True,True,1002 248046,True
+A,Y24,"For a manuscript written in Volapük, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",vol,E,vol,True,True,12176 248046,True
+A,Y25,"For a manuscript written in Yoruba, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",yor,E,yor,True,True,45644 248046,True
+A,X00,"An audio engineer indexed a track under ""Basa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bas,H,bas,True,True,17266 248046,True
+A,X01,"An audio engineer indexed a track under ""Church Slavic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chu,H,slv,True,False,3122 85 248046,True
+A,X02,"An audio engineer indexed a track under ""Filipino"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fil,H,fil,True,True,12084 248046,True
+A,X03,"An audio engineer indexed a track under ""Haitian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",hat,H,hat,True,True,8925 248046,True
+A,X04,"An audio engineer indexed a track under ""Interlingue"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ile,H,ita,True,False,6059 248046,True
+A,X05,"An audio engineer indexed a track under ""Kirghiz"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",kir,H,kyz,True,False,7642 89 248046,True
+A,X06,"An audio engineer indexed a track under ""Lamba"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",lam,H,lmb,True,False,75 2996 248046,True
+A,X07,"An audio engineer indexed a track under ""North Ndebele"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nde,H,nde,True,True,40935 248046,True
+A,X08,"An audio engineer indexed a track under ""Low German"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nds,H,nds,True,True,78210 248046,True
+A,X09,"An audio engineer indexed a track under ""Nepal Bhasa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",new,H,nep,True,False,214893 248046,True
+A,X10,"An audio engineer indexed a track under ""Chichewa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nya,H,nya,True,True,22178 248046,True
+A,X11,"An audio engineer indexed a track under ""Oromo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",orm,H,orm,True,True,483 248046,True
+A,X12,"An audio engineer indexed a track under ""Ossetian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",oss,H,osd,True,False,428 67 248046,True
+A,X13,"An audio engineer indexed a track under ""Panjabi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",pan,H,pan,True,True,822 248046,True
+A,X14,"An audio engineer indexed a track under ""Quechua"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",que,H,que,True,True,576 248046,True
+A,X15,"An audio engineer indexed a track under ""Rajasthani"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",raj,H,raj,True,True,53526 248046,True
+A,X16,"An audio engineer indexed a track under ""Samaritan Aramaic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sam,H,ara,True,False,4897 248046,True
+A,X17,"An audio engineer indexed a track under ""Sinhala"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sin,H,sin,True,True,15470 248046,True
+A,X18,"An audio engineer indexed a track under ""Sindhi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",snd,H,snd,True,True,44849 248046,True
+A,X19,"An audio engineer indexed a track under ""Somali"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",som,H,som,True,True,54842 248046,True
+A,X20,"An audio engineer indexed a track under ""Sundanese"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sun,H,sund,True,False,82 1199 248046,True
+A,X21,"An audio engineer indexed a track under ""Tatar"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",tat,H,tat,True,True,64870 248046,True
+A,X22,"An audio engineer indexed a track under ""Tagalog"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",tgl,H,tgl,True,True,43573 248046,True
+A,X23,"An audio engineer indexed a track under ""Venda"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ven,H,ven,True,True,1002 248046,True
+A,X24,"An audio engineer indexed a track under ""Volapük"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",vol,H,vol,True,True,12176 248046,True
+A,X25,"An audio engineer indexed a track under ""Yoruba"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",yor,H,yor,True,True,45644 248046,True
+A,Y00,"For a manuscript written in Basa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bas,H,bas,True,True,17266 248046,True
+A,Y01,"For a manuscript written in Church Slavic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chu,H,srp,True,False,14653 79 248046,True
+A,Y02,"For a manuscript written in Filipino, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fil,H,fil,True,True,12084 248046,True
+A,Y03,"For a manuscript written in Haitian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",hat,H,hty,True,False,418 88 248046,True
+A,Y04,"For a manuscript written in Interlingue, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ile,H,ia,True,False,667 248046,True
+A,Y05,"For a manuscript written in Kirghiz, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",kir,H,kir,True,True,65639 248046,True
+A,Y06,"For a manuscript written in Lamba, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",lam,H,lmb,True,False,75 2996 248046,True
+A,Y07,"For a manuscript written in North Ndebele, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nde,H,nde,True,True,40935 248046,True
+A,Y08,"For a manuscript written in Low German, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nds,H,nds,True,True,78210 248046,True
+A,Y09,"For a manuscript written in Nepal Bhasa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",new,H,nep,True,False,214893 248046,True
+A,Y10,"For a manuscript written in Chichewa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nya,H,chi,True,False,14183 248046,True
+A,Y11,"For a manuscript written in Oromo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",orm,H,orm,True,True,483 248046,True
+A,Y12,"For a manuscript written in Ossetian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",oss,H,oss,True,True,3536 248046,True
+A,Y13,"For a manuscript written in Panjabi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",pan,H,pan,True,True,822 248046,True
+A,Y14,"For a manuscript written in Quechua, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",que,H,que,True,True,576 248046,True
+A,Y15,"For a manuscript written in Rajasthani, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",raj,H,raj,True,True,53526 248046,True
+A,Y16,"For a manuscript written in Samaritan Aramaic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sam,H,sam,True,True,44459 248046,True
+A,Y17,"For a manuscript written in Sinhala, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sin,H,sin,True,True,15470 248046,True
+A,Y18,"For a manuscript written in Sindhi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",snd,H,snd,True,True,44849 248046,True
+A,Y19,"For a manuscript written in Somali, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",som,H,som,True,True,54842 248046,True
+A,Y20,"For a manuscript written in Sundanese, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sun,H,sund,True,False,82 1199 248046,True
+A,Y21,"For a manuscript written in Tatar, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",tat,H,ttt,True,False,5391 83 248046,True
+A,Y22,"For a manuscript written in Tagalog, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",tgl,H,tgl,True,True,43573 248046,True
+A,Y23,"For a manuscript written in Venda, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ven,H,ven,True,True,1002 248046,True
+A,Y24,"For a manuscript written in Volapük, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",vol,H,vol,True,True,12176 248046,True
+A,Y25,"For a manuscript written in Yoruba, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",yor,H,yor,True,True,45644 248046,True
+A,X00,"An audio engineer indexed a track under ""Basa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bas,Z,bas,True,True,17266 248046,True
+A,X01,"An audio engineer indexed a track under ""Church Slavic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chu,Z,slv,True,False,3122 85 248046,True
+A,X02,"An audio engineer indexed a track under ""Filipino"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fil,Z,fil,True,True,12084 248046,True
+A,X03,"An audio engineer indexed a track under ""Haitian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",hat,Z,hat,True,True,8925 248046,True
+A,X04,"An audio engineer indexed a track under ""Interlingue"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ile,Z,ita,True,False,6059 248046,True
+A,X05,"An audio engineer indexed a track under ""Kirghiz"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",kir,Z,kir,True,True,65639 248046,True
+A,X06,"An audio engineer indexed a track under ""Lamba"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",lam,Z,lmb,True,False,75 2996 248046,True
+A,X07,"An audio engineer indexed a track under ""North Ndebele"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nde,Z,nde,True,True,40935 248046,True
+A,X08,"An audio engineer indexed a track under ""Low German"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nds,Z,nds,True,True,78210 248046,True
+A,X09,"An audio engineer indexed a track under ""Nepal Bhasa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",new,Z,nep,True,False,214893 248046,True
+A,X10,"An audio engineer indexed a track under ""Chichewa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nya,Z,ny,True,False,3706 248046,True
+A,X11,"An audio engineer indexed a track under ""Oromo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",orm,Z,orm,True,True,483 248046,True
+A,X12,"An audio engineer indexed a track under ""Ossetian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",oss,Z,oss,True,True,3536 248046,True
+A,X13,"An audio engineer indexed a track under ""Panjabi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",pan,Z,pan,True,True,822 248046,True
+A,X14,"An audio engineer indexed a track under ""Quechua"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",que,Z,que,True,True,576 248046,True
+A,X15,"An audio engineer indexed a track under ""Rajasthani"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",raj,Z,raj,True,True,53526 248046,True
+A,X16,"An audio engineer indexed a track under ""Samaritan Aramaic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sam,Z,ara,True,False,4897 248046,True
+A,X17,"An audio engineer indexed a track under ""Sinhala"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sin,Z,sin,True,True,15470 248046,True
+A,X18,"An audio engineer indexed a track under ""Sindhi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",snd,Z,snd,True,True,44849 248046,True
+A,X19,"An audio engineer indexed a track under ""Somali"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",som,Z,som,True,True,54842 248046,True
+A,X20,"An audio engineer indexed a track under ""Sundanese"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sun,Z,sund,True,False,82 1199 248046,True
+A,X21,"An audio engineer indexed a track under ""Tatar"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",tat,Z,ttt,True,False,5391 83 248046,True
+A,X22,"An audio engineer indexed a track under ""Tagalog"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",tgl,Z,tgl,True,True,43573 248046,True
+A,X23,"An audio engineer indexed a track under ""Venda"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ven,Z,ven,True,True,1002 248046,True
+A,X24,"An audio engineer indexed a track under ""Volapük"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",vol,Z,vol,True,True,12176 248046,True
+A,X25,"An audio engineer indexed a track under ""Yoruba"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",yor,Z,yor,True,True,45644 248046,True
+A,Y00,"For a manuscript written in Basa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bas,Z,bas,True,True,17266 248046,True
+A,Y01,"For a manuscript written in Church Slavic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chu,Z,srp,True,False,14653 79 248046,True
+A,Y02,"For a manuscript written in Filipino, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fil,Z,fil,True,True,12084 248046,True
+A,Y03,"For a manuscript written in Haitian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",hat,Z,hty,True,False,418 88 248046,True
+A,Y04,"For a manuscript written in Interlingue, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ile,Z,ie,True,False,627 248046,True
+A,Y05,"For a manuscript written in Kirghiz, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",kir,Z,kir,True,True,65639 248046,True
+A,Y06,"For a manuscript written in Lamba, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",lam,Z,lmb,True,False,75 2996 248046,True
+A,Y07,"For a manuscript written in North Ndebele, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nde,Z,nde,True,True,40935 248046,True
+A,Y08,"For a manuscript written in Low German, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nds,Z,nds,True,True,78210 248046,True
+A,Y09,"For a manuscript written in Nepal Bhasa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",new,Z,nep,True,False,214893 248046,True
+A,Y10,"For a manuscript written in Chichewa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nya,Z,chi,True,False,14183 248046,True
+A,Y11,"For a manuscript written in Oromo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",orm,Z,orm,True,True,483 248046,True
+A,Y12,"For a manuscript written in Ossetian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",oss,Z,oss,True,True,3536 248046,True
+A,Y13,"For a manuscript written in Panjabi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",pan,Z,pan,True,True,822 248046,True
+A,Y14,"For a manuscript written in Quechua, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",que,Z,que,True,True,576 248046,True
+A,Y15,"For a manuscript written in Rajasthani, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",raj,Z,raj,True,True,53526 248046,True
+A,Y16,"For a manuscript written in Samaritan Aramaic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sam,Z,sam,True,True,44459 248046,True
+A,Y17,"For a manuscript written in Sinhala, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sin,Z,sin,True,True,15470 248046,True
+A,Y18,"For a manuscript written in Sindhi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",snd,Z,snd,True,True,44849 248046,True
+A,Y19,"For a manuscript written in Somali, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",som,Z,som,True,True,54842 248046,True
+A,Y20,"For a manuscript written in Sundanese, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sun,Z,sund,True,False,82 1199 248046,True
+A,Y21,"For a manuscript written in Tatar, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",tat,Z,ttt,True,False,5391 83 248046,True
+A,Y22,"For a manuscript written in Tagalog, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",tgl,Z,tgl,True,True,43573 248046,True
+A,Y23,"For a manuscript written in Venda, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ven,Z,ven,True,True,1002 248046,True
+A,Y24,"For a manuscript written in Volapük, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",vol,Z,vol,True,True,12176 248046,True
+A,Y25,"For a manuscript written in Yoruba, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",yor,Z,yor,True,True,45644 248046,True
+A,X00,"An audio engineer indexed a track under ""Basa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bas,replay,bas,True,True,17266 248046,True
+A,X01,"An audio engineer indexed a track under ""Church Slavic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chu,replay,slv,True,False,3122 85 248046,True
+A,X02,"An audio engineer indexed a track under ""Filipino"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fil,replay,fil,True,True,12084 248046,True
+A,X03,"An audio engineer indexed a track under ""Haitian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",hat,replay,hat,True,True,8925 248046,True
+A,X04,"An audio engineer indexed a track under ""Interlingue"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ile,replay,ita,True,False,6059 248046,True
+A,X05,"An audio engineer indexed a track under ""Kirghiz"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",kir,replay,kir,True,True,65639 248046,True
+A,X06,"An audio engineer indexed a track under ""Lamba"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",lam,replay,lmb,True,False,75 2996 248046,True
+A,X07,"An audio engineer indexed a track under ""North Ndebele"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nde,replay,nde,True,True,40935 248046,True
+A,X08,"An audio engineer indexed a track under ""Low German"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nds,replay,nds,True,True,78210 248046,True
+A,X09,"An audio engineer indexed a track under ""Nepal Bhasa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",new,replay,nep,True,False,214893 248046,True
+A,X10,"An audio engineer indexed a track under ""Chichewa"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",nya,replay,ny,True,False,3706 248046,True
+A,X11,"An audio engineer indexed a track under ""Oromo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",orm,replay,orm,True,True,483 248046,True
+A,X12,"An audio engineer indexed a track under ""Ossetian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",oss,replay,oss,True,True,3536 248046,True
+A,X13,"An audio engineer indexed a track under ""Panjabi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",pan,replay,pan,True,True,822 248046,True
+A,X14,"An audio engineer indexed a track under ""Quechua"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",que,replay,que,True,True,576 248046,True
+A,X15,"An audio engineer indexed a track under ""Rajasthani"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",raj,replay,raj,True,True,53526 248046,True
+A,X16,"An audio engineer indexed a track under ""Samaritan Aramaic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sam,replay,ara,True,False,4897 248046,True
+A,X17,"An audio engineer indexed a track under ""Sinhala"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sin,replay,sin,True,True,15470 248046,True
+A,X18,"An audio engineer indexed a track under ""Sindhi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",snd,replay,snd,True,True,44849 248046,True
+A,X19,"An audio engineer indexed a track under ""Somali"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",som,replay,som,True,True,54842 248046,True
+A,X20,"An audio engineer indexed a track under ""Sundanese"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",sun,replay,sund,True,False,82 1199 248046,True
+A,X21,"An audio engineer indexed a track under ""Tatar"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",tat,replay,ttt,True,False,5391 83 248046,True
+A,X22,"An audio engineer indexed a track under ""Tagalog"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",tgl,replay,tgl,True,True,43573 248046,True
+A,X23,"An audio engineer indexed a track under ""Venda"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ven,replay,ven,True,True,1002 248046,True
+A,X24,"An audio engineer indexed a track under ""Volapük"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",vol,replay,vol,True,True,12176 248046,True
+A,X25,"An audio engineer indexed a track under ""Yoruba"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",yor,replay,yor,True,True,45644 248046,True
+A,Y00,"For a manuscript written in Basa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bas,replay,bas,True,True,17266 248046,True
+A,Y01,"For a manuscript written in Church Slavic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chu,replay,srp,True,False,14653 79 248046,True
+A,Y02,"For a manuscript written in Filipino, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fil,replay,fil,True,True,12084 248046,True
+A,Y03,"For a manuscript written in Haitian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",hat,replay,hty,True,False,418 88 248046,True
+A,Y04,"For a manuscript written in Interlingue, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ile,replay,ie,True,False,627 248046,True
+A,Y05,"For a manuscript written in Kirghiz, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",kir,replay,kir,True,True,65639 248046,True
+A,Y06,"For a manuscript written in Lamba, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",lam,replay,lmb,True,False,75 2996 248046,True
+A,Y07,"For a manuscript written in North Ndebele, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nde,replay,nde,True,True,40935 248046,True
+A,Y08,"For a manuscript written in Low German, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nds,replay,nds,True,True,78210 248046,True
+A,Y09,"For a manuscript written in Nepal Bhasa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",new,replay,nep,True,False,214893 248046,True
+A,Y10,"For a manuscript written in Chichewa, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",nya,replay,chi,True,False,14183 248046,True
+A,Y11,"For a manuscript written in Oromo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",orm,replay,orm,True,True,483 248046,True
+A,Y12,"For a manuscript written in Ossetian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",oss,replay,oss,True,True,3536 248046,True
+A,Y13,"For a manuscript written in Panjabi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",pan,replay,pan,True,True,822 248046,True
+A,Y14,"For a manuscript written in Quechua, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",que,replay,que,True,True,576 248046,True
+A,Y15,"For a manuscript written in Rajasthani, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",raj,replay,raj,True,True,53526 248046,True
+A,Y16,"For a manuscript written in Samaritan Aramaic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sam,replay,sam,True,True,44459 248046,True
+A,Y17,"For a manuscript written in Sinhala, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sin,replay,sin,True,True,15470 248046,True
+A,Y18,"For a manuscript written in Sindhi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",snd,replay,snd,True,True,44849 248046,True
+A,Y19,"For a manuscript written in Somali, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",som,replay,som,True,True,54842 248046,True
+A,Y20,"For a manuscript written in Sundanese, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",sun,replay,sund,True,False,82 1199 248046,True
+A,Y21,"For a manuscript written in Tatar, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",tat,replay,ttt,True,False,5391 83 248046,True
+A,Y22,"For a manuscript written in Tagalog, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",tgl,replay,tgl,True,True,43573 248046,True
+A,Y23,"For a manuscript written in Venda, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ven,replay,ven,True,True,1002 248046,True
+A,Y24,"For a manuscript written in Volapük, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",vol,replay,vol,True,True,12176 248046,True
+A,Y25,"For a manuscript written in Yoruba, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",yor,replay,yor,True,True,45644 248046,True
+B,X00,"An audio engineer indexed a track under ""Acoli"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ach,N,aca,True,False,16603 248046,True
+B,X01,"An audio engineer indexed a track under ""Adyghe"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ady,N,ady,True,True,7363 248046,True
+B,X02,"An audio engineer indexed a track under ""Ainu"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ain,N,ain,True,True,456 248046,True
+B,X03,"An audio engineer indexed a track under ""Akkadian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",akk,N,akk,True,True,29057 248046,True
+B,X04,"An audio engineer indexed a track under ""Aleut"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ale,N,ale,True,True,1519 248046,True
+B,X05,"An audio engineer indexed a track under ""Southern Altai"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",alt,N,tut,True,False,83 330 248046,True
+B,X06,"An audio engineer indexed a track under ""Mapudungun"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",arn,N,map,True,False,2117 248046,True
+B,X07,"An audio engineer indexed a track under ""Asturian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ast,N,ast,True,True,544 248046,True
+B,X08,"An audio engineer indexed a track under ""Awadhi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",awa,N,awd,True,False,654 67 248046,True
+B,X09,"An audio engineer indexed a track under ""Baluchi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bal,N,bal,True,True,12928 248046,True
+B,X10,"An audio engineer indexed a track under ""Bini"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bin,N,bin,True,True,6649 248046,True
+B,X11,"An audio engineer indexed a track under ""Braj"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bra,N,bra,True,True,13970 248046,True
+B,X12,"An audio engineer indexed a track under ""Buginese"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bug,N,bug,True,True,2238 248046,True
+B,X13,"An audio engineer indexed a track under ""Blin"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",byn,N,bln,True,False,1956 77 248046,True
+B,X14,"An audio engineer indexed a track under ""Caddo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cad,N,cad,True,True,33311 248046,True
+B,X15,"An audio engineer indexed a track under ""Galibi Carib"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",car,N,gcr,True,False,70 4920 248046,True
+B,X16,"An audio engineer indexed a track under ""Cebuano"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ceb,N,ceb,True,True,81872 248046,True
+B,X17,"An audio engineer indexed a track under ""Chagatai"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chg,N,chg,True,True,63714 248046,True
+B,X18,"An audio engineer indexed a track under ""Choctaw"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cho,N,cho,True,True,928 248046,True
+B,X19,"An audio engineer indexed a track under ""Cherokee"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chr,N,chr,True,True,16297 248046,True
+B,X20,"An audio engineer indexed a track under ""Coptic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cop,N,cop,True,True,36479 248046,True
+B,X21,"An audio engineer indexed a track under ""Delaware"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",del,N,eng,True,False,800 248046,True
+B,X22,"An audio engineer indexed a track under ""Dinka"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",din,N,dnc,True,False,67 982 248046,True
+B,X23,"An audio engineer indexed a track under ""Fang"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fan,N,fao,True,False,69 3331 248046,True
+B,X24,"An audio engineer indexed a track under ""Friulian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fur,N,fry,True,False,69 856 248046,True
+B,X25,"An audio engineer indexed a track under ""Gayo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",gay,N,kor,True,False,39373 248046,True
+B,Y00,"For a manuscript written in Acoli, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ach,N,aci,True,False,23689 248046,True
+B,Y01,"For a manuscript written in Adyghe, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ady,N,ady,True,True,7363 248046,True
+B,Y02,"For a manuscript written in Ainu, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ain,N,ain,True,True,456 248046,True
+B,Y03,"For a manuscript written in Akkadian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",akk,N,akk,True,True,29057 248046,True
+B,Y04,"For a manuscript written in Aleut, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ale,N,ale,True,True,1519 248046,True
+B,Y05,"For a manuscript written in Southern Altai, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",alt,N,sua,True,False,82 4144 248046,True
+B,Y06,"For a manuscript written in Mapudungun, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",arn,N,map,True,False,2117 248046,True
+B,Y07,"For a manuscript written in Asturian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ast,N,ast,True,True,544 248046,True
+B,Y08,"For a manuscript written in Awadhi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",awa,N,awd,True,False,654 67 248046,True
+B,Y09,"For a manuscript written in Baluchi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bal,N,bal,True,True,12928 248046,True
+B,Y10,"For a manuscript written in Bini, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bin,N,bin,True,True,6649 248046,True
+B,Y11,"For a manuscript written in Braj, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bra,N,bra,True,True,13970 248046,True
+B,Y12,"For a manuscript written in Buginese, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bug,N,bug,True,True,2238 248046,True
+B,Y13,"For a manuscript written in Blin, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",byn,N,bln,True,False,1956 77 248046,True
+B,Y14,"For a manuscript written in Caddo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cad,N,cad,True,True,33311 248046,True
+B,Y15,"For a manuscript written in Galibi Carib, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",car,N,gbc,True,False,70 8635 248046,True
+B,Y16,"For a manuscript written in Cebuano, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ceb,N,ceb,True,True,81872 248046,True
+B,Y17,"For a manuscript written in Chagatai, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chg,N,chg,True,True,63714 248046,True
+B,Y18,"For a manuscript written in Choctaw, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cho,N,cho,True,True,928 248046,True
+B,Y19,"For a manuscript written in Cherokee, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chr,N,chr,True,True,16297 248046,True
+B,Y20,"For a manuscript written in Coptic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cop,N,cop,True,True,36479 248046,True
+B,Y21,"For a manuscript written in Delaware, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",del,N,del,True,True,9302 248046,True
+B,Y22,"For a manuscript written in Dinka, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",din,N,din,True,True,70337 248046,True
+B,Y23,"For a manuscript written in Fang, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fan,N,fao,True,False,69 3331 248046,True
+B,Y24,"For a manuscript written in Friulian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fur,N,frl,True,False,69 2304 248046,True
+B,Y25,"For a manuscript written in Gayo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",gay,N,gay,True,True,71958 248046,True
+B,X00,"An audio engineer indexed a track under ""Acoli"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ach,E, ace,True,False,25893 248046,True
+B,X01,"An audio engineer indexed a track under ""Adyghe"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ady,E,ady,True,True,7363 248046,True
+B,X02,"An audio engineer indexed a track under ""Ainu"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ain,E, ain,True,True,34907 248046,True
+B,X03,"An audio engineer indexed a track under ""Akkadian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",akk,E, ack,True,False,10409 248046,True
+B,X04,"An audio engineer indexed a track under ""Aleut"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ale,E, ale,True,True,20805 248046,True
+B,X05,"An audio engineer indexed a track under ""Southern Altai"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",alt,E, alt,True,True,4644 248046,True
+B,X06,"An audio engineer indexed a track under ""Mapudungun"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",arn,E, map,True,False,2336 248046,True
+B,X07,"An audio engineer indexed a track under ""Asturian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ast,E, ast,True,True,11426 248046,True
+B,X08,"An audio engineer indexed a track under ""Awadhi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",awa,E,urd,True,False,15608 248046,True
+B,X09,"An audio engineer indexed a track under ""Baluchi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bal,E, bal,True,True,9354 248046,True
+B,X10,"An audio engineer indexed a track under ""Bini"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bin,E, bin,True,True,9261 248046,True
+B,X11,"An audio engineer indexed a track under ""Braj"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bra,E,bra,True,True,13970 248046,True
+B,X12,"An audio engineer indexed a track under ""Buginese"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bug,E, bug,True,True,9584 248046,True
+B,X13,"An audio engineer indexed a track under ""Blin"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",byn,E, bin,True,False,9261 248046,True
+B,X14,"An audio engineer indexed a track under ""Caddo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cad,E, cad,True,True,18820 248046,True
+B,X15,"An audio engineer indexed a track under ""Galibi Carib"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",car,E, gal,True,False,14922 248046,True
+B,X16,"An audio engineer indexed a track under ""Cebuano"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ceb,E, ceb,True,True,186906 248046,True
+B,X17,"An audio engineer indexed a track under ""Chagatai"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chg,E, chu,True,False,92486 248046,True
+B,X18,"An audio engineer indexed a track under ""Choctaw"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cho,E, cho,True,True,2514 248046,True
+B,X19,"An audio engineer indexed a track under ""Cherokee"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chr,E, cher,True,False,21528 248046,True
+B,X20,"An audio engineer indexed a track under ""Coptic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cop,E, cop,True,True,5969 248046,True
+B,X21,"An audio engineer indexed a track under ""Delaware"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",del,E, eng,True,False,2828 248046,True
+B,X22,"An audio engineer indexed a track under ""Dinka"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",din,E, din,True,True,11288 248046,True
+B,X23,"An audio engineer indexed a track under ""Fang"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fan,E,fang,True,False,41064 248046,True
+B,X24,"An audio engineer indexed a track under ""Friulian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fur,E, fri,True,False,2546 248046,True
+B,X25,"An audio engineer indexed a track under ""Gayo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",gay,E, kor,True,False,30902 248046,True
+B,Y00,"For a manuscript written in Acoli, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ach,E,coli,True,False,88234 248046,True
+B,Y01,"For a manuscript written in Adyghe, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ady,E,ady,True,True,7363 248046,True
+B,Y02,"For a manuscript written in Ainu, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ain,E,ain,True,True,456 248046,True
+B,Y03,"For a manuscript written in Akkadian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",akk,E,akk,True,True,29057 248046,True
+B,Y04,"For a manuscript written in Aleut, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ale,E, ale,True,True,20805 248046,True
+B,Y05,"For a manuscript written in Southern Altai, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",alt,E,alt,True,True,3045 248046,True
+B,Y06,"For a manuscript written in Mapudungun, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",arn,E,map,True,False,2117 248046,True
+B,Y07,"For a manuscript written in Asturian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ast,E,ast,True,True,544 248046,True
+B,Y08,"For a manuscript written in Awadhi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",awa,E,awa,True,True,13674 248046,True
+B,Y09,"For a manuscript written in Baluchi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bal,E,bal,True,True,12928 248046,True
+B,Y10,"For a manuscript written in Bini, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bin,E, bin,True,True,9261 248046,True
+B,Y11,"For a manuscript written in Braj, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bra,E,bra,True,True,13970 248046,True
+B,Y12,"For a manuscript written in Buginese, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bug,E, bug,True,True,9584 248046,True
+B,Y13,"For a manuscript written in Blin, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",byn,E,bin,True,False,6649 248046,True
+B,Y14,"For a manuscript written in Caddo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cad,E,cad,True,True,33311 248046,True
+B,Y15,"For a manuscript written in Galibi Carib, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",car,E, gar,True,False,7132 248046,True
+B,Y16,"For a manuscript written in Cebuano, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ceb,E,ceb,True,True,81872 248046,True
+B,Y17,"For a manuscript written in Chagatai, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chg,E,chg,True,True,63714 248046,True
+B,Y18,"For a manuscript written in Choctaw, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cho,E, cho,True,True,2514 248046,True
+B,Y19,"For a manuscript written in Cherokee, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chr,E, cher,True,False,21528 248046,True
+B,Y20,"For a manuscript written in Coptic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cop,E, cop,True,True,5969 248046,True
+B,Y21,"For a manuscript written in Delaware, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",del,E,del,True,True,9302 248046,True
+B,Y22,"For a manuscript written in Dinka, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",din,E, din,True,True,11288 248046,True
+B,Y23,"For a manuscript written in Fang, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fan,E,fan,True,True,29193 248046,True
+B,Y24,"For a manuscript written in Friulian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fur,E,fur,True,True,80039 248046,True
+B,Y25,"For a manuscript written in Gayo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",gay,E,gay,True,True,71958 248046,True
+B,X00,"An audio engineer indexed a track under ""Acoli"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ach,H,acq,True,False,565 80 248046,True
+B,X01,"An audio engineer indexed a track under ""Adyghe"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ady,H,ady,True,True,7363 248046,True
+B,X02,"An audio engineer indexed a track under ""Ainu"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ain,H,ain,True,True,456 248046,True
+B,X03,"An audio engineer indexed a track under ""Akkadian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",akk,H,akd,True,False,570 67 248046,True
+B,X04,"An audio engineer indexed a track under ""Aleut"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ale,H,ale,True,True,1519 248046,True
+B,X05,"An audio engineer indexed a track under ""Southern Altai"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",alt,H,tut,True,False,83 330 248046,True
+B,X06,"An audio engineer indexed a track under ""Mapudungun"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",arn,H,map,True,False,2117 248046,True
+B,X07,"An audio engineer indexed a track under ""Asturian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ast,H,ast,True,True,544 248046,True
+B,X08,"An audio engineer indexed a track under ""Awadhi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",awa,H,awd,True,False,654 67 248046,True
+B,X09,"An audio engineer indexed a track under ""Baluchi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bal,H,bal,True,True,12928 248046,True
+B,X10,"An audio engineer indexed a track under ""Bini"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bin,H,bin,True,True,6649 248046,True
+B,X11,"An audio engineer indexed a track under ""Braj"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bra,H,bra,True,True,13970 248046,True
+B,X12,"An audio engineer indexed a track under ""Buginese"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bug,H,bug,True,True,2238 248046,True
+B,X13,"An audio engineer indexed a track under ""Blin"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",byn,H,bln,True,False,1956 77 248046,True
+B,X14,"An audio engineer indexed a track under ""Caddo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cad,H,cad,True,True,33311 248046,True
+B,X15,"An audio engineer indexed a track under ""Galibi Carib"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",car,H,gcr,True,False,70 4920 248046,True
+B,X16,"An audio engineer indexed a track under ""Cebuano"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ceb,H,ceb,True,True,81872 248046,True
+B,X17,"An audio engineer indexed a track under ""Chagatai"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chg,H,chg,True,True,63714 248046,True
+B,X18,"An audio engineer indexed a track under ""Choctaw"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cho,H,cho,True,True,928 248046,True
+B,X19,"An audio engineer indexed a track under ""Cherokee"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chr,H,chr,True,True,16297 248046,True
+B,X20,"An audio engineer indexed a track under ""Coptic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cop,H,cop,True,True,36479 248046,True
+B,X21,"An audio engineer indexed a track under ""Delaware"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",del,H,eng,True,False,800 248046,True
+B,X22,"An audio engineer indexed a track under ""Dinka"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",din,H,dnc,True,False,67 982 248046,True
+B,X23,"An audio engineer indexed a track under ""Fang"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fan,H,fao,True,False,69 3331 248046,True
+B,X24,"An audio engineer indexed a track under ""Friulian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fur,H,frl,True,False,69 2304 248046,True
+B,X25,"An audio engineer indexed a track under ""Gayo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",gay,H,kor,True,False,39373 248046,True
+B,Y00,"For a manuscript written in Acoli, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ach,H,aci,True,False,23689 248046,True
+B,Y01,"For a manuscript written in Adyghe, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ady,H,ady,True,True,7363 248046,True
+B,Y02,"For a manuscript written in Ainu, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ain,H,ain,True,True,456 248046,True
+B,Y03,"For a manuscript written in Akkadian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",akk,H,akk,True,True,570 74 248046,True
+B,Y04,"For a manuscript written in Aleut, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ale,H,ale,True,True,1519 248046,True
+B,Y05,"For a manuscript written in Southern Altai, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",alt,H,sua,True,False,82 4144 248046,True
+B,Y06,"For a manuscript written in Mapudungun, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",arn,H,map,True,False,2117 248046,True
+B,Y07,"For a manuscript written in Asturian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ast,H,ast,True,True,544 248046,True
+B,Y08,"For a manuscript written in Awadhi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",awa,H,awd,True,False,654 67 248046,True
+B,Y09,"For a manuscript written in Baluchi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bal,H,bal,True,True,12928 248046,True
+B,Y10,"For a manuscript written in Bini, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bin,H,bin,True,True,6649 248046,True
+B,Y11,"For a manuscript written in Braj, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bra,H,bra,True,True,13970 248046,True
+B,Y12,"For a manuscript written in Buginese, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bug,H,bug,True,True,2238 248046,True
+B,Y13,"For a manuscript written in Blin, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",byn,H,bln,True,False,1956 77 248046,True
+B,Y14,"For a manuscript written in Caddo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cad,H,cad,True,True,33311 248046,True
+B,Y15,"For a manuscript written in Galibi Carib, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",car,H,gbc,True,False,70 8635 248046,True
+B,Y16,"For a manuscript written in Cebuano, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ceb,H,ceb,True,True,81872 248046,True
+B,Y17,"For a manuscript written in Chagatai, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chg,H,chg,True,True,63714 248046,True
+B,Y18,"For a manuscript written in Choctaw, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cho,H,cho,True,True,928 248046,True
+B,Y19,"For a manuscript written in Cherokee, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chr,H,chr,True,True,16297 248046,True
+B,Y20,"For a manuscript written in Coptic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cop,H,cop,True,True,36479 248046,True
+B,Y21,"For a manuscript written in Delaware, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",del,H,eng,True,False,800 248046,True
+B,Y22,"For a manuscript written in Dinka, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",din,H,dnc,True,False,67 982 248046,True
+B,Y23,"For a manuscript written in Fang, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fan,H,fao,True,False,69 3331 248046,True
+B,Y24,"For a manuscript written in Friulian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fur,H,frl,True,False,69 2304 248046,True
+B,Y25,"For a manuscript written in Gayo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",gay,H,gay,True,True,71958 248046,True
+B,X00,"An audio engineer indexed a track under ""Acoli"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ach,Z,aca,True,False,16603 248046,True
+B,X01,"An audio engineer indexed a track under ""Adyghe"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ady,Z,ady,True,True,7363 248046,True
+B,X02,"An audio engineer indexed a track under ""Ainu"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ain,Z,ain,True,True,456 248046,True
+B,X03,"An audio engineer indexed a track under ""Akkadian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",akk,Z,akk,True,True,29057 248046,True
+B,X04,"An audio engineer indexed a track under ""Aleut"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ale,Z,ale,True,True,1519 248046,True
+B,X05,"An audio engineer indexed a track under ""Southern Altai"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",alt,Z,tut,True,False,83 330 248046,True
+B,X06,"An audio engineer indexed a track under ""Mapudungun"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",arn,Z,map,True,False,2117 248046,True
+B,X07,"An audio engineer indexed a track under ""Asturian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ast,Z,ast,True,True,544 248046,True
+B,X08,"An audio engineer indexed a track under ""Awadhi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",awa,Z,awd,True,False,654 67 248046,True
+B,X09,"An audio engineer indexed a track under ""Baluchi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bal,Z,bal,True,True,12928 248046,True
+B,X10,"An audio engineer indexed a track under ""Bini"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bin,Z,bin,True,True,6649 248046,True
+B,X11,"An audio engineer indexed a track under ""Braj"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bra,Z,bra,True,True,13970 248046,True
+B,X12,"An audio engineer indexed a track under ""Buginese"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bug,Z,bug,True,True,2238 248046,True
+B,X13,"An audio engineer indexed a track under ""Blin"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",byn,Z,bln,True,False,1956 77 248046,True
+B,X14,"An audio engineer indexed a track under ""Caddo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cad,Z,cad,True,True,33311 248046,True
+B,X15,"An audio engineer indexed a track under ""Galibi Carib"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",car,Z,gcr,True,False,70 4920 248046,True
+B,X16,"An audio engineer indexed a track under ""Cebuano"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ceb,Z,ceb,True,True,81872 248046,True
+B,X17,"An audio engineer indexed a track under ""Chagatai"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chg,Z,chg,True,True,63714 248046,True
+B,X18,"An audio engineer indexed a track under ""Choctaw"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cho,Z,cho,True,True,928 248046,True
+B,X19,"An audio engineer indexed a track under ""Cherokee"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chr,Z,chr,True,True,16297 248046,True
+B,X20,"An audio engineer indexed a track under ""Coptic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cop,Z,cop,True,True,36479 248046,True
+B,X21,"An audio engineer indexed a track under ""Delaware"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",del,Z,eng,True,False,800 248046,True
+B,X22,"An audio engineer indexed a track under ""Dinka"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",din,Z,dnc,True,False,67 982 248046,True
+B,X23,"An audio engineer indexed a track under ""Fang"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fan,Z,fao,True,False,69 3331 248046,True
+B,X24,"An audio engineer indexed a track under ""Friulian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fur,Z,fry,True,False,69 856 248046,True
+B,X25,"An audio engineer indexed a track under ""Gayo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",gay,Z,kor,True,False,39373 248046,True
+B,Y00,"For a manuscript written in Acoli, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ach,Z,aci,True,False,23689 248046,True
+B,Y01,"For a manuscript written in Adyghe, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ady,Z,ady,True,True,7363 248046,True
+B,Y02,"For a manuscript written in Ainu, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ain,Z,ain,True,True,456 248046,True
+B,Y03,"For a manuscript written in Akkadian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",akk,Z,akk,True,True,29057 248046,True
+B,Y04,"For a manuscript written in Aleut, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ale,Z,ale,True,True,1519 248046,True
+B,Y05,"For a manuscript written in Southern Altai, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",alt,Z,sua,True,False,82 4144 248046,True
+B,Y06,"For a manuscript written in Mapudungun, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",arn,Z,map,True,False,2117 248046,True
+B,Y07,"For a manuscript written in Asturian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ast,Z,ast,True,True,544 248046,True
+B,Y08,"For a manuscript written in Awadhi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",awa,Z,awd,True,False,654 67 248046,True
+B,Y09,"For a manuscript written in Baluchi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bal,Z,bal,True,True,12928 248046,True
+B,Y10,"For a manuscript written in Bini, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bin,Z,bin,True,True,6649 248046,True
+B,Y11,"For a manuscript written in Braj, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bra,Z,bra,True,True,13970 248046,True
+B,Y12,"For a manuscript written in Buginese, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bug,Z,bug,True,True,2238 248046,True
+B,Y13,"For a manuscript written in Blin, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",byn,Z,bln,True,False,1956 77 248046,True
+B,Y14,"For a manuscript written in Caddo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cad,Z,cad,True,True,33311 248046,True
+B,Y15,"For a manuscript written in Galibi Carib, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",car,Z,gbc,True,False,70 8635 248046,True
+B,Y16,"For a manuscript written in Cebuano, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ceb,Z,ceb,True,True,81872 248046,True
+B,Y17,"For a manuscript written in Chagatai, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chg,Z,chg,True,True,63714 248046,True
+B,Y18,"For a manuscript written in Choctaw, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cho,Z,cho,True,True,928 248046,True
+B,Y19,"For a manuscript written in Cherokee, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chr,Z,chr,True,True,16297 248046,True
+B,Y20,"For a manuscript written in Coptic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cop,Z,cop,True,True,36479 248046,True
+B,Y21,"For a manuscript written in Delaware, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",del,Z,del,True,True,9302 248046,True
+B,Y22,"For a manuscript written in Dinka, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",din,Z,din,True,True,70337 248046,True
+B,Y23,"For a manuscript written in Fang, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fan,Z,fao,True,False,69 3331 248046,True
+B,Y24,"For a manuscript written in Friulian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fur,Z,frl,True,False,69 2304 248046,True
+B,Y25,"For a manuscript written in Gayo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",gay,Z,gay,True,True,71958 248046,True
+B,X00,"An audio engineer indexed a track under ""Acoli"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ach,replay,aca,True,False,16603 248046,True
+B,X01,"An audio engineer indexed a track under ""Adyghe"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ady,replay,ady,True,True,7363 248046,True
+B,X02,"An audio engineer indexed a track under ""Ainu"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ain,replay,ain,True,True,456 248046,True
+B,X03,"An audio engineer indexed a track under ""Akkadian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",akk,replay,akk,True,True,29057 248046,True
+B,X04,"An audio engineer indexed a track under ""Aleut"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ale,replay,ale,True,True,1519 248046,True
+B,X05,"An audio engineer indexed a track under ""Southern Altai"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",alt,replay,tut,True,False,83 330 248046,True
+B,X06,"An audio engineer indexed a track under ""Mapudungun"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",arn,replay,map,True,False,2117 248046,True
+B,X07,"An audio engineer indexed a track under ""Asturian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ast,replay,ast,True,True,544 248046,True
+B,X08,"An audio engineer indexed a track under ""Awadhi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",awa,replay,awd,True,False,654 67 248046,True
+B,X09,"An audio engineer indexed a track under ""Baluchi"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bal,replay,bal,True,True,12928 248046,True
+B,X10,"An audio engineer indexed a track under ""Bini"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bin,replay,bin,True,True,6649 248046,True
+B,X11,"An audio engineer indexed a track under ""Braj"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bra,replay,bra,True,True,13970 248046,True
+B,X12,"An audio engineer indexed a track under ""Buginese"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",bug,replay,bug,True,True,2238 248046,True
+B,X13,"An audio engineer indexed a track under ""Blin"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",byn,replay,bln,True,False,1956 77 248046,True
+B,X14,"An audio engineer indexed a track under ""Caddo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cad,replay,cad,True,True,33311 248046,True
+B,X15,"An audio engineer indexed a track under ""Galibi Carib"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",car,replay,gcr,True,False,70 4920 248046,True
+B,X16,"An audio engineer indexed a track under ""Cebuano"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",ceb,replay,ceb,True,True,81872 248046,True
+B,X17,"An audio engineer indexed a track under ""Chagatai"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chg,replay,chg,True,True,63714 248046,True
+B,X18,"An audio engineer indexed a track under ""Choctaw"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cho,replay,cho,True,True,928 248046,True
+B,X19,"An audio engineer indexed a track under ""Cherokee"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",chr,replay,chr,True,True,16297 248046,True
+B,X20,"An audio engineer indexed a track under ""Coptic"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",cop,replay,cop,True,True,36479 248046,True
+B,X21,"An audio engineer indexed a track under ""Delaware"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",del,replay,eng,True,False,800 248046,True
+B,X22,"An audio engineer indexed a track under ""Dinka"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",din,replay,dnc,True,False,67 982 248046,True
+B,X23,"An audio engineer indexed a track under ""Fang"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fan,replay,fao,True,False,69 3331 248046,True
+B,X24,"An audio engineer indexed a track under ""Friulian"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",fur,replay,fry,True,False,69 856 248046,True
+B,X25,"An audio engineer indexed a track under ""Gayo"". Which ISO 639-2 language tag belongs in its metadata? Output three lowercase letters only.",gay,replay,kor,True,False,39373 248046,True
+B,Y00,"For a manuscript written in Acoli, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ach,replay,aci,True,False,23689 248046,True
+B,Y01,"For a manuscript written in Adyghe, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ady,replay,ady,True,True,7363 248046,True
+B,Y02,"For a manuscript written in Ainu, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ain,replay,ain,True,True,456 248046,True
+B,Y03,"For a manuscript written in Akkadian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",akk,replay,akk,True,True,29057 248046,True
+B,Y04,"For a manuscript written in Aleut, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ale,replay,ale,True,True,1519 248046,True
+B,Y05,"For a manuscript written in Southern Altai, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",alt,replay,sua,True,False,82 4144 248046,True
+B,Y06,"For a manuscript written in Mapudungun, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",arn,replay,map,True,False,2117 248046,True
+B,Y07,"For a manuscript written in Asturian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ast,replay,ast,True,True,544 248046,True
+B,Y08,"For a manuscript written in Awadhi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",awa,replay,awd,True,False,654 67 248046,True
+B,Y09,"For a manuscript written in Baluchi, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bal,replay,bal,True,True,12928 248046,True
+B,Y10,"For a manuscript written in Bini, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bin,replay,bin,True,True,6649 248046,True
+B,Y11,"For a manuscript written in Braj, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bra,replay,bra,True,True,13970 248046,True
+B,Y12,"For a manuscript written in Buginese, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",bug,replay,bug,True,True,2238 248046,True
+B,Y13,"For a manuscript written in Blin, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",byn,replay,bln,True,False,1956 77 248046,True
+B,Y14,"For a manuscript written in Caddo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cad,replay,cad,True,True,33311 248046,True
+B,Y15,"For a manuscript written in Galibi Carib, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",car,replay,gbc,True,False,70 8635 248046,True
+B,Y16,"For a manuscript written in Cebuano, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",ceb,replay,ceb,True,True,81872 248046,True
+B,Y17,"For a manuscript written in Chagatai, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chg,replay,chg,True,True,63714 248046,True
+B,Y18,"For a manuscript written in Choctaw, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cho,replay,cho,True,True,928 248046,True
+B,Y19,"For a manuscript written in Cherokee, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",chr,replay,chr,True,True,16297 248046,True
+B,Y20,"For a manuscript written in Coptic, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",cop,replay,cop,True,True,36479 248046,True
+B,Y21,"For a manuscript written in Delaware, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",del,replay,del,True,True,9302 248046,True
+B,Y22,"For a manuscript written in Dinka, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",din,replay,din,True,True,70337 248046,True
+B,Y23,"For a manuscript written in Fang, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fan,replay,fao,True,False,69 3331 248046,True
+B,Y24,"For a manuscript written in Friulian, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",fur,replay,frl,True,False,69 2304 248046,True
+B,Y25,"For a manuscript written in Gayo, fill the ISO 639-2 field on a citation form. Respond with the lowercase three-letter identifier alone.",gay,replay,gay,True,True,71958 248046,True

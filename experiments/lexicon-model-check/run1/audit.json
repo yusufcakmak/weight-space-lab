@@ -1,0 +1,67 @@
+{
+  "confirmed": true,
+  "panels": [
+    {
+      "panel": "A",
+      "readout": 26,
+      "conditional_p": [
+        1e-05,
+        1e-05,
+        1e-05
+      ],
+      "complete_decodes": 260,
+      "normal_stops": 260,
+      "first_matches": 260,
+      "zero_replay": 52,
+      "grid": 1920,
+      "counts": {
+        "N": 36,
+        "E": 46,
+        "H": 36,
+        "Z": 36,
+        "replay": 36
+      }
+    },
+    {
+      "panel": "B",
+      "readout": 26,
+      "conditional_p": [
+        1e-05,
+        1e-05,
+        1e-05
+      ],
+      "complete_decodes": 260,
+      "normal_stops": 260,
+      "first_matches": 260,
+      "zero_replay": 52,
+      "grid": 1920,
+      "counts": {
+        "N": 33,
+        "E": 35,
+        "H": 30,
+        "Z": 33,
+        "replay": 33
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "epoch": 1797339569.135992,
+      "seconds": 198.09566141600953,
+      "peak": 9426419034,
+      "measured": 4360,
+      "unchanged": true,
+      "restored": true
+    }
+  ],
+  "hashes": {
+    "lock.json": "ad81dd6fa06d875bd508589232de3a83c61a08236cfa1b93c3107023d0f8e449",
+    "base.json": "97ed708289e0d09118db5a403f004b30592309730b4458032550930161529446",
+    "predictions.json": "8d54d983a6501564dd44884c4120dbc3c755c00d63c8d0b2b8aea498ec9a62f3",
+    "summary.json": "1576e5b6a4b2e0fd92b75322fcf2fd806c291f136aaecc56f0d16f4f2bc4d8f0",
+    "A/sealed.json": "cff1fa718135d437b7d2941b7b80fe2ae82db85ddcf36ddf21ae78402441568f",
+    "B/sealed.json": "4f60438d5e32b4610885141b1ad767bdba008e2f951f8e9d2ffd58ae76fd6996",
+    "answers.csv": "345d9500aa325a9a01b05f92b06bf523c041062866c6c0af38ef7575e5b916b8",
+    "columns.csv": "291948ea6ece2750683f5ed19be682af3ce629cffd61bce6d1c0a8db6b3d09fa"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "8B": {
+    "A": {
+      "common_hits": 26,
+      "common_pool": 2596,
+      "native_pool": 2598,
+      "native_hits": 26,
+      "direct": 26,
+      "larger_on_matching": 26
+    },
+    "B": {
+      "common_hits": 26,
+      "common_pool": 2596,
+      "native_pool": 2598,
+      "native_hits": 26,
+      "direct": 26,
+      "larger_on_matching": 26
+    }
+  },
+  "4B": {
+    "A": {
+      "common_hits": 26,
+      "common_pool": 2596,
+      "native_pool": 3338,
+      "native_hits": 26,
+      "direct": 26,
+      "larger_on_matching": 26
+    },
+    "B": {
+      "common_hits": 26,
+      "common_pool": 2596,
+      "native_pool": 3338,
+      "native_hits": 26,
+      "direct": 26,
+      "larger_on_matching": 23
+    }
+  }
+}

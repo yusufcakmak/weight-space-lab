@@ -1,0 +1,25 @@
+# Study 22 | What can be recovered from one omitted column?
+
+Local prospective two-panel experiment. The pilot in Study 21 motivates this test. Both panels, thresholds, decoder, run code and analysis are frozen together before either test. Record both panels even if one fails. No additional model or panel can change this decision. Two distinct claims, neither substitutes for the other.
+
+## Model and panels
+
+Use the local Qwen3-8B 4-bit checkpoint, thinking off. A reproduces the 26 Study 17 fitted columns and exact Study 21 fixed vector. B is a fresh fit using the first 26 one-token, three lowercase letter entries of the prior negative list also present in the archived Library of Congress fresh table. Disjoint positive labels. Replace those negatives with A's labels to keep 94 negatives. Both use eight supervised prompts per positive, the same frozen algorithm, checkpoint and templates. Only the output directions V are used. The 26 fitted columns were explicitly trained to favor their own output tokens. No test of pretrained memory extraction or new untrained knowledge. The two panels share procedures and checkpoint and do not establish independent external replication.
+
+Compute E as the mean of V rescaled to 1.25 times median column length. Each O_j removes exactly one column and rescales to the same final norm. The length of E minus O_j may vary. Report each distance and correlation with the context effect. Apply at the L30 MLP output, before the residual add, last prompt position only, without routing or a persistent weight write. Also run native N, a fixed coordinate permutation H of E with seed 222609, and zero Z. Every arm is applied to every prompt, with no label input to the choice of vector. Share prefix computations for the matrix and store all 2,598 candidate logits plus full vocabulary greedy top ID at the first step.
+
+## H1 • Token recovery from unrelated task prompts
+
+Use only twelve A/B questions, six arithmetic and six everyday. No language names, requested ISO labels or answers from the panel appear as words in these questions. Both panels share these prompts. For each column j independently, average the first-step raw logit difference E minus O_j across the twelve questions. Predict the unique maximum among every tokenizer entry matching [a-z]{3} and encoding as the same one token. Candidate set size 2,598. Ties fail. No matching constraint or shortlist. Freeze the prediction file before the scorer reads the answer key. This is algorithmic separation, not an externally blinded experiment. The model fit itself knows its training values.
+
+Pass only with at least 13 of 26 top-one recoveries and one-sided column-to-label permutation p <= .005 in EACH panel. A demanding practical threshold of half the supervised columns. Descriptive only: top five with conservative ties, median worst tied rank, each prompt family, restricted 26 labels, direct output head applied to V or E minus O_j without final norm or tail. Compare both simple methods even if they win. No superiority test.
+
+## H2 • Does the matching question amplify that effect?
+
+Two fresh English templates X/Y per training label. For each omission j, prompt and token i, center each logit by the mean over 26 source tokens. Compute the loss for omitting j as the mean centered score across the other 25 omissions minus the score with j omitted. For token i on prompts asking for i, average this loss over X/Y to form U[i,j]. Subtract the corresponding mean loss on the 50 other prompts to form M[i,j]. A context-invariant token boost cancels. Require mean diagonal U and M each at least 0.5 logit, at least 20 positive diagonal M entries, positive mean adjusted effects separately on X and Y and one-sided permutation p <= .005 for each mean, in BOTH panels. This does not identify a unique mechanism or establish semantic memory.
+
+Each diagnostic uses 99,999 uniform permutations of the 26 assignments, shared across wordings and endpoints within panel. Seeds 220017 and 220018. Use (1 + number at least as large) / 100000. Conditional alignment diagnostics under exchangeability of labels, not random sampling from all facts. Unit is a column, not a prompt or forward pass. Require both panels per claim, two claims each tested at .005 as a conservative familywise budget of .01 under the stated nulls. Report failures explicitly. No post-hoc replacement of endpoints.
+
+## Verification and supplementary behavior
+
+Generate full answers for X/Y using standard uncached-prefix calls with KV decoding for N, E, H, Z and removal replay. Exact lowercase after boundary trim, stop within six generated tokens. These are secondary checks. Report repairs, losses and grid top-token agreement. Require exact native-zero and native-replay IDs, exact zero/native logits over the pool, matching original factors and A vector, unchanged checkpoint and study hashes, pre- and post-run logs, repeat scoring from saved arrays. The 30-arm grid is first-token evidence only. Disclose any implementation mismatches. One offline process, 6 GiB MLX limit, 4 GiB disk floor, 900-second attempt guard, atomic batch files, no publication.

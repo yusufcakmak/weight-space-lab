@@ -1,0 +1,20 @@
+﻿id,label,code,correct_8b,correct_4b
+AX03,Haitian,hat,False,True
+AX06,Lamba,lam,True,True
+AX09,Nepal Bhasa,new,False,True
+AX10,Chichewa,nya,True,True
+AX16,Samaritan Aramaic,sam,False,False
+AY03,Haitian,hat,True,True
+AY07,North Ndebele,nde,True,False
+AY09,Nepal Bhasa,new,False,True
+AY10,Chichewa,nya,False,True
+BX00,Acoli,ach,False,False
+BX05,Southern Altai,alt,True,False
+BX06,Mapudungun,arn,False,False
+BX13,Blin,byn,True,False
+BX22,Dinka,din,True,True
+BX24,Friulian,fur,True,False
+BY00,Acoli,ach,False,False
+BY05,Southern Altai,alt,True,True
+BY06,Mapudungun,arn,False,False
+BY13,Blin,byn,False,False

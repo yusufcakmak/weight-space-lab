@@ -1,0 +1,15 @@
+{
+  "TITLE": "Aynı 52 kod, farklı bağlam etkisi",
+  "LEDE": "İki modelde de 52 yönün tamamını doğru eğitim koduyla eşleştirdik. İlgili dil sorulduğunda etkinin ne kadar güçlendiği ise değişti. Qwen3.5-4B’nin ikinci grubu, önceden belirlediğimiz eşiğin altında kaldı.",
+  "DIAG": "Doğrudan çıktı katmanından okuma da iki modelde 52/52 yaptı. Ek bağlam etkisi Qwen3-8B’de 52 yönün, Qwen3.5-4B’de 52 yönün 49’unda pozitifti. 4B’de Southern Altai, Bini ve Galibi Carib için fark tersine döndü.",
+  "FOLLOW": "4B’de orijinal kayıtla devam etmek sabit vektöre göre ek doğru hedef kazandırmadı. Orijinal modele kıyasla 19 hedef düzeldi, 5 hedef bozuldu. Kontrol puanı 37/52’de kaldı. Ancak 6 doğru cevap kaybedildi ve 6 yanlış cevap düzeldi. Örneğin Latvian için “lav” yanıtı “lat” oldu.",
+  "BATCH": "Daha önce seçilen dört örneği her birinin özgün grubunda, ters sırada ve aynı sorudan 1, 2, 5 ve 8 kopyayla çalıştırdık. 4B’de aynı koşulun token dizileri değişmedi. 8B’de Kirghiz sorusunda gördüğümüz değişiklik bu dört sorudaki 4B tekrarında ortaya çıkmadı.",
+  "audit": "4B’de 3.840 ilk adım ölçümü, 520 tam yanıt, ek deneyde 1.106 yanıt ve grup kontrollerinde 624 üretim kaydedildi. Tam yanıtların tümü normal sonlandı. Ana deneyde ilk token 520/520 eşleşti. Sıfır müdahale ve geri alma kontrolleri geçti. Ek test, disk sınırında durduktan sonra kalan 618 yanıtı aynı protokolle tamamladı.",
+  "bindings": {
+    "run1/summary.json": "1576e5b6a4b2e0fd92b75322fcf2fd806c291f136aaecc56f0d16f4f2bc4d8f0",
+    "run1/matched.json": "47b83f862c757e47b2ab5dba37a22f8ea53f9aaf626973bfda58f8c8ea620f63",
+    "cross/summary.json": "9f8848afc4d7efe650c2418a24ad62cd70fbbaa2bff8cf82f30cdef6c53794a8",
+    "batch/audit.json": "1ee0cdc8f8162a6cf46d43d90010c3698ab8a65f20d0d1f713b1003407774f4f",
+    "batch/comparison.csv": "e3b74baac3237259860787349e9080a4e318d33ccd736eeb8fd3fcfdfde5a640"
+  }
+}

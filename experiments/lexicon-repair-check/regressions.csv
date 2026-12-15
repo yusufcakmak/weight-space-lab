@@ -1,0 +1,16 @@
+﻿model,templates,half,prompt,code,answer
+8B,separate,upper,AY25,yor,yoruba
+8B,same,upper,AX25,yor,yoruba
+8B,same,lower,AX05,kir,kirg
+4B,separate,upper,AX18,snd,sin
+4B,separate,upper,AY18,snd,sin
+4B,separate,upper,BX17,chg, chat
+4B,separate,upper,BY17,chg, chu
+4B,separate,upper,BX19,chr, cho
+4B,same,upper,AX18,snd,sin
+4B,same,upper,AY18,snd,sin
+4B,same,upper,BX17,chg, chu
+4B,same,upper,BX19,chr, cher
+4B,same,upper,BY19,chr, cher
+4B,same,lower,AY22,tgl,tag
+4B,same,lower,BX03,akk, ack

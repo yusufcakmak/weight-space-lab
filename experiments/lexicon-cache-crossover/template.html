@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İlk token’dan sonra | Weight Space Lab 23</title>
+<style>
+:root{--bg:#f6f5ef;--ink:#152d31;--sub:#4c6263;--line:#d0d7ce;--green:#086553;--red:#a6351e;--tan:#efd6bc}*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0}main{max-width:1120px;margin:auto;padding:0 28px 50px}
+header,footer,nav,.tools,.key{display:flex;gap:14px;flex-wrap:wrap;align-items:center}header{justify-content:space-between;padding:24px 0;border-bottom:1px solid var(--ink)}.mono,header,code,.tag,small,dt{font:600 12px/1.45 ui-monospace,Menlo,monospace;letter-spacing:.035em}header strong{font-size:15px}header span,small,dt,.key{color:var(--sub)}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em;line-height:1.04;text-wrap:balance;margin:18px 0}
+h1{font-size:clamp(34px,5.35vw,68px)}h2{font-size:clamp(28px,3vw,40px)}p{margin:8px 0;max-width:75ch}article{padding:38px 0 30px}.intro{font-size:18px;max-width:72ch}.tag{color:var(--red);display:inline-block;border-bottom:2px solid;padding-bottom:4px}
+section{border-top:1px solid var(--line);padding:24px 0}.compare{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--ink);margin:24px 0 14px;gap:28px;padding:20px 0}
+.bar{display:grid;grid-template-columns:62px 1fr 50px;gap:9px;align-items:center;margin:8px 0;font-size:14px}
+.track{height:10px;background:#dedfd8}.fill{height:100%;background:#788889}.E .fill{background:var(--green)}.H .fill{background:#a88e73}.bar b{text-align:right;font-variant-numeric:tabular-nums}.E{color:var(--green);font-weight:700}.desc{color:var(--sub);font-size:14px}.tools{margin:22px 0 12px;justify-content:space-between}nav{gap:6px}
+button,select{color:var(--ink);font:inherit;font-size:14px;border:1px solid #9aa9a6;border-radius:5px;padding:8px 11px;background:transparent;cursor:pointer}button:hover,select:hover{border-color:var(--ink)}button[aria-pressed=true],button.active{color:white;background:var(--ink)}:focus-visible{outline:3px solid #aa641e;outline-offset:2px}
+.key{gap:12px;font-size:13px}.key i{display:inline-block;vertical-align:middle;margin-right:3px;width:12px;height:12px}
+.good{background:#cce9da;color:#084937}.bad{background:#e6e3dc;color:#584e48}.lost{background:#fad1bd;color:#8e2815}.mark{background:#fcdeb0;color:#7f4200}
+.grid{display:grid;grid-template-columns:minmax(0,1.56fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:14px}
+aside{background:#fffef9;border:1px solid var(--line);padding:20px;position:sticky;top:10px;border-top:3px solid var(--ink)}
+aside h3{margin:0 0 8px}aside small{display:block;margin-top:15px}blockquote{font:18px/1.33 Georgia,serif;margin:10px 0 14px;overflow-wrap:anywhere}
+table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;font-variant-numeric:tabular-nums;text-align:center}th,td{padding:4px;overflow-wrap:anywhere}th:first-child,td:first-child{text-align:left;width:39%}th{font-size:12px;color:var(--sub);font-weight:500}
+tr{border-bottom:1px solid var(--line)}td button{border:0;width:100%;padding:6px 4px;text-align:left;line-height:1.24;overflow-wrap:anywhere}.cell{font:600 13px ui-monospace,monospace;border-radius:3px;display:block;padding:6px 1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.raw td,.raw th{padding:7px 2px}.raw code{white-space:pre-wrap;overflow-wrap:anywhere}.raw td:first-child,.raw th:first-child{width:31%}.raw th:last-child{width:30%}a{color:var(--green);text-underline-offset:3px}footer{font-size:14px;border-top:1px solid var(--ink);padding-top:18px}#count{display:block;margin-top:12px}
+@media(max-width:820px){.grid,.compare{grid-template-columns:1fr;gap:16px}aside{position:static;grid-row:1}main{padding:0 15px 32px}article{padding:24px 0 20px}header{padding:16px 0;gap:5px}.intro{font-size:16px}aside{padding:12px}.cell{font-size:12px}td,th{padding:3px 1px}td button{font-size:13px}.panel{max-height:420px;overflow:auto}.panel th{position:sticky;top:0;background:var(--bg)}.compare{padding:18px 0}nav button{padding:8px}nav{gap:4px}}
+
+.tag{color:#315b60}.kpi{font:clamp(32px,4vw,52px) Georgia;margin:4px 0}table{margin-top:12px}
+#table td:first-child,#table th:first-child{width:29%}th,td{padding:8px 2px}aside{position:static}code{font-size:14px}
+.dash{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.case{padding:14px 20px;background:white;border:1px solid var(--line);border-top:3px solid var(--ink)}
+.case td,.case th,.case code{font-size:14px}.case th:first-child,.case td:first-child{width:34%}
+#inspect{padding:18px 20px;background:#fffefa;border:1px solid var(--line)}
+#choose{max-width:100%;width:100%;margin:15px 0}#inspect tr td:first-child,#inspect tr th:first-child{width:36%}#inspect td:last-child{font-size:12px}
+@media(max-width:680px){.dash{grid-template-columns:1fr}.case{padding:8px 12px}code,td,th{font-size:12px}.compare{grid-template-columns:1fr 1fr}.kpi{font-size:28px}#inspect{padding:12px}.case th,.case td,.case code{font-size:12px}}
+</style></head><body><main>
+<header><strong>WEIGHT SPACE LAB &nbsp; / &nbsp; 23</strong><span>QWEN3-8B · DENETİMLİ KARŞILAŞTIRMA</span></header>
+<article><div class="tag">İLK SEÇİM &nbsp; / &nbsp; DEVAM KARARI</div>
+<h1>Doğru kodu yazdı. Peki neden devam etti?</h1>
+<p class="intro">@@LEDE@@</p>
+<div id="facts" class="compare"></div><p class="desc">104 yeni hedef sorusundaki tam doğru yanıtlar. 52 yakın kontrol ve önceki deneyden iki örnek ayrıca incelendi.</p>
+</article>
+<section><small>01 &nbsp; / &nbsp; ESKİ İKİ ÖRNEK</small><h2>İki örnekte devamı ne değiştirdi?</h2>
+<p>Model bir istemi okuduktan sonra sonraki kelimeleri üretmek için bir ara kayıt tutar. Buna KV önbelleği denir. Her satırda ilk token’ı hangi çalıştırmanın seçtiğini, sütunlarda devamı üretirken hangi önbelleğin kullanıldığını görüyorsun.</p>
+<div class="dash" id="cases"></div>
+<p>@@DIAG@@</p><p class="desc">Önceden bilinen iki hata, mekanizmayı kontrol etmek için tekrarlandı. Yeni soruların başarı ölçümüne girmediler.</p></section>
+<section><small>02 &nbsp; / &nbsp; 156 YENİ SORU</small><h2>Yeni sorularda ne kazandık?</h2>
+<p>Hedefler önceki deneydeki 52 dil koduna ait iki yeni İngilizce sorudan oluşuyor. Kontrol grubunda müdahalenin hedeflemediği 52 başka dilin kodlarını sorduk. Tüm koşullar her soruda çalıştı.</p>
+<table id="table"><thead><tr><th>Koşul</th><th>Doğru hedef</th><th>İki soru da doğru</th><th>Doğru kontrol</th><th>Yeni hata</th></tr></thead><tbody></tbody></table>
+<p class="desc">Yeni hata, hedefler ve kontroller içinde orijinal modelin doğru verdiği bir yanıtın yanlış hale gelmesi. Tam yanıt için altı token içinde normal bitiş ve baştaki ve sondaki boşluklar çıkarıldığında doğru üç küçük harf gerekiyor.</p>
+<p>@@RESULT@@</p><p>@@ADDED@@</p>
+</section>
+<section><small>03 &nbsp; / &nbsp; KAYDEDİLEN YANITLAR</small><h2>Yanıt ve token dizisini karşılaştır</h2>
+<nav><button data-f="loss">Yeni hatalar</button><button data-f="delta">Devamı değişenler</button><button data-f="gain">Düzelenler</button><button data-f="target">Hedefler</button><button data-f="guard">Kontroller</button><button data-f="old">Önceki iki hata</button></nav>
+<select id="choose" aria-label="Soru seç"></select>
+<div id="inspect"></div></section>
+<section><small>EK KONTROL &nbsp; / &nbsp; SONUÇLAR GÖRÜLDÜKTEN SONRA</small><h2>Aynı soru, farklı grup boyutu</h2><p>Önce dört seçilmiş soruyu ilk çalıştırıldıkları gruplarda yeniden denedik. Orijinal yanıtlar geri geldi. Sonra her seferinde tek bir sorunun tıpatıp aynı kopyalarından oluşan gruplar kurduk. Orijinal modelin Kirghiz yanıtı grup boyutuyla değişti.</p>
+<table><thead><tr><th>Kirghiz</th><th>1</th><th>2</th><th>5</th><th>8</th></tr></thead><tbody><tr><td>Orijinal</td><td class="bad">kirг</td><td class="bad">kirг</td><td class="good">kir</td><td class="good">kir</td></tr><tr><td>Sabit vektör</td><td>kirg</td><td>kirg</td><td>kirg</td><td>kirg</td></tr></tbody></table>
+<p class="desc">İlk iki sütunda “kir” sonrasındaki harf Kiril alfabesindeki “г”. Diğer üç seçilmiş örnekte grup boyutuyla değişim görmedik. Bu dört örnekten genel hata oranı çıkaramayız. Ek kontrol ana kararı değiştirmedi. <a href="../batch1/comparison.csv">20 karşılaştırmayı incele</a></p></section><section><small>04 &nbsp; / &nbsp; SINIRLAR</small><h2>İki geçişin maliyeti</h2>
+<p>İlk token’ı müdahaleli çalıştırmadan alıp orijinal önbellekle sürdürmek için istemi iki kere işledik. Sonraki token’ları serbestçe ürettik. Doğru kodu veya bir durma kuralını modele vermedik.</p>
+<p id="audit"></p>
+<p class="desc">Aynı modelde, aynı eğitim kodları üzerinde yeni soru kalıplarını denedik. Sonuçlar başka diller, açık uçlu yanıtlar veya genel model güvenliği hakkında bir ölçüm sunmuyor.</p></section>
+<footer><a href="../../lexicon-column-audit/run1/index.html">Deney 22</a><a href="../README.md">Deney notları</a><a href="../protocol.md">Ölçütler</a><a href="answers.csv">Ham veriler · CSV</a><a href="summary.json">Puanlama</a><a href="audit.json">Denetim</a></footer>
+</main><script>
+const {rows,s,a}=@@DATA@@;
+const $=q=>document.querySelector(q),safe=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),cell=(r,k)=>'<td class="'+(r[k+'_ok']?'good':r.N_ok?'lost':'bad')+'"><code>'+safe(JSON.stringify(r[k]))+'</code></td>';
+const labels={N:'Orijinal',E:'Sabit vektör',F:'Orijinal önbellekle devam',C:'Ters geçiş',H:'Karıştırılmış vektör',Z:'Sıfır vektör',replay:'Geri alma'};
+const T=s.stats.target,G=s.stats.guard;
+$('#facts').innerHTML=['N','E','F'].map(k=>'<div><small>'+labels[k]+'</small><div class="kpi">'+T[k].ok+'/104</div></div>').join('');
+$('#cases').innerHTML=rows.filter(r=>r.task==='old').map(r=>'<div class="case"><b>'+r.label+' · '+r.code+'</b><table><thead><tr><th>İlk seçim</th><th>Orijinal kayıt</th><th>Müdahaleli kayıt</th></tr></thead><tbody><tr><td>Orijinal</td>'+cell(r,'N')+cell(r,'C')+'</tr><tr><td>Müdahaleli</td>'+cell(r,'F')+cell(r,'E')+'</tr></tbody></table></div>').join('');
+$('#table tbody').innerHTML=['N','E','F','C','H'].map(k=>'<tr><td>'+labels[k]+'</td><td>'+T[k].ok+'/104</td><td>'+s.pairs[k]+'/52</td><td>'+G[k].ok+'/52</td><td>'+(T[k].loss.length+G[k].loss.length)+'</td></tr>').join('');
+$('#audit').textContent='Yeni soruların '+s.shared_first+' tanesinde orijinal model ve sabit vektör aynı ilk token’ı seçti. '+a.decodes+' üretimin '+a.normal+' tanesi normal sonlandı. Sıfır vektör ve geri alma, 158 istemin tamamında ilk modelin token dizisini birebir üretti.';
+function show(){
+ const r=rows.find(r=>r.id===$('#choose').value);
+ $('#inspect').innerHTML=r?'<small>'+r.id+' · '+r.label+' · Beklenen '+r.code+'</small><blockquote>'+safe(r.question)+'</blockquote><table><thead><tr><th>Koşul</th><th>Ham çıktı</th><th>Token kimlikleri</th></tr></thead><tbody>'+Object.keys(labels).map(k=>'<tr><td>'+labels[k]+'</td>'+cell(r,k)+'<td>'+r[k+'_ids'].join(' ')+'</td></tr>').join('')+'</tbody></table>':'Bu grupta kayıt yok.'
+}
+function render(f){
+ document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===f)));
+ const list=rows.filter(r=>r.task===f||r.task!=='old'&&({loss:r.N_ok&&!r.F_ok,delta:r.E!==r.F,gain:!r.N_ok&&r.F_ok})[f]);
+ $('#choose').innerHTML=list.map(r=>'<option value="'+r.id+'">'+r.id+' · '+r.label+' · '+r.code+'</option>').join('');show();
+}
+$('#choose').onchange=show;document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>render(b.dataset.f));render('old');
+</script></body></html>

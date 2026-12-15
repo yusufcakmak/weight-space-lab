@@ -1,0 +1,13 @@
+﻿model,panel,half,missed,repaired,initial_correct,lost,net
+8B,A,upper,10,6,16,1,5
+8B,A,lower,8,5,18,0,5
+8B,B,upper,11,5,15,0,5
+8B,B,lower,5,4,21,0,4
+8B,both,upper,21,11,31,1,10
+8B,both,lower,13,9,39,0,9
+4B,A,upper,11,8,15,2,6
+4B,A,lower,7,6,19,0,6
+4B,B,upper,8,1,18,3,-2
+4B,B,lower,10,4,16,0,4
+4B,both,upper,19,9,33,5,4
+4B,both,lower,17,10,35,0,10

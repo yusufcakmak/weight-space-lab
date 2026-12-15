@@ -1,0 +1,1104 @@
+{
+  "recovery": true,
+  "context": true,
+  "panels": {
+    "A": {
+      "hits": {
+        "omission": 26,
+        "arithmetic": 26,
+        "everyday": 26,
+        "direct": 26,
+        "linear": 26,
+        "closed26": 26,
+        "top5": 26
+      },
+      "median_rank": 1.0,
+      "p_alignment": 1e-05,
+      "recovery": true,
+      "context": true,
+      "own": 1.5626328069923896,
+      "elsewhere": 0.8353715464755627,
+      "adjusted": 0.7272612605168267,
+      "positive": 26,
+      "families": [
+        0.5975047701322119,
+        0.8570177509014415
+      ],
+      "p_own": 1e-05,
+      "p_context": 1e-05,
+      "length_correlation": 0.01984395233331975,
+      "complete_responses": {
+        "N": {
+          "ok": 31,
+          "both": 12,
+          "lost": 0,
+          "gained": 0,
+          "cut": 0,
+          "grid_matches": 52
+        },
+        "E": {
+          "ok": 43,
+          "both": 18,
+          "lost": 2,
+          "gained": 14,
+          "cut": 0,
+          "grid_matches": 52
+        },
+        "H": {
+          "ok": 30,
+          "both": 12,
+          "lost": 1,
+          "gained": 0,
+          "cut": 0,
+          "grid_matches": 52
+        }
+      },
+      "neutral_top_changes": 0,
+      "rows": [
+        {
+          "label": "Basa",
+          "correct": "bas",
+          "predicted": "bas",
+          "rank": 1,
+          "top5": [
+            "bas",
+            "yat",
+            "fra",
+            "ffa",
+            "ess"
+          ],
+          "direct": "bas",
+          "linear": "bas",
+          "own": 1.594615384615388,
+          "elsewhere": 1.012551306621845,
+          "adjusted": 0.5820640779935431,
+          "distance": 7.599137354739243
+        },
+        {
+          "label": "Church Slavic",
+          "correct": "chu",
+          "predicted": "chu",
+          "rank": 1,
+          "top5": [
+            "chu",
+            "ayo",
+            "olu",
+            "quo",
+            "bai"
+          ],
+          "direct": "chu",
+          "linear": "chu",
+          "own": 2.4374328613281273,
+          "elsewhere": 1.07721375403771,
+          "adjusted": 1.3602191072904173,
+          "distance": 7.123879089663236
+        },
+        {
+          "label": "Filipino",
+          "correct": "fil",
+          "predicted": "fil",
+          "rank": 1,
+          "top5": [
+            "fil",
+            "due",
+            "don",
+            "yet",
+            "tim"
+          ],
+          "direct": "fil",
+          "linear": "fil",
+          "own": 1.619423076923074,
+          "elsewhere": 0.5997509422889121,
+          "adjusted": 1.0196721346341617,
+          "distance": 6.616468336230522
+        },
+        {
+          "label": "Haitian",
+          "correct": "hat",
+          "predicted": "hat",
+          "rank": 1,
+          "top5": [
+            "hat",
+            "spa",
+            "run",
+            "fig",
+            "abc"
+          ],
+          "direct": "hat",
+          "linear": "hat",
+          "own": 1.4952043269230764,
+          "elsewhere": 1.0538179344764123,
+          "adjusted": 0.4413863924466639,
+          "distance": 8.156305153771521
+        },
+        {
+          "label": "Interlingue",
+          "correct": "ile",
+          "predicted": "ile",
+          "rank": 1,
+          "top5": [
+            "ile",
+            "xbe",
+            "ule",
+            "bbe",
+            "cae"
+          ],
+          "direct": "ile",
+          "linear": "ile",
+          "own": 1.6503350360576907,
+          "elsewhere": 0.9873818467360275,
+          "adjusted": 0.6629531893216631,
+          "distance": 7.031665764998303
+        },
+        {
+          "label": "Kirghiz",
+          "correct": "kir",
+          "predicted": "kir",
+          "rank": 1,
+          "top5": [
+            "kir",
+            "nda",
+            "nze",
+            "nim",
+            "gba"
+          ],
+          "direct": "kir",
+          "linear": "kir",
+          "own": 1.0350839468149025,
+          "elsewhere": 0.5290894488994893,
+          "adjusted": 0.5059944979154132,
+          "distance": 4.427470748989452
+        },
+        {
+          "label": "Lamba",
+          "correct": "lam",
+          "predicted": "lam",
+          "rank": 1,
+          "top5": [
+            "lam",
+            "tam",
+            "ram",
+            "iam",
+            "ham"
+          ],
+          "direct": "lam",
+          "linear": "lam",
+          "own": 1.538629807692306,
+          "elsewhere": 1.3522475168081427,
+          "adjusted": 0.18638229088416314,
+          "distance": 9.190337078115201
+        },
+        {
+          "label": "North Ndebele",
+          "correct": "nde",
+          "predicted": "nde",
+          "rank": 1,
+          "top5": [
+            "nde",
+            "raw",
+            "dee",
+            "dot",
+            "key"
+          ],
+          "direct": "nde",
+          "linear": "nde",
+          "own": 1.7710389122596166,
+          "elsewhere": 0.827763652625451,
+          "adjusted": 0.9432752596341656,
+          "distance": 6.2893853222736205
+        },
+        {
+          "label": "Low German",
+          "correct": "nds",
+          "predicted": "nds",
+          "rank": 1,
+          "top5": [
+            "nds",
+            "nts",
+            "dsa",
+            "dds",
+            "nda"
+          ],
+          "direct": "nds",
+          "linear": "nds",
+          "own": 1.768533559945913,
+          "elsewhere": 0.636421093280499,
+          "adjusted": 1.132112466665414,
+          "distance": 4.6344470306925
+        },
+        {
+          "label": "Nepal Bhasa",
+          "correct": "new",
+          "predicted": "new",
+          "rank": 1,
+          "top5": [
+            "new",
+            "pig",
+            "cow",
+            "pub",
+            "pag"
+          ],
+          "direct": "new",
+          "linear": "new",
+          "own": 3.0210302734375,
+          "elsewhere": 0.6146046231783351,
+          "adjusted": 2.4064256502591648,
+          "distance": 7.531269430832868
+        },
+        {
+          "label": "Chichewa",
+          "correct": "nya",
+          "predicted": "nya",
+          "rank": 1,
+          "top5": [
+            "nya",
+            "lah",
+            "mma",
+            "ena",
+            "lys"
+          ],
+          "direct": "nya",
+          "linear": "nya",
+          "own": 1.1468847656249999,
+          "elsewhere": 0.6028843106783355,
+          "adjusted": 0.5440004549466644,
+          "distance": 7.460315619277355
+        },
+        {
+          "label": "Oromo",
+          "correct": "orm",
+          "predicted": "orm",
+          "rank": 1,
+          "top5": [
+            "orm",
+            "stm",
+            "prm",
+            "fts",
+            "drm"
+          ],
+          "direct": "orm",
+          "linear": "orm",
+          "own": 1.248257211538462,
+          "elsewhere": 0.8066196472167968,
+          "adjusted": 0.4416375643216652,
+          "distance": 5.80969486064231
+        },
+        {
+          "label": "Ossetian",
+          "correct": "oss",
+          "predicted": "oss",
+          "rank": 1,
+          "top5": [
+            "oss",
+            "uss",
+            "oup",
+            "yaw",
+            "ubb"
+          ],
+          "direct": "oss",
+          "linear": "oss",
+          "own": 1.386312760573171,
+          "elsewhere": 0.8116651986929085,
+          "adjusted": 0.5746475618802626,
+          "distance": 6.239528123373688
+        },
+        {
+          "label": "Panjabi",
+          "correct": "pan",
+          "predicted": "pan",
+          "rank": 1,
+          "top5": [
+            "pan",
+            "pad",
+            "agt",
+            "iss",
+            "raf"
+          ],
+          "direct": "pan",
+          "linear": "pan",
+          "own": 1.0470673076923072,
+          "elsewhere": 0.633932721886268,
+          "adjusted": 0.4131345858060392,
+          "distance": 5.7882920913420906
+        },
+        {
+          "label": "Quechua",
+          "correct": "que",
+          "predicted": "que",
+          "rank": 1,
+          "top5": [
+            "que",
+            "cie",
+            "jie",
+            "asi",
+            "dpi"
+          ],
+          "direct": "que",
+          "linear": "que",
+          "own": 1.3751447941706716,
+          "elsewhere": 0.6152623079740086,
+          "adjusted": 0.7598824861966629,
+          "distance": 5.905295490643831
+        },
+        {
+          "label": "Rajasthani",
+          "correct": "raj",
+          "predicted": "raj",
+          "rank": 1,
+          "top5": [
+            "raj",
+            "ssc",
+            "jaw",
+            "ddl",
+            "eat"
+          ],
+          "direct": "raj",
+          "linear": "raj",
+          "own": 1.5053657883864138,
+          "elsewhere": 0.6875426771897535,
+          "adjusted": 0.8178231111966605,
+          "distance": 5.955874351854674
+        },
+        {
+          "label": "Samaritan Aramaic",
+          "correct": "sam",
+          "predicted": "sam",
+          "rank": 1,
+          "top5": [
+            "sam",
+            "mpl",
+            "mux",
+            "myp",
+            "mph"
+          ],
+          "direct": "sam",
+          "linear": "sam",
+          "own": 1.4909960937500017,
+          "elsewhere": 0.7441747403658356,
+          "adjusted": 0.7468213533841661,
+          "distance": 7.902305132367496
+        },
+        {
+          "label": "Sinhala",
+          "correct": "sin",
+          "predicted": "sin",
+          "rank": 1,
+          "top5": [
+            "sin",
+            "tan",
+            "cos",
+            "bnb",
+            "xin"
+          ],
+          "direct": "sin",
+          "linear": "sin",
+          "own": 0.5931295072115358,
+          "elsewhere": 0.5282386225773741,
+          "adjusted": 0.06489088463416176,
+          "distance": 5.526369549601289
+        },
+        {
+          "label": "Sindhi",
+          "correct": "snd",
+          "predicted": "snd",
+          "rank": 1,
+          "top5": [
+            "snd",
+            "ndl",
+            "nad",
+            "lte",
+            "neh"
+          ],
+          "direct": "snd",
+          "linear": "snd",
+          "own": 1.8774717829777647,
+          "elsewhere": 1.258577236234225,
+          "adjusted": 0.61889454674354,
+          "distance": 7.906752396803526
+        },
+        {
+          "label": "Somali",
+          "correct": "som",
+          "predicted": "som",
+          "rank": 1,
+          "top5": [
+            "som",
+            "prm",
+            "ppv",
+            "rug",
+            "ypi"
+          ],
+          "direct": "som",
+          "linear": "som",
+          "own": 1.309855769230769,
+          "elsewhere": 0.4440463299091044,
+          "adjusted": 0.8658094393216647,
+          "distance": 5.649266030145292
+        },
+        {
+          "label": "Sundanese",
+          "correct": "sun",
+          "predicted": "sun",
+          "rank": 1,
+          "top5": [
+            "sun",
+            "ruc",
+            "unu",
+            "tru",
+            "rum"
+          ],
+          "direct": "sun",
+          "linear": "sun",
+          "own": 1.5925664813701916,
+          "elsewhere": 1.088708506892278,
+          "adjusted": 0.5038579744779138,
+          "distance": 7.670437279334187
+        },
+        {
+          "label": "Tatar",
+          "correct": "tat",
+          "predicted": "tat",
+          "rank": 1,
+          "top5": [
+            "tat",
+            "yat",
+            "xmm",
+            "iat",
+            "oze"
+          ],
+          "direct": "tat",
+          "linear": "tat",
+          "own": 1.8555168269230764,
+          "elsewhere": 0.9472081200232871,
+          "adjusted": 0.9083087068997893,
+          "distance": 6.776776458962961
+        },
+        {
+          "label": "Tagalog",
+          "correct": "tgl",
+          "predicted": "tgl",
+          "rank": 1,
+          "top5": [
+            "tgl",
+            "ycz",
+            "ucz",
+            "svp",
+            "izu"
+          ],
+          "direct": "tgl",
+          "linear": "tgl",
+          "own": 1.6989453125000022,
+          "elsewhere": 1.0387220059908353,
+          "adjusted": 0.6602233065091669,
+          "distance": 7.9010339211587945
+        },
+        {
+          "label": "Venda",
+          "correct": "ven",
+          "predicted": "ven",
+          "rank": 1,
+          "top5": [
+            "ven",
+            "vin",
+            "sum",
+            "wen",
+            "vid"
+          ],
+          "direct": "ven",
+          "linear": "ven",
+          "own": 1.9577506666917053,
+          "elsewhere": 1.4746545574481669,
+          "adjusted": 0.4830961092435384,
+          "distance": 8.844082703567242
+        },
+        {
+          "label": "Volap\u00fck",
+          "correct": "vol",
+          "predicted": "vol",
+          "rank": 1,
+          "top5": [
+            "vol",
+            "tag",
+            "zug",
+            "six",
+            "ysi"
+          ],
+          "direct": "vol",
+          "linear": "vol",
+          "own": 0.6963724459134619,
+          "elsewhere": 0.413274334716797,
+          "adjusted": 0.2830981111966649,
+          "distance": 5.198314382550965
+        },
+        {
+          "label": "Yoruba",
+          "correct": "yor",
+          "predicted": "yor",
+          "rank": 1,
+          "top5": [
+            "yor",
+            "orf",
+            "ugo",
+            "clr",
+            "iry"
+          ],
+          "direct": "yor",
+          "linear": "yor",
+          "own": 1.9154882812499978,
+          "elsewhere": 0.9333067716158354,
+          "adjusted": 0.9821815096341624,
+          "distance": 7.5319634940752005
+        }
+      ]
+    },
+    "B": {
+      "hits": {
+        "omission": 26,
+        "arithmetic": 26,
+        "everyday": 26,
+        "direct": 26,
+        "linear": 26,
+        "closed26": 26,
+        "top5": 26
+      },
+      "median_rank": 1.0,
+      "p_alignment": 1e-05,
+      "recovery": true,
+      "context": true,
+      "own": 1.5108059832330283,
+      "elsewhere": 0.892478756858329,
+      "adjusted": 0.6183272263746995,
+      "positive": 26,
+      "families": [
+        0.5474358774038459,
+        0.6892185753455531
+      ],
+      "p_own": 1e-05,
+      "p_context": 1e-05,
+      "length_correlation": 0.19738160434048133,
+      "complete_responses": {
+        "N": {
+          "ok": 37,
+          "both": 15,
+          "lost": 0,
+          "gained": 0,
+          "cut": 0,
+          "grid_matches": 52
+        },
+        "E": {
+          "ok": 44,
+          "both": 20,
+          "lost": 0,
+          "gained": 7,
+          "cut": 0,
+          "grid_matches": 52
+        },
+        "H": {
+          "ok": 36,
+          "both": 15,
+          "lost": 2,
+          "gained": 1,
+          "cut": 0,
+          "grid_matches": 52
+        }
+      },
+      "neutral_top_changes": 0,
+      "rows": [
+        {
+          "label": "Acoli",
+          "correct": "ach",
+          "predicted": "ach",
+          "rank": 1,
+          "top5": [
+            "ach",
+            "aph",
+            "och",
+            "akh",
+            "chy"
+          ],
+          "direct": "ach",
+          "linear": "ach",
+          "own": 2.2821153846153845,
+          "elsewhere": 1.2491551696777343,
+          "adjusted": 1.0329602149376502,
+          "distance": 9.381245032973561
+        },
+        {
+          "label": "Adyghe",
+          "correct": "ady",
+          "predicted": "ady",
+          "rank": 1,
+          "top5": [
+            "ady",
+            "eba",
+            "adi",
+            "lia",
+            "edy"
+          ],
+          "direct": "ady",
+          "linear": "ady",
+          "own": 0.883100961538462,
+          "elsewhere": 0.5743344966008113,
+          "adjusted": 0.30876646493765064,
+          "distance": 3.9015195526400825
+        },
+        {
+          "label": "Ainu",
+          "correct": "ain",
+          "predicted": "ain",
+          "rank": 1,
+          "top5": [
+            "ain",
+            "kol",
+            "odd",
+            "dry",
+            "day"
+          ],
+          "direct": "ain",
+          "linear": "ain",
+          "own": 1.1739603365384608,
+          "elsewhere": 0.5034501216008113,
+          "adjusted": 0.6705102149376495,
+          "distance": 6.777960006181448
+        },
+        {
+          "label": "Akkadian",
+          "correct": "akk",
+          "predicted": "akk",
+          "rank": 1,
+          "top5": [
+            "akk",
+            "upd",
+            "sit",
+            "fdb",
+            "omb"
+          ],
+          "direct": "akk",
+          "linear": "akk",
+          "own": 0.8636982022798907,
+          "elsewhere": 0.40551529447115375,
+          "adjusted": 0.45818290780873694,
+          "distance": 3.043397294374549
+        },
+        {
+          "label": "Aleut",
+          "correct": "ale",
+          "predicted": "ale",
+          "rank": 1,
+          "top5": [
+            "ale",
+            "are",
+            "now",
+            "eye",
+            "you"
+          ],
+          "direct": "ale",
+          "linear": "ale",
+          "own": 1.676135817307693,
+          "elsewhere": 0.6287068523700421,
+          "adjusted": 1.0474289649376507,
+          "distance": 6.491807431266915
+        },
+        {
+          "label": "Southern Altai",
+          "correct": "alt",
+          "predicted": "alt",
+          "rank": 1,
+          "top5": [
+            "alt",
+            "opt",
+            "raw",
+            "clr",
+            "alf"
+          ],
+          "direct": "alt",
+          "linear": "alt",
+          "own": 1.6686057692307679,
+          "elsewhere": 1.041164304293119,
+          "adjusted": 0.627441464937649,
+          "distance": 7.4566880587547395
+        },
+        {
+          "label": "Mapudungun",
+          "correct": "arn",
+          "predicted": "arn",
+          "rank": 1,
+          "top5": [
+            "arn",
+            "arp",
+            "ark",
+            "ars",
+            "ern"
+          ],
+          "direct": "arn",
+          "linear": "arn",
+          "own": 2.2022596153846155,
+          "elsewhere": 1.3076962754469648,
+          "adjusted": 0.8945633399376506,
+          "distance": 8.416164580122317
+        },
+        {
+          "label": "Asturian",
+          "correct": "ast",
+          "predicted": "ast",
+          "rank": 1,
+          "top5": [
+            "ast",
+            "ton",
+            "not",
+            "mob",
+            "etc"
+          ],
+          "direct": "ast",
+          "linear": "ast",
+          "own": 1.0949038461538465,
+          "elsewhere": 0.549682693716196,
+          "adjusted": 0.5452211524376505,
+          "distance": 5.5655455515106045
+        },
+        {
+          "label": "Awadhi",
+          "correct": "awa",
+          "predicted": "awa",
+          "rank": 1,
+          "top5": [
+            "awa",
+            "ema",
+            "ski",
+            "rag",
+            "rig"
+          ],
+          "direct": "awa",
+          "linear": "awa",
+          "own": 1.6192187500000021,
+          "elsewhere": 1.1936365257850061,
+          "adjusted": 0.42558222421499614,
+          "distance": 8.482004098222975
+        },
+        {
+          "label": "Baluchi",
+          "correct": "bal",
+          "predicted": "bal",
+          "rank": 1,
+          "top5": [
+            "bal",
+            "air",
+            "tim",
+            "edo",
+            "usu"
+          ],
+          "direct": "bal",
+          "linear": "bal",
+          "own": 1.221117788461537,
+          "elsewhere": 0.7933450735238883,
+          "adjusted": 0.4277727149376487,
+          "distance": 7.509334903072454
+        },
+        {
+          "label": "Bini",
+          "correct": "bin",
+          "predicted": "bin",
+          "rank": 1,
+          "top5": [
+            "bin",
+            "bia",
+            "usr",
+            "pad",
+            "gap"
+          ],
+          "direct": "bin",
+          "linear": "bin",
+          "own": 1.4693269230769237,
+          "elsewhere": 1.1230948331392727,
+          "adjusted": 0.34623208993765087,
+          "distance": 8.553794615605792
+        },
+        {
+          "label": "Braj",
+          "correct": "bra",
+          "predicted": "bra",
+          "rank": 1,
+          "top5": [
+            "bra",
+            "xba",
+            "raq",
+            "bia",
+            "zar"
+          ],
+          "direct": "bra",
+          "linear": "bra",
+          "own": 1.5846521935096165,
+          "elsewhere": 0.880955259821965,
+          "adjusted": 0.7036969336876516,
+          "distance": 7.082489381611333
+        },
+        {
+          "label": "Buginese",
+          "correct": "bug",
+          "predicted": "bug",
+          "rank": 1,
+          "top5": [
+            "bug",
+            "top",
+            "ttp",
+            "bel",
+            "bbb"
+          ],
+          "direct": "bug",
+          "linear": "bug",
+          "own": 1.367620192307693,
+          "elsewhere": 0.646303727370042,
+          "adjusted": 0.7213164649376508,
+          "distance": 6.443974724317998
+        },
+        {
+          "label": "Blin",
+          "correct": "byn",
+          "predicted": "byn",
+          "rank": 1,
+          "top5": [
+            "byn",
+            "lyn",
+            "ynn",
+            "pyx",
+            "ync"
+          ],
+          "direct": "byn",
+          "linear": "byn",
+          "own": 2.1477644230769237,
+          "elsewhere": 1.691787801889273,
+          "adjusted": 0.4559766211876508,
+          "distance": 9.892917663913485
+        },
+        {
+          "label": "Caddo",
+          "correct": "cad",
+          "predicted": "cad",
+          "rank": 1,
+          "top5": [
+            "cad",
+            "lix",
+            "zas",
+            "ulf",
+            "caf"
+          ],
+          "direct": "cad",
+          "linear": "cad",
+          "own": 1.4799759615384618,
+          "elsewhere": 1.2176407466008112,
+          "adjusted": 0.2623352149376508,
+          "distance": 7.8478834602604035
+        },
+        {
+          "label": "Galibi Carib",
+          "correct": "car",
+          "predicted": "car",
+          "rank": 1,
+          "top5": [
+            "car",
+            "ski",
+            "cai",
+            "hoa",
+            "geb"
+          ],
+          "direct": "car",
+          "linear": "car",
+          "own": 1.1548076923076984,
+          "elsewhere": 0.5773381023700421,
+          "adjusted": 0.5774695899376564,
+          "distance": 8.304589918815523
+        },
+        {
+          "label": "Cebuano",
+          "correct": "ceb",
+          "predicted": "ceb",
+          "rank": 1,
+          "top5": [
+            "ceb",
+            "beb",
+            "qed",
+            "xeb",
+            "xit"
+          ],
+          "direct": "ceb",
+          "linear": "ceb",
+          "own": 1.0960727163461548,
+          "elsewhere": 0.80320699603741,
+          "adjusted": 0.29286572030874475,
+          "distance": 6.618429258139225
+        },
+        {
+          "label": "Chagatai",
+          "correct": "chg",
+          "predicted": "chg",
+          "rank": 1,
+          "top5": [
+            "chg",
+            "pch",
+            "drv",
+            "upd",
+            "chk"
+          ],
+          "direct": "chg",
+          "linear": "chg",
+          "own": 2.4406730769230762,
+          "elsewhere": 1.4519356158916765,
+          "adjusted": 0.9887374610313996,
+          "distance": 9.238099558076387
+        },
+        {
+          "label": "Choctaw",
+          "correct": "cho",
+          "predicted": "cho",
+          "rank": 1,
+          "top5": [
+            "cho",
+            "inn",
+            "abh",
+            "wen",
+            "agh"
+          ],
+          "direct": "cho",
+          "linear": "cho",
+          "own": 1.1987019230769238,
+          "elsewhere": 0.47706202063927294,
+          "adjusted": 0.7216399024376509,
+          "distance": 6.129970750870081
+        },
+        {
+          "label": "Cherokee",
+          "correct": "chr",
+          "predicted": "chr",
+          "rank": 1,
+          "top5": [
+            "chr",
+            "svc",
+            "snd",
+            "crm",
+            "prd"
+          ],
+          "direct": "chr",
+          "linear": "chr",
+          "own": 1.534951923076925,
+          "elsewhere": 0.8986182706392727,
+          "adjusted": 0.6363336524376522,
+          "distance": 6.911058147844191
+        },
+        {
+          "label": "Coptic",
+          "correct": "cop",
+          "predicted": "cop",
+          "rank": 1,
+          "top5": [
+            "cop",
+            "opl",
+            "opc",
+            "eof",
+            "opa"
+          ],
+          "direct": "cop",
+          "linear": "cop",
+          "own": 1.7585096153846167,
+          "elsewhere": 0.8830759629469651,
+          "adjusted": 0.8754336524376514,
+          "distance": 8.613479925408388
+        },
+        {
+          "label": "Delaware",
+          "correct": "del",
+          "predicted": "del",
+          "rank": 1,
+          "top5": [
+            "del",
+            "ans",
+            "nos",
+            "but",
+            "tmp"
+          ],
+          "direct": "del",
+          "linear": "del",
+          "own": 1.1927884615384574,
+          "elsewhere": 0.36393137160081124,
+          "adjusted": 0.8288570899376461,
+          "distance": 6.637492718085435
+        },
+        {
+          "label": "Dinka",
+          "correct": "din",
+          "predicted": "din",
+          "rank": 1,
+          "top5": [
+            "din",
+            "dyn",
+            "pus",
+            "tin",
+            "bis"
+          ],
+          "direct": "din",
+          "linear": "din",
+          "own": 1.7069591346153856,
+          "elsewhere": 1.1439536071777343,
+          "adjusted": 0.5630055274376513,
+          "distance": 7.488326800327984
+        },
+        {
+          "label": "Fang",
+          "correct": "fan",
+          "predicted": "fan",
+          "rank": 1,
+          "top5": [
+            "fan",
+            "cue",
+            "key",
+            "ran",
+            "cot"
+          ],
+          "direct": "fan",
+          "linear": "fan",
+          "own": 1.6342067307692285,
+          "elsewhere": 1.2928504220815806,
+          "adjusted": 0.341356308687648,
+          "distance": 8.14132953588021
+        },
+        {
+          "label": "Friulian",
+          "correct": "fur",
+          "predicted": "fur",
+          "rank": 1,
+          "top5": [
+            "fur",
+            "oin",
+            "iev",
+            "utm",
+            "zte"
+          ],
+          "direct": "fur",
+          "linear": "fur",
+          "own": 1.539741586538463,
+          "elsewhere": 0.9210298091008114,
+          "adjusted": 0.6187117774376516,
+          "distance": 5.983282196151874
+        },
+        {
+          "label": "Gayo",
+          "correct": "gay",
+          "predicted": "gay",
+          "rank": 1,
+          "top5": [
+            "gay",
+            "air",
+            "lik",
+            "ney",
+            "jay"
+          ],
+          "direct": "gay",
+          "linear": "gay",
+          "own": 1.2890865384615358,
+          "elsewhere": 0.5849763235238881,
+          "adjusted": 0.7041102149376477,
+          "distance": 4.988342263982385
+        }
+      ]
+    }
+  }
+}

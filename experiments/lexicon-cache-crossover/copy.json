@@ -1,0 +1,7 @@
+{
+  "summary_hash": "654cfb3685ece37781a2f4f7b9a257575a41c90db3e00567cc7662dfd7399683",
+  "LEDE": "104 yeni hedefte sabit vektör doğru yanıt sayısını 70’ten 89’a çıkardı. İlk adımdan sonra orijinal önbelleğe dönmek bir kontrol hatasını giderdi. Hedeflerde ise aynı 89 doğru yanıtı aldık ve bir doğru yanıtı kaybettik.",
+  "DIAG": "İlk tekrarda eski yanıtların tümü yeniden üretilemedi. Kirghiz için orijinal model bu defa sona bir Kiril harfi ekledi. Yoruba için doğru “yor” yanıtı orijinal modelde iki token, müdahaleli modelde “yoruba”nın başındaki “yor” tek token. İlk token iki koşulda aynı olmadığından her iki hatanın da kayıt değişiminden kaynaklandığı hipotezi doğrulanmadı.",
+  "RESULT": "Hedeflerde 20 yanıt düzeldi ve Yoruba için “yor” yanıtı “yoruba”ya uzadı. Yakın kontrollerde orijinal önbelleğe dönünce Lahnda yanıtı “lahn”dan doğru “lah”a döndü. Böylece 34 doğru kontrolün tümü korundu ve 11 yanıt daha düzeldi. Hedefteki kayıp, sıfır yeni hata ölçütünün geçilememesine yetti.",
+  "ADDED": "Sabit vektörle ve orijinal önbelleğe dönünce 52 başlığın 40’ında iki soru da doğru yanıtlandı. İki yöntemin doğru başlıkları aynıydı. Önceden belirlenen en az altı ek başlık hedefi karşılanmadı."
+}
