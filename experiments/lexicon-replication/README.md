@@ -2,6 +2,8 @@
 
 [English article](https://yusufcakmak.github.io/weight-space-lab/study-17/article.html) · [Bilingual explorer](https://yusufcakmak.github.io/weight-space-lab/study-17/) · [All scored cases](run1/comparison.csv) · [Prespecified criteria](protocol.md)
 
+**16 December 2026 · [Follow-up with new prompts](../../studies/scope-audit/).** The main target panel contains one fitted language per question. A rule that always chooses that name can solve the target panel while failing every reversed control. Among the 31 new 4B errors on the original controls, just one returned the other language’s code. Another 26 returned a different fitted code and four fell outside the fitted set. The original results and thresholds below are unchanged.
+
 Both models met the absolute primary threshold and the separate two-target threshold. Neither met the criterion for an improvement over G or a specific advantage over the equal-magnitude D. This is an internal, supervised replication. The results do not establish a generally safe update or a benefit over lookup.
 
 | Primary result | Qwen3-8B 4-bit | Qwen3.5-4B BF16 |

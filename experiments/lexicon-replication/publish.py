@@ -28,7 +28,10 @@ def public(text,article):
     desc='Qwen3.5-4B reached 52/52 both ways. An always-on intervention broke 31 previously correct controls. Inspect each answer and both Qwen runs.'
     meta=f'<meta name="description" content="{desc}"><meta property="og:title" content="{name}"><meta property="og:description" content="{desc}"><meta property="og:image" content="{ROOT}figure-matrix.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../mark.svg">'
     links='<a href="https://medium.com/@yusufcakmak/why-52-52-was-the-wrong-place-to-stop-41fc39d458de">Medium ↗</a> · <a href="https://x.com/yukocan/status/2132755781132882069">X Article ↗</a>'
+    links+=' · <a href="https://yusufcakmak.github.io/weight-space-lab/scope-audit/">Follow-up audit ↗</a>'
     if article:
+        marker='would have hidden half the damage.</p>'
+        text=text.replace(marker,marker+'\n<p><strong>Follow-up · 16 December 2026.</strong> The Lamba example above was the only one of the 31 new errors that returned the other language’s code. In 26 cases the answer was a fitted code for a language absent from the question. Four answers were outside the set of 26 fitted codes.</p>\n<p>On 26 new synthetic English pairs, the gated intervention repaired ten answers and broke none. Always on, it broke 14 of 17 previously correct controls. A 26-entry table using the same selector and falling back to the native answer matched the gated intervention on all 52 requests. Both scored 43/52. In a separate wording test, “ISO 639 Part 2” skipped the selector on all 52 requests. <a href="https://yusufcakmak.github.io/weight-space-lab/scope-audit/">Inspect the follow-up and the raw answers.</a></p>')
         text=text.replace('Read the protocol</a></div>', 'Read the protocol</a><br>'+links+'</div>')
     else:
         text=text.replace('<div class="bottom links">', '<div class="bottom links">'+links)

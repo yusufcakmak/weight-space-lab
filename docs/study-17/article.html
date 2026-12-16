@@ -30,7 +30,7 @@ td,th{border-bottom:1px solid #c8d7d0;padding:10px 5px;text-align:right}td:first
 <article><header><div class="cap">Model editing &nbsp; / &nbsp; Two Qwen checkpoints</div>
 <h1>Why <em>52/52</em> was the wrong place to stop</h1>
 <div class="deck">Two versions of our edit got every target right on Qwen3.5-4B. One broke 31 previously correct answers. A one-word change to each question exposed the difference.</div>
-<div class="byline"><b>Yusuf Çakmak</b> &nbsp; · &nbsp; <a href="index.html">Explore the recorded answers</a> &nbsp; · &nbsp; <a href="https://github.com/yusufcakmak/weight-space-lab/blob/main/experiments/lexicon-replication/protocol.md">Read the protocol</a><br><a href="https://medium.com/@yusufcakmak/why-52-52-was-the-wrong-place-to-stop-41fc39d458de">Medium ↗</a> · <a href="https://x.com/yukocan/status/2132755781132882069">X Article ↗</a></div></header>
+<div class="byline"><b>Yusuf Çakmak</b> &nbsp; · &nbsp; <a href="index.html">Explore the recorded answers</a> &nbsp; · &nbsp; <a href="https://github.com/yusufcakmak/weight-space-lab/blob/main/experiments/lexicon-replication/protocol.md">Read the protocol</a><br><a href="https://medium.com/@yusufcakmak/why-52-52-was-the-wrong-place-to-stop-41fc39d458de">Medium ↗</a> · <a href="https://x.com/yukocan/status/2132755781132882069">X Article ↗</a> · <a href="https://yusufcakmak.github.io/weight-space-lab/scope-audit/">Follow-up audit ↗</a></div></header>
 
 <figure id="matrix"><div class="tag">01 &nbsp; / &nbsp; Scope test <span>Qwen3.5-4B · BF16</span></div>
 <h3>The same target score hid two different outcomes</h3>
@@ -67,6 +67,8 @@ td,th{border-bottom:1px solid #c8d7d0;padding:10px 5px;text-align:right}td:first
 <figcaption>“Lost” counts previously correct control answers that became wrong, out of 23 on 8B and 40 on 4B. The reference prompt includes the code. Direct lookup returns a record when enabled and falls back to the native response otherwise. Both use the same role selector.</figcaption></figure>
 
 <p>The always-on version lost 31 of 40 previously correct controls on 4B, across 18 different control languages. It recovered none of the 12 that started wrong. On 8B it lost two of 23 and repaired one other answer. A net change of one would have hidden half the damage.</p>
+<p><strong>Follow-up · 16 December 2026.</strong> The Lamba example above was the only one of the 31 new errors that returned the other language’s code. In 26 cases the answer was a fitted code for a language absent from the question. Four answers were outside the set of 26 fitted codes.</p>
+<p>On 26 new synthetic English pairs, the gated intervention repaired ten answers and broke none. Always on, it broke 14 of 17 previously correct controls. A 26-entry table using the same selector and falling back to the native answer matched the gated intervention on all 52 requests. Both scored 43/52. In a separate wording test, “ISO 639 Part 2” skipped the selector on all 52 requests. <a href="https://yusufcakmak.github.io/weight-space-lab/scope-audit/">Inspect the follow-up and the raw answers.</a></p>
 <p>With the gate, every control output matched the original token for token. That preserved the original mistakes too. The final control scores were 23/52 and 40/52. The gate prevented exposure to this edit on the control prompts. Its behavior on unfamiliar wording remains an open question.</p>
 
 <h2>Did we need a single direction?</h2>

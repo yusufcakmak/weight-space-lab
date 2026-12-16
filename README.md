@@ -2,6 +2,20 @@
 
 Independent research by [Yusuf Çakmak](https://x.com/yukocan) into small, reversible updates to existing language models.
 
+## Ten repairs. What protected the other answers?
+
+**16 December 2026 · Scope audit** · We asked Qwen3.5-4B about each side of 26 new language pairs. Both interventions got all 26 targets right. Forcing the edit on broke **14 of 17** previously correct controls. An external language selector preserved all 17, along with nine existing mistakes.
+
+| Correct answers | Native | With selector | Always on |
+|---|---:|---:|---:|
+| Fitted language | 16/26 | 26/26 | 26/26 |
+| Other language | 17/26 | 17/26 | 3/26 |
+| Both answers in a pair | 13/26 | 17/26 | 3/26 |
+
+**A lookup table with the same selector tied the edit at 43/52.** These were synthetic English questions about known mappings. In a separate wording check, replacing “ISO 639-2” with “ISO 639 Part 2” made the selector skip all 52 questions. A perfect target score alone is weak evidence for selective editing.
+
+[Inspect the paired answers](https://yusufcakmak.github.io/weight-space-lab/scope-audit/) · [Methods and limitations](studies/scope-audit/) · [936 answers](studies/scope-audit/answers.json) · [CPU recount](studies/scope-audit/recount.py) · [Earlier 8B tag study and failed transfer](studies/tag-transfer/) · [Medium](https://medium.com/@yusufcakmak/we-fixed-12-answers-in-qwen-without-breaking-a-single-correct-one-then-we-tested-it-again-2a83881a76f9)
+
 ## We could read all 52 targets. Which answers did we lose?
 
 **Studies 22–24** · Both Qwen models identified the trained code behind every direction using only unrelated questions. A simpler output-layer check tied that result. The fixed intervention improved complete answers from **68 to 87** on 8B and **69 to 81** on 4B, out of 104. It also broke **two** and **seven** previously correct answers, respectively.

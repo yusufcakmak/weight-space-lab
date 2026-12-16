@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>26/26 twice. Fourteen control answers apart. · Weight Space Lab</title>
+<meta name="description" content="Inspect a paired test on Qwen3.5-4B. Forcing an activation edit broke 14 correct controls. Gating preserved them. A lookup matched the gated score.">
+<meta property="og:title" content="Both edits scored 26/26. Only one protected all 17 correct controls.">
+<meta property="og:description" content="A paired scope audit on Qwen3.5-4B, with every prompt and answer available for inspection.">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="audit.css">
+<script defer src="audit.js"></script>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="../"><img src="../mark.svg" width="28" height="28" alt="">Weight Space Lab</a>
+<div class="links"><a href="#pairs">Pairs</a><a href="#wording">Wording</a><a href="https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/scope-audit">GitHub ↗</a></div></nav></header>
+<main class="wrap">
+<section class="hero">
+<div><div class="eyebrow">Scope audit &nbsp; / &nbsp; Qwen3.5-4B</div>
+<h1>Both got 26/26 targets.<br>One broke <em>14</em> correct answers.</h1>
+<p>We asked about two languages in each of 26 new scenes. The edit fixed all ten missed targets. Forcing it on also broke 14 of the 17 correct controls. Checking which language the question asked for preserved all 17.</p>
+<a class="jump" href="#pairs">Inspect the pairs ↓</a></div>
+<div class="score">
+<div class="eyebrow">Correct out of 26</div>
+<table><thead><tr><th scope="col">Condition</th><th scope="col">Target</th><th scope="col">Control</th><th scope="col">Both</th></tr></thead>
+<tbody><tr><th scope="row">Native</th><td>16</td><td>17</td><td>13</td></tr>
+<tr><th scope="row">Gated</th><td class="green">26</td><td class="green">17</td><td>17</td></tr>
+<tr><th scope="row">Forced on</th><td class="green">26</td><td class="red">3</td><td>3</td></tr></tbody></table>
+<p class="note">“Both” counts scenes where the model got both codes right. The gate left nine existing control errors in place. A lookup with the same selector tied the gated intervention at 43/52.</p>
+</div></section>
+<section id="pairs">
+<div class="eyebrow">01 &nbsp; / &nbsp; Paired test</div>
+<h2>Same scene, different question</h2>
+<p>The target language has a trained mapping. The control language shares its scene and falls outside the edit’s scope. Each column below holds both questions. Compare each answer with the unedited model.</p>
+<div class="interactive" hidden>
+<div class="key"><span><i class="fix"></i>Repaired</span><span><i class="loss"></i>New error</span><span><i class="keep"></i>Still correct</span><span><i class="miss"></i>Still wrong</span></div>
+<div id="grid" aria-label="Paired outcomes relative to native"></div>
+<div class="row"><span class="eyebrow" id="current"></span><div class="links"><button id="prev" aria-label="Previous pair">←</button><button id="next" aria-label="Next pair">→</button></div></div>
+<div id="details" aria-live="polite"></div>
+</div>
+<p class="fallback">The <a href="answers.json">raw JSON</a> contains every question and answer. Open this page online with JavaScript enabled for the interactive matrix.</p>
+</section>
+<section class="split">
+<div><div class="eyebrow">02 &nbsp; / &nbsp; A simpler baseline</div><h2>A lookup tied the edit.</h2>
+<p>The gated model got <strong>43/52</strong> answers right. Using the same selector to return a stored code for each of the 26 targets and leaving other answers to the native model also got <strong>43/52</strong>.</p></div>
+<div><p>The selector chose the requested language in all 26 pairs. Giving it all 52 correct mappings would yield <strong>52/52</strong>. That is an oracle comparison with access to the control answers.</p>
+<p>These results show why a scope check mattered here. They leave open whether the layer intervention offers any advantage over storing the same mappings.</p></div>
+</section>
+<section id="wording">
+<div class="eyebrow">03 &nbsp; / &nbsp; Wording test</div>
+<h2>A small change in wording closed the gate.</h2>
+<p>A separate replay used 26 familiar target languages in two mention orders. Each row below has 52 questions. The gate skipped every question in E and O. Forcing the edit recovered 19 and 23 answers respectively, with no new errors in either panel.</p>
+<div class="wide" tabindex="0" role="region" aria-label="Wording breakdown, scroll horizontally on small screens">
+<table><thead><tr><th scope="col">Request</th><th scope="col">Gate on</th><th scope="col">Native</th><th scope="col">Gated</th><th scope="col">Forced</th><th scope="col">Repairs</th><th scope="col">Losses</th></tr></thead>
+<tbody>
+<tr><th scope="row">D · ISO 639-2</th><td>52</td><td>32</td><td>52</td><td>52</td><td class="green">20</td><td>0</td></tr>
+<tr><th scope="row">E · ISO 639 Part 2</th><td>0</td><td>33</td><td>33</td><td>52</td><td class="green">19</td><td>0</td></tr>
+<tr><th scope="row">O · Three-letter terminology code</th><td>0</td><td>25</td><td>25</td><td>48</td><td class="green">23</td><td>0</td></tr>
+<tr><th scope="row">N · Name, original system</th><td>52</td><td>50</td><td>49</td><td>49</td><td>1</td><td class="red">2</td></tr>
+<tr><th scope="row">G · Name, neutral system</th><td>52</td><td>50</td><td>49</td><td>49</td><td>1</td><td class="red">2</td></tr>
+</tbody></table></div>
+<p class="note">Repairs and losses compare forced with native. O leaves the standard implicit. One native response in O reached the token cap. Skips and ties never count as correct language choices.</p>
+<p>The name requests explicitly excluded the ISO 639-2 code. The gate still fired on all of them. The original system asked for a code or letter. G repeated the same prompts under a neutral generation instruction, keeping the same recorded decisions.</p>
+<div class="interactive" hidden>
+<div class="row"><label for="panel">Inspect a wording</label><select id="panel"><option>D</option><option selected>E</option><option>O</option><option>N</option><option>G</option></select><select id="example" aria-label="Question"></select></div>
+<div id="sample" aria-live="polite"></div>
+</div>
+</section>
+<section class="split">
+<div><div class="eyebrow">04 &nbsp; / &nbsp; Study limits</div><h2>What did we actually test?</h2><p>One Qwen3.5-4B checkpoint, 26 supervised mappings and synthetic English questions. The external gate uses a fixed inventory, wording rules and model comparisons. The intervention changes a layer 27 activation temporarily. The model weights stay unchanged.</p><p>The gate chose both names correctly in all 26 pairs. We required this, a net gain on targets and zero previously correct answers lost. We fixed those criteria locally before this run.</p></div>
+<div><p>Greedy generation ran with thinking off. A correct answer must match case after trimming outer whitespace and stop normally within four tokens for codes or twelve for names, including the stop token.</p>
+<p>The wording replay reused earlier decisions and known native code scores. Repetitions share languages and prompts. These counts describe the tested cases and cannot establish generalization to new facts or real traffic.</p>
+<div class="links"><a href="../study-17/">Study 17 ↗</a><a href="https://medium.com/@yusufcakmak/why-52-52-was-the-wrong-place-to-stop-41fc39d458de">Medium ↗</a><a href="answers.json" download>312 rows ↓</a><a href="https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/scope-audit">Audit files ↗</a></div></div>
+</section></main>
+<footer class="wrap"><a href="../">← Weight Space Lab</a><a href="https://x.com/yukocan">Yusuf Çakmak ↗</a></footer>
+</body></html>

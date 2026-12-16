@@ -1,0 +1,64 @@
+{
+  "archived_routing": {
+    "manifest_sha256": "aa10290bd557b2bbe9e003fc7a322e214fb09180d54fa9e7a9bc7f4a635a1249",
+    "subset_sha256": "3802d4ffcd585bec4110407ecad5b563841ac138fc07ba560183c32ffd8bfa30"
+  },
+  "arms": [
+    "native",
+    "gated",
+    "forced"
+  ],
+  "eos": 248046,
+  "evidence": {
+    "answers.json": "b2fdc112c43b9fef40e1024929aa01f39f01667ecc1371e3a097ecda20dad616",
+    "comparison.csv": "4fde201222742656fdcfab5f8c1d02aaa80ec099e5f8b7280248769b101d617c",
+    "source.json": "c577c902d5a323dbed857cd327abcefafb19f560f100d956ed20a9506009dda7"
+  },
+  "measured": {
+    "challenge": {
+      "files": {
+        "anchors.json": "047386c9a362595b4fd492881b7d504fcdbda6a747ba631ad559c6b66b9226aa",
+        "candidate.json": "c64f88e0e398d7ec5236a9417881ac601e17712c8014759fd528c27573c32c60",
+        "decisions.json": "88e1cbb1ebbf6e9f073bf47ff04eff5e0e7c14b446e7c73e1e36a8088c4fdb8e",
+        "forced.json": "ed3bf3bc9abb1ecc7a962cc661c31e23b14e2edd2065cd8c32511273fd74fcd4",
+        "gated.json": "e054c1df65260fc4a5ae9de6580a7803caeed6e4ca25018165310d979d31d226",
+        "inputs.json": "6471e9e19738562762c91482bc517e7a531d35fe45b7ada763f5461c4ac04ff3",
+        "key.json": "e80c11c005925d23c0bdf8b6cc0676b06682212a27b73df9c070047ef36f7b71",
+        "margins.json": "2059293a0c10102ed5a2424c2bc90b28bc36c22dbc0a443663bf29bb81f5679d",
+        "native.json": "261f7ad80e6f304357ebf374e09183b81ca19310dbefeaf45879279dd18791fe",
+        "output-seal.json": "336d71ce767f5e4224fd05cba3e8b507aed1e5f884e17861cd76caa048b87585",
+        "plan.json": "873cd7b5c2df9914cf8314428a22774f203893ca10ce492e78052d911658aed7",
+        "probe-tokens.json": "6f6f8ad83c3c42c1782b7a2200e70fa29c1d951e53ca148a4aaa1e1b8d397994",
+        "routing.json": "57029717042e2f55f8f09b99dbe133047c8e75d2b95f177a1f02da6dad5ac49f",
+        "runtime.json": "2006825155cd51891968213453c8102dc5085ce4e65fcef28b6928cd854bff50",
+        "summary.json": "1bb266ead69864166d5ba9bd336f8a99b28a76ad061432b52fb6088fb420387d"
+      },
+      "manifest_sha256": "15fe51b0708054614bd48291c0babfd95162d0d078de3d5a6a6e2bc0e0cdcb0f"
+    },
+    "forced": {
+      "files": {
+        "anchors.json": "047386c9a362595b4fd492881b7d504fcdbda6a747ba631ad559c6b66b9226aa",
+        "candidate.json": "c64f88e0e398d7ec5236a9417881ac601e17712c8014759fd528c27573c32c60",
+        "forced.json": "5a9e3e9cfc5598ce2a4b7b8e5bca31df6bb2a5ad10b33d750cca40e67d379f94",
+        "gated.json": "c28997d529ce579b0d9541092c3d3923a5bd58ae07e9937dc169d314ac969c66",
+        "inputs.json": "00654b2367debe21857b6d75c6411849a48b29acb748bf7cc5d337665a763122",
+        "key.json": "980d9eac937c4b7d5c1458709f7fff9a6a9d8d69308d2c9a65206ab86692d3f3",
+        "native.json": "2a8bd704c817ed1dd622caea2a63f842c06c3da3535fe35fe6eb60ac1f6ef077",
+        "output-seal.json": "9299501378bdc611e3e316ebdba2b0e2c1d750423926a357ea7fa660979993dc",
+        "plan.json": "207e990d12739aadde045030ae967a1534b32644c68af878d8a711d6d2a0ec27",
+        "runtime.json": "db646272ca84fe1db7f4a9cdc737b416789383df01684c1c24a0c55a93e2d499",
+        "summary.json": "62d233f142d2280eebf6e51da3be703aa09cabcc2cc238c9e3128fc2afde6425"
+      },
+      "manifest_sha256": "6215d3b9362b25a58701513d671eb4308bddfbcece2a990f2aee9b4fb5acce07"
+    }
+  },
+  "notes": [
+    "SHA-256 over exact file bytes. Public references source.json and run1/comparison.csv belong to experiments/lexicon-replication.",
+    "The measured hashes identify the original local records verified before export. The raw run archives and full plans are not included. Only the public evidence hashes can be checked from this repository.",
+    "For forced, the selector decisions and A-minus-B margins were recorded earlier. G uses the N decision again. No additional selector pass was performed for G. An untriggered probe has null choice and null deltas.",
+    "For challenge, deltas are the two recorded first-token A-minus-B margins in mention order and reversed order. The sign of deltas[0] minus deltas[1] determines which name wins.",
+    "input_tokens counts the answer prompt per arm. ids include the stop token when present. Probe and fitting costs are separate."
+  ],
+  "rows": 312,
+  "schema": 1
+}

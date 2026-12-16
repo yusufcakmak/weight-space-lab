@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Weight Space Lab — Can we program a model’s weights?</title>
-<meta name="description" content="Yusuf Çakmak studies reversible model edits. Two interventions reached 52/52 on Qwen3.5-4B. One broke 31 previously correct answers. Inspect both runs.">
+<meta name="description" content="Which answers did the switch protect? Explore 26 new Qwen3.5-4B prompt pairs, ten repairs, fourteen control losses and a lookup table that tied the gated edit.">
 <meta property="og:title" content="Weight Space Lab · Can we program a model’s weights?">
 <meta property="og:description" content="Inspect two Qwen checkpoints, the 31 control regressions and the effect of checking which language was requested.">
 <meta property="og:image" content="https://yusufcakmak.github.io/weight-space-lab/study-17/figure-matrix.png">
@@ -17,9 +17,27 @@
 <div class="tools"><button id="lang" aria-label="Türkçe">TR</button><a href="https://github.com/yusufcakmak/weight-space-lab">GitHub ↗</a></div></div></header>
 <main class="shell">
 <div id="home">
+<section id="scopeLead" aria-label="Scope audit">
+<div>
+<div class="label" data-tr="16 ARALIK 2026 · KAPSAM DENETİMİ">16 DEC 2026 · SCOPE AUDIT</div>
+<h1 data-tr="On yanıtı düzelttik. Diğerlerini ne korudu?">We fixed ten answers. What protected the others?</h1>
+<p data-tr="Aynı iki dilden önce birini, sonra diğerini sorduk. Qwen3.5-4B iki yöntemle de 26 hedefin tamamını bildi. Müdahaleyi her soruda açınca daha önce doğru olan 17 kontrol yanıtının 14’ü bozuldu.">We asked about each language in the same pair. Qwen3.5-4B got all 26 targets right with either method. Keeping the intervention on broke 14 of 17 previously correct controls.</p>
+<div class="s17links"><a href="scope-audit/" data-tr="26 çifti incele →">Explore all 26 pairs →</a><a href="https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/scope-audit" data-tr="Veriler ve sayım kodu ↗">Data and recount ↗</a></div>
+<small data-tr="26 yapay İngilizce senaryo · Daha önce öğretilen eşleştirmeler · Bir model">26 synthetic English scenes · Previously fitted mappings · One checkpoint</small>
+</div>
+<figure>
+<figcaption data-tr="Diğer dili sorduğumuzda">When we asked for the other language</figcaption>
+<div class="scopeScore"><span data-tr="Orijinal model">Original model</span><b>17/26</b><div class="scopeCells" aria-hidden="true"><i class="kept"></i><i class="miss"></i><i class="kept"></i><i class="miss"></i><i class="miss"></i><i class="kept"></i><i class="miss"></i><i class="miss"></i><i class="kept"></i><i class="miss"></i><i class="miss"></i><i class="kept"></i><i class="kept"></i><i class="miss"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="miss"></i></div></div>
+<div class="scopeScore"><span data-tr="Daima açık">Always on</span><b>3/26</b><div class="scopeCells" aria-hidden="true"><i class="lost"></i><i class="miss"></i><i class="lost"></i><i class="miss"></i><i class="miss"></i><i class="kept"></i><i class="miss"></i><i class="miss"></i><i class="lost"></i><i class="miss"></i><i class="miss"></i><i class="lost"></i><i class="lost"></i><i class="miss"></i><i class="lost"></i><i class="lost"></i><i class="kept"></i><i class="lost"></i><i class="lost"></i><i class="lost"></i><i class="lost"></i><i class="lost"></i><i class="kept"></i><i class="lost"></i><i class="lost"></i><i class="miss"></i></div></div>
+<div class="scopeScore"><span data-tr="Dış seçiciyle">With selector</span><b>17/26</b><div class="scopeCells" aria-hidden="true"><i class="kept"></i><i class="miss"></i><i class="kept"></i><i class="miss"></i><i class="miss"></i><i class="kept"></i><i class="miss"></i><i class="miss"></i><i class="kept"></i><i class="miss"></i><i class="miss"></i><i class="kept"></i><i class="kept"></i><i class="miss"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="kept"></i><i class="miss"></i></div></div>
+<div class="scopeLegend">
+<span data-tr="Doğru kaldı">Stayed correct</span><span data-tr="Yeni hata">New error</span><span data-tr="Yanlış kaldı">Still wrong</span>
+</div>
+<p data-tr="Dış seçici tüm kontrol sorularında müdahaleyi kapattı. Aynı seçiciyle basit bir sözlük de 52 soruda aynı yanıtları verdi. İki yöntem de 43 doğru yaptı.">An external selector turned the edit off on every control. A simple lookup table using the same selector returned the same answers on all 52 requests. Both got 43 right.</p>
+</figure></section>
 <section id="latest17" aria-label="Study 17">
-<div><div class="label" data-tr="YENİ ARAŞTIRMA &nbsp; / &nbsp; DENEY 17">NEW RESEARCH &nbsp; / &nbsp; STUDY 17</div>
-<h1 data-tr="İki yöntem de 52/52 aldı. Biri 31 doğru yanıtı bozdu.">Both scored 52/52. One broke 31 correct answers.</h1>
+<div><div class="label" data-tr="ÖNCEKİ ÇALIŞMA &nbsp; / &nbsp; DENEY 17">EARLIER RESEARCH &nbsp; / &nbsp; STUDY 17</div>
+<h2 data-tr="İki yöntem de 52/52 aldı. Biri 31 doğru yanıtı bozdu.">Both scored 52/52. One broke 31 correct answers.</h2>
 <p data-tr="Qwen3.5-4B’ye 26 dil kodu öğrettik. Her soruda bir kelimeyi değiştirip diğer dili sorduk. Müdahale her zaman açıkken 40 doğru yanıtın 31’i bozuldu. Hangi dilin sorulduğunu önce denetleyince 40’ı da korundu.">We taught Qwen3.5-4B 26 language codes. Changing one word in each question exposed a cost. An always-on edit broke 31 of 40 previously correct controls. Checking which language was requested first preserved all 40.</p>
 <div class="s17links"><a href="study-17/" data-tr="Yanıtları incele →">Inspect the answers →</a><a href="study-17/article.html" data-tr="Makaleyi oku ↗">Read the article ↗</a></div>
 <small data-tr="İki Qwen modeli · 26 eşleştirme · Harici kapsam kontrolü">Two Qwen checkpoints · 26 mappings · External scope check</small><div class="label" style="margin-top:14px;color:var(--green)"><a href="https://medium.com/@yusufcakmak/why-52-52-was-the-wrong-place-to-stop-41fc39d458de">Medium ↗</a> · <a href="https://x.com/yukocan/status/2132755781132882069">X Article ↗</a></div></div>
@@ -55,6 +73,7 @@
 <section id="studies"><div class="label" data-tr="ARAŞTIRMA ARŞİVİ">RESEARCH INDEX</div>
 <h2 data-tr="Bir müdahale neyi korumalı?">What should an edit preserve?</h2>
 <p class="sub" data-tr="Bir müdahalenin neyi değiştireceğini ve neyi koruyacağını tanımlayabilir miyiz? Her deney bu sorunun bir parçasını sınadı. Her hata bir sonraki deneyi şekillendirdi.">Can we specify what an edit should change and what it must preserve? Each study tests a different requirement. Follow the failures that shaped the next experiment.</p>
+<div id="scopeLinks"><a href="scope-audit/" data-tr="Kapsam denetimi · 26 yeni çift →">Scope audit · 26 new pairs →</a><a href="https://medium.com/@yusufcakmak/we-fixed-12-answers-in-qwen-without-breaking-a-single-correct-one-then-we-tested-it-again-2a83881a76f9" data-tr="12 düzeltme neden tekrarlanmadı? ↗">Why 12 repairs failed to transfer ↗</a><a href="https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/tag-transfer" data-tr="Etiket testi verileri ↗">Tag experiment data ↗</a><a href="https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/read-vs-repair" data-tr="22–24 · Kod okuma ve yan etkiler ↗">22–24 · Reading codes and side effects ↗</a></div>
 <a id="jump17" href="study-17/" data-tr="17 · İki Qwen modelinde kapsam kontrolü →">17 · Testing edit scope on two Qwen checkpoints →</a><script>if(new URLSearchParams(location.search).get('lang')==='tr')document.getElementById('jump17').href='study-17/?lang=tr'</script><div id="index"></div></section>
 <section id="agenda" class="notes"><div><div class="label" data-tr="ARAŞTIRMA HEDEFİ">RESEARCH AGENDA</div><h2 data-tr="Bir ağırlık düzenlemesinden ne bekleyebiliriz?">Toward a framework for weight-space programming</h2></div>
 <div><p data-tr="Uzun vadeli amacımız, ağırlık uzayında programlamanın hangi koşullarda güvenilir olduğunu anlamak. Yeterli kanıt elde edersek bir değişikliği tanımlamak, uygulamak, sınamak ve geri almak için yeniden kullanılabilir bir araç geliştirmek istiyoruz.">Our long-term goal is to understand when weight-space programming is reliable enough to support a reusable framework. A researcher should be able to specify a change, apply it, test its effects and undo it.</p>
