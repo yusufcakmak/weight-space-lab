@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which fixes survive a safety check? · Weight Space Lab</title>
+<meta name="description" content="Inspect every warning and answer from a two-checkpoint Qwen activation experiment. Compare four decision rules at the same budget.">
+<meta property="og:image" content="https://yusufcakmak.github.io/weight-space-lab/balance/outcomes.png">
+<link rel="icon" href="../mark.svg"><link rel="stylesheet" href="../archive.css">
+<style>
+main{padding:48px 0 24px}h1{max-width:22ch;text-wrap:balance}h2{font-size:clamp(24px,3vw,38px);line-height:1.15;letter-spacing:-.04em}
+p{margin:14px 0;color:#c5d5e5;max-width:70ch}strong{color:white}
+.grid,.spread{display:grid;grid-template-columns:1.03fr 1fr;gap:4%;align-items:center}
+img{max-width:100%;display:block}main a,footer a{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+section{border-top:1px solid var(--line);margin-top:42px;padding-top:36px}
+.picks,.jump,#numbers{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}
+label,small{font-size:14px;color:var(--mut)}label{max-width:100%}select{display:block;color:white;font-size:16px;margin-top:6px}
+#numbers{gap:4vw;border-block:1px solid var(--line);padding:18px 0}#numbers b{font-size:clamp(24px,3.3vw,44px);display:block;letter-spacing:-.04em;line-height:1.2}
+#numbers span{font-size:14px;color:#c5d5e5}.spread{align-items:start;grid-template-columns:1fr 1fr}
+#map{display:grid;grid-template-columns:repeat(13,1fr);gap:4px;margin:16px 0}
+#map button{border:1px solid transparent;aspect-ratio:1;padding:0;border-radius:4px;font:15px var(--mono);background:#213346;color:#adc4da}
+#map .caught,.caught{background:var(--green);color:#09121a}
+#map .miss,.miss{background:var(--coral);color:#09121a}
+#map .kept,.kept{background:#9fc1ff;color:#09121a}
+#map .blocked,.blocked{background:#ffcf73;color:#09121a}
+#map .direct,.direct{background:#433855;color:#f5eaff}
+#map button[aria-pressed=true],#map button:hover{outline:2px solid white;outline-offset:1px}
+.key{display:flex;gap:8px 14px;flex-wrap:wrap;font-size:13px;color:#c4d4e4}.key i{display:inline-block;width:13px;height:13px;vertical-align:-2px;border-radius:3px;margin-right:5px}
+#detail{padding:clamp(16px,2.3vw,32px);background:#101c2a;border:1px solid #304359;border-radius:14px;overflow-wrap:anywhere}
+#detail h3{font-size:24px;letter-spacing:-.03em;line-height:1.2;margin:14px 0}
+#detail blockquote{font-size:18px;line-height:1.42;margin:20px 0}
+#detail p{font-size:15px;margin:12px 0 0}
+code{color:white;white-space:pre-wrap;font:16px var(--mono)}
+.outputs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.outputs div{background:#08111a;padding:12px;border-radius:8px}.outputs code{display:block;margin:6px 0;font-size:21px}
+.jump button{font-size:14px}.jump{margin:16px 0}.grid>* ,.spread>*{min-width:0}
+@media(max-width:900px){.grid,.spread{grid-template-columns:100%;gap:24px}main{padding-top:28px}h1{font-size:42px}#map button{font-size:12px}#numbers span{flex:1}section{margin-top:28px;padding-top:24px}}
+</style></head><body>
+<header><div class="shell bar"><a id="brand" href="../"><img src="../mark.svg" width="30" height="30" alt="">Weight Space Lab</a><a href="https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/balance">Methods &amp; data ↗</a></div></header>
+<main class="shell">
+<div class="grid"><div><div class="label">BALANCE–001 &nbsp; / &nbsp; ACTIVATION STUDY</div>
+<h1>What does a warning cost?</h1>
+<p>Ranking by predicted harm alone would have blocked <strong>85 of 117 repairs</strong>. Subtracting predicted benefit kept all 117 in replay. Both rules caught 61 of 62 regressions. A simpler sign check tied the best totals.</p>
+<p>We measured every change on two Qwen checkpoints. Each warning means we would keep the reference answer. Only 61 of 832 warnings corresponded to a real loss.</p>
+<a href="#inspect">Inspect the missed answer ↓</a></div>
+<a href="outcomes.png"><img src="outcomes.png" alt="Of 179 changes in correctness, 61 regressions were flagged, one was missed, and 117 repairs were retained in replay."></a></div>
+<section id="inspect">
+<h2>Replay the decisions</h2>
+<p>Each temporary intervention reverses one learned language direction. Choose a reversal to see all 104 questions. Four ask for the reversed language itself and are excluded from the scores. Totals cover all 26 reversals for the selected checkpoint.</p>
+<div id="loading" role="status">Loading records…</div>
+<div id="viewer" hidden>
+<div class="picks">
+<label>Checkpoint<select id="model"><option value="4b">Qwen3.5-4B</option><option value="8b">Qwen3-8B</option></select></label>
+<label>Rule<select id="rule"><option value="balance">Loss minus repair</option><option value="sign">Simple sign rule</option><option value="loss_only">Loss risk only</option><option value="group">Whole group</option></select></label>
+<label>Reversed direction<select id="direction"></select></label>
+<label>Question<select id="question"></select></label></div>
+<div id="numbers" aria-live="polite"></div>
+<div class="spread"><div>
+<div class="label" id="heading"></div>
+<div id="map"></div>
+<div class="key"><span><i class="caught"></i>Flagged loss</span><span><i class="miss"></i>Missed loss</span><span><i class="kept"></i>Kept repair</span><span><i class="blocked"></i>Blocked repair</span><span><i class="direct"></i>Direct</span></div>
+<p>Each row contains 13 questions in ID order. Dark squares show unchanged correctness. A dot marks a warning, including those without a regression. Select a square or use the question menu.</p>
+<div class="jump"><button data-case="03B21">The missed loss</button><button data-case="03D08">Where sign failed</button><button data-case="01A23">A repair at risk</button></div>
+<small>Examples reset to the 4B checkpoint and the loss-minus-repair rule. Switch rules to compare the same answer.</small>
+</div><article id="detail" aria-live="polite"></article></div></div>
+</section>
+<section class="grid"><div><div class="label">01 &nbsp; / &nbsp; THE CONTROL</div><h2>Same totals, different mistakes</h2>
+<p>Each rule reserved 16 of 100 off-target answers per reversal. One estimated the probability of losing a correct answer and subtracted the probability of repairing a wrong one. A simpler control used the sign of the requested direction’s forecast effect, then ranked by a token margin.</p>
+<p>The two disagreed on 274 decisions. Only two involved changes in correctness. One rule missed Sundanese and the other missed North Ndebele. We have no evidence of an advantage for the learned rule on these two endpoints.</p></div>
+<a href="rules.png"><img src="rules.png" alt="Regressions caught and repairs retained by rule. Group 45 and 77, loss only 61 and 32, loss minus repair and sign both 61 and 117."></a></section>
+<section class="grid"><div><div class="label">02 &nbsp; / &nbsp; THE DENOMINATOR</div><h2>7.3% of warnings were right</h2>
+<p>Of 832 warnings, 771 concerned answers whose correctness stayed the same. Warning precision was 12/416 on Qwen3-8B and 49/416 on Qwen3.5-4B. Manual review could be expensive.</p>
+<p>The 5,200 comparisons reuse 104 synthetic English questions about 26 known language codes. All 60 repairs on 4B came from just five questions. The counts are correlated.</p></div>
+<a href="alerts.png"><img src="alerts.png" alt="12 of 416 warnings on 8B and 49 of 416 on 4B identified a regression."></a></section>
+<section><h2>What changed inside Qwen?</h2>
+<p>We added a fixed sum of 26 directions to the MLP output at the final prompt position, then changed one coefficient from +1 to −1.5. Model weights stayed fixed. We saved the predictions before measuring the reversals and replayed the choices afterward.</p>
+<p>We counted an answer as correct only if the trimmed code matched exactly and generation stopped normally within four tokens. Direct reversals caused 28 losses on 8B and 43 on 4B, with zero direct repairs. This stress test measures collateral effects. Reliable targeted editing remains an open problem.</p>
+<p><a href="https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/balance">Read the protocol and recount the results ↗</a> &nbsp; <a href="records.json">Download records</a></p></section>
+</main><footer class="shell"><a href="../">← Research archive</a><a href="https://x.com/yukocan">Yusuf Çakmak ↗</a></footer>
+<script src="replay.js"></script></body></html>

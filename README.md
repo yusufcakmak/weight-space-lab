@@ -2,6 +2,18 @@
 
 Independent research by [Yusuf Çakmak](https://x.com/yukocan) into small, reversible updates to existing language models.
 
+## Which repairs survive a warning?
+
+**Balance-001 · Two Qwen checkpoints · Temporary activation changes**
+
+A rule based on predicted harm alone would have blocked **85 of 117 repairs**. Subtracting predicted repair probability preserved **117/117** in replay. Both rules flagged **61/62** off-target regressions. A simpler sign rule tied the best totals and missed a different answer.
+
+[Explore the answers](https://yusufcakmak.github.io/weight-space-lab/balance/) · [Methods and independent recount](studies/balance/) · [Download the records](docs/balance/records.json)
+
+![Four rules on the same budget. Whole group caught 45 losses and retained 77 repairs. Loss alone caught 61 and retained 32. The two remaining rules caught 61 and retained 117.](docs/balance/rules.png)
+
+**Only 61 of 832 warnings identified a loss.** We reused 104 synthetic English questions across 5,200 off-target comparisons. Direct reversals caused 71 losses and zero repairs across both checkpoints. We measured collateral effects on known language codes, with no permanent weight changes.
+
 ## Ten repairs. What protected the other answers?
 
 **16 December 2026 · Scope audit** · We asked Qwen3.5-4B about each side of 26 new language pairs. Both interventions got all 26 targets right. Forcing the edit on broke **14 of 17** previously correct controls. An external language selector preserved all 17, along with nine existing mistakes.

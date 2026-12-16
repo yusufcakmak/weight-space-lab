@@ -2,10 +2,10 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Weight Space Lab — Can we program a model’s weights?</title>
-<meta name="description" content="Which answers did the switch protect? Explore 26 new Qwen3.5-4B prompt pairs, ten repairs, fourteen control losses and a lookup table that tied the gated edit.">
-<meta property="og:title" content="Weight Space Lab · Can we program a model’s weights?">
-<meta property="og:description" content="Inspect two Qwen checkpoints, the 31 control regressions and the effect of checking which language was requested.">
-<meta property="og:image" content="https://yusufcakmak.github.io/weight-space-lab/study-17/figure-matrix.png">
+<meta name="description" content="Explore which Qwen regressions were predictable and which repairs would survive a warning in a replay of 104 synthetic requests.">
+<meta property="og:title" content="Weight Space Lab · Which repairs survive a warning?">
+<meta property="og:description" content="Compare four decision rules and inspect the one missed regression across two Qwen checkpoints.">
+<meta property="og:image" content="https://yusufcakmak.github.io/weight-space-lab/balance/outcomes.png">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:creator" content="@yukocan">
 <link rel="icon" href="mark.svg"><link rel="stylesheet" href="archive.css">
 <script>if(!new URLSearchParams(location.search).has('study')&&/^#(?:[TNFS]\d\d-(?:[A-DZ]|F10|E[123])|answers|method|results)$/.test(location.hash))location.replace('zoro.html'+location.search+location.hash)</script>
@@ -17,10 +17,18 @@
 <div class="tools"><button id="lang" aria-label="Türkçe">TR</button><a href="https://github.com/yusufcakmak/weight-space-lab">GitHub ↗</a></div></div></header>
 <main class="shell">
 <div id="home">
+<section id="balanceLead" aria-label="Balance study">
+<div><div class="label" data-tr="YENİ ARAŞTIRMA &nbsp; / &nbsp; BALANCE–001">LATEST RESEARCH &nbsp; / &nbsp; BALANCE–001</div>
+<h1 data-tr="61 hatayı gördük. Hangi düzeltmeleri kaybedebilirdik?">We flagged 61 regressions. What did we risk losing?</h1>
+<p data-tr="Yalnızca bozulma riskine baksaydık 117 düzeltmenin 85’ini engelleyecektik. Düzeltme olasılığını da hesaba katınca simülasyonda 117’sini de koruduk. İki kural da 62 kaybın 61’ini belirledi.">Ranking by harm alone would have blocked 85 of 117 repairs. Accounting for possible repairs kept all 117 in replay. Both rules flagged 61 of 62 losses.</p>
+<div class="s17links"><a href="balance/" data-tr="Kararları incele →">Replay the decisions →</a><a href="https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/balance" data-tr="Veriler ve yöntem ↗">Data and methods ↗</a></div>
+<small data-tr="İki Qwen modeli · 104 yapay soru · Basit bir kural aynı skoru aldı. 832 uyarının 771’inde doğruluk değişmedi.">Two Qwen checkpoints · 104 synthetic questions · A simple rule tied. Correctness stayed unchanged on 771 of 832 warnings.</small></div>
+<a href="balance/"><img src="balance/outcomes.png" style="display:block;width:100%" alt="61/62 off-target regressions flagged, 117/117 repairs retained in replay."></a>
+</section>
 <section id="scopeLead" aria-label="Scope audit">
 <div>
 <div class="label" data-tr="16 ARALIK 2026 · KAPSAM DENETİMİ">16 DEC 2026 · SCOPE AUDIT</div>
-<h1 data-tr="On yanıtı düzelttik. Diğerlerini ne korudu?">We fixed ten answers. What protected the others?</h1>
+<h2 data-tr="On yanıtı düzelttik. Diğerlerini ne korudu?">We fixed ten answers. What protected the others?</h2>
 <p data-tr="Aynı iki dilden önce birini, sonra diğerini sorduk. Qwen3.5-4B iki yöntemle de 26 hedefin tamamını bildi. Müdahaleyi her soruda açınca daha önce doğru olan 17 kontrol yanıtının 14’ü bozuldu.">We asked about each language in the same pair. Qwen3.5-4B got all 26 targets right with either method. Keeping the intervention on broke 14 of 17 previously correct controls.</p>
 <div class="s17links"><a href="scope-audit/" data-tr="26 çifti incele →">Explore all 26 pairs →</a><a href="https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/scope-audit" data-tr="Veriler ve sayım kodu ↗">Data and recount ↗</a></div>
 <small data-tr="26 yapay İngilizce senaryo · Daha önce öğretilen eşleştirmeler · Bir model">26 synthetic English scenes · Previously fitted mappings · One checkpoint</small>
