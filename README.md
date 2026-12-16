@@ -1,34 +1,41 @@
 # Weight Space Lab
 
-**Can we correct one answer in a language model and predict which other answers will change?**
+**Can we fix one answer in a language model and predict which other answers will change?**
 
-We test small, reversible weight edits and temporary changes to model activations. We compare complete answers before and after each intervention, count both repairs and regressions, and check what happens when we remove the change.
+We’re building a framework for **weight-space programming**. The goal is to specify a correction, identify the answers that must stay intact, and decide whether a small change to an existing model is worth applying. If the change fails, we want to undo it and verify that the original behavior returns.
 
-[Interactive lab](https://yusufcakmak.github.io/weight-space-lab/) · [Research archive](studies/) · [Experiment files](experiments/) · [Yusuf Çakmak](https://x.com/yukocan)
+## Why we check every answer
 
-## Latest test · [Reserve](studies/reserve/)
+In [Study 17](experiments/lexicon-replication/), we asked Qwen3.5-4B for a language code, then changed one word to ask about the other language in the same question. Two interventions answered all **52 target questions** correctly. Applying the change every time broke **31 of 40** previously correct controls. Checking which language the question asked for preserved all 40.
 
-We edited one time zone at a time and asked for its country code in two ways. The same protection rule had very different effects across model families.
+[![Study 17 on Qwen3.5-4B. Both methods scored 52/52 on targets. Controls scored 9/52 with the change always on and 40/52 with a gate. Each square represents a recorded answer.](docs/study-17/figure-matrix.png)](https://yusufcakmak.github.io/weight-space-lab/study-17/)
 
-| Checkpoint | Native | Raw edit | Full method | Other losses, raw → full | New copies, raw → full |
-|---|---:|---:|---:|---:|---:|
-| Qwen3.5-4B | 20/24 | 24/24 | 24/24 | 3 → 0 | 17 → 4 |
-| SmolLM2-360M | 0/24 | 12/24 | 0/24 | 7 → 0 | 53 → 0 |
+## Explore the work
 
-On Qwen, four repairs came from **two locations**. A simpler projection matched the target score. On SmolLM2, protection eliminated **all 12 repairs** made by the raw edit.
-
-Each edit reused the same 24 other-zone questions. A loss means a previously correct answer became wrong. A new copy means the model started returning the edited country code on another zone. These comparisons share prompts and can overlap.
-
-[Method and limitations](studies/reserve/README.md) · [Paired answers](studies/reserve/records.json) · [Recount script](studies/reserve/recount.py)
-
-## Three findings that shaped the work
-
-| Question | Finding |
+| Start here | What you’ll find |
 |---|---|
-| [Can perfect scores hide damage?](experiments/lexicon-replication/) | Two conditions scored 52/52 on targets. One lost 31 previously correct controls. |
-| [Can we anticipate losses?](studies/balance/) | A rule caught 61 of 62 regressions in replay. Only 61 of 832 warnings corresponded to a loss. |
-| [Can we limit score drift?](experiments/atlas-margin/) | Protecting selected margins reduced average drift by 52.4% on a fictional route task. Two correct route answers still broke. |
+| [Interactive lab ↗](https://yusufcakmak.github.io/weight-space-lab/) | Pick an experiment, inspect a question before and after an edit, and see where the intervention acts in a model diagram. |
+| [Research archive](studies/) | Follow the questions behind the experiments, compare competing explanations, and see which findings held up on new tests. |
+| [Experiment files](experiments/) | Open individual study folders for protocols, code, and saved responses. Start with [Atlas Margin’s replay records](experiments/atlas-margin/run1/replay.json) to check what happened after removal. |
 
-## Check the evidence
+## What we’ve learned
 
-Run `python3 studies/reserve/recount.py` from the repository root to verify the recorded Reserve results without a GPU. This recount uses saved answers. The [archive](studies/) links to earlier methods, controls and limitations.
+We test reversible weight updates and temporary changes to model activations. We score complete answers and count repairs and losses separately.
+
+- **Limiting drift.** On 64 fictional routes, [Atlas Margin](experiments/atlas-margin/) reduced the average shift in service scores by **52.4%** versus an unconstrained edit. Seven route answers improved and two broke. Removing the edit restored the original token sequences on all 144 prompts.
+- **Predicting harm.** In a replay across two Qwen checkpoints, [Balance](studies/balance/) flagged **61 of 62** regressions while retaining all 117 repairs. Only 61 of 832 warnings identified a regression. A simpler rule matched those totals.
+
+## Can one method work across model families?
+
+In [Reserve](studies/reserve/), we edited one time zone at a time and asked for its country code in two ways.
+
+| Model | Original | Raw edit | Protected edit | Other correct answers lost, raw → protected |
+|---|---:|---:|---:|---:|
+| Qwen3.5-4B | 20/24 | 24/24 | **24/24** | 3 → 0 |
+| SmolLM2-360M | 0/24 | 12/24 | **0/24** | 7 → 0 |
+
+Qwen’s four repairs covered two locations. A simpler projection matched its target score. SmolLM2 lost every repair under protection. **The open challenge is to preserve useful corrections across model families.** Each of the 12 edits reused the same 24 control questions, so the comparisons are correlated.
+
+Run `python3 studies/reserve/recount.py` from the repository root to check the [saved answers](studies/reserve/records.json) without loading a model.
+
+Independent research by [Yusuf Çakmak](https://x.com/yukocan). Replications and counterexamples are welcome.
