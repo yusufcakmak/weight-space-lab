@@ -1,0 +1,34 @@
+{
+  "checkpoints": {
+    "qwen": {
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "config.json": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+      "model-00001-of-00002.safetensors": "bbf84cddf80989b5a34317031a766816e4b5752468c498b60076cc4380b4aa9e",
+      "model-00002-of-00002.safetensors": "b022545897033ebc19523a3a949e0ebe1837f3e76abe8a991aa2f71e4babe07a",
+      "model.safetensors.index.json": "0d718f2e2c433b1913fdeb7e4ebcdaab291e49137ec806980aecb1e88cf94d9d",
+      "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "processor_config.json": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b",
+      "tokenizer.json": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+      "tokenizer_config.json": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182",
+      "video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+      "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+    },
+    "smol": {
+      "config.json": "224f72354f10d617a359cc82ad15a3c96e866b9b2ffadb81997eeea9e88e22ee",
+      "generation_config.json": "87b916edaaab66b3899b9d0dd0752727dff6666686da0504d89ae0a6e055a013",
+      "merges.txt": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+      "model.safetensors": "e6bffe7435d7ddc10fd3b9a9efd429dafbacb1cb17015fb5562664e7532bf86e",
+      "special_tokens_map.json": "2b7379f3ae813529281a5c602bc5a11c1d4e0a99107aaa597fe936c1e813ca52",
+      "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+      "tokenizer_config.json": "4ec77d44f62efeb38d7e044a1db318f6a939438425312dfa333b8382dbad98df",
+      "vocab.json": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79"
+    }
+  },
+  "plan": "d6ff6ac52877b84b7ce68511b7be9c7b4806698c8be2979e94a9b65fafa4ba7f",
+  "records": "11fe965eaa0506c531384a3fe62e77dc8e18920d8ddfe2f1a809fd4b2844deec",
+  "run": "790265b1b2a4bf129feea4c447a2458a58c9a84c1d630e72f7ba9dbcb96593ca",
+  "seals": {
+    "qwen": "2b3b08cc7ab0afb907339822c6e82f9d654d9a749558a48295fc7286c007069a",
+    "smol": "cc151d4e2b8f1351fd2372a2c3b6ca6ddf6318b97e61f4804fdb6e666ad0e3a1"
+  }
+}

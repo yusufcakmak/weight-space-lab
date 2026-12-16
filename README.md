@@ -2,6 +2,19 @@
 
 Independent research by [Yusuf Çakmak](https://x.com/yukocan) into small, reversible updates to existing language models.
 
+## Can a weight edit fix the right answer and leave the rest alone?
+
+**[Reserve-001 · Paired weight edits in two model families](studies/reserve/)**
+
+Qwen3.5-4B went from **20/24 to 24/24** on two wordings of 12 locations. The four repairs concerned just two locations. No previously correct answer was lost across 228 initially correct other-zone comparisons. Five wrong answers changed to different errors. A simpler projection matched the target score and copied the edit code one fewer time.
+
+| Checkpoint | Native | Raw edit | Full method | Other losses, raw → full | New copies, raw → full |
+|---|---:|---:|---:|---:|---:|
+| Qwen3.5-4B | 20/24 | 24/24 | 24/24 | 3 → 0 | 17 → 4 |
+| SmolLM2-360M | 0/24 | 12/24 | 0/24 | 7 → 0 | 53 → 0 |
+
+**SmolLM2 lost all 12 raw repairs.** Only Qwen met the pilot criteria. Each arm repeats 24 control prompts across 12 edits. [Review all five arms](studies/reserve/) · [Recount from the exported responses](studies/reserve/recount.py)
+
 ## Which repairs survive a warning?
 
 **Balance-001 · Two Qwen checkpoints · Temporary activation changes**
