@@ -8,6 +8,8 @@
 
 | Study | Question |
 |---|---|
+| [Span52, Band and Router](span52/) | Can a second intervention complete a code, and can a dictionary match it? |
+| [Triage through Sindhi](span52/#earlier-warning-tests) | How many useful repairs did the warnings block? |
 | [Selective repair · Lift](../docs/field-guide/) | Can strengthening one direction repair two answers without changing the other 102? |
 | [Direction controls](direction-controls/) | When two mixtures differ, does keeping a language’s column help generate its code? |
 | [Reserve](reserve/) | Can protected weight edits keep their repairs across two model families? |

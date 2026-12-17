@@ -6,6 +6,12 @@
 
 We’re building a framework for **weight-space programming**. The goal is to specify a correction, identify the answers that must stay intact, and decide whether a small change to an existing model is worth applying. If the change fails, we want to undo it and verify that the original behavior returns.
 
+## [Can a second intervention finish the answer?](studies/span52/)
+
+On Qwen3-8B, a second activation change raised exact answers on two-token language codes from **41/52 to 52/52**. Across the full panel, Span52 scored **99/104**. All 52 control responses stayed unchanged, including 30 errors. A dictionary using the same routing decisions scored **104/104** on targets.
+
+[Inspect the comparison and its limits](studies/span52/) · [Recount ten experiments with Python](studies/span52/recount.py)
+
 ## [What is weight-space programming?](https://medium.com/@yusufcakmak/what-is-weight-space-programming-c0fc6eed8e7f)
 
 In this illustrated guide, we write a rule that changes a model’s weights directly. Then we test what else changes when we use it.
