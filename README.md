@@ -4,6 +4,8 @@
 
 We’re building a framework for **weight-space programming**. The goal is to specify a correction, identify the answers that must stay intact, and decide whether a small change to an existing model is worth applying. If the change fails, we want to undo it and verify that the original behavior returns.
 
+**[Start with the field guide](https://yusufcakmak.github.io/weight-space-lab/field-guide/)** · How a rank-one edit works, what a 26 × 26 intervention map measures and why seven improved language pairs still failed our side-effect test. [Data and CPU recount](docs/field-guide/) · [PDF](https://yusufcakmak.github.io/weight-space-lab/field-guide/Weight-Space-Programming.pdf)
+
 ## Why we check every answer
 
 In [Study 17](experiments/lexicon-replication/), we asked Qwen3.5-4B for a language code, then changed one word to ask about the other language in the same question. Two interventions answered all **52 target questions** correctly. Applying the change every time broke **31 of 40** previously correct controls. Checking which language the question asked for preserved all 40.

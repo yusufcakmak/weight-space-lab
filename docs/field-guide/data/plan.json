@@ -1,0 +1,194 @@
+{
+  "decoder": "Greedy, no thinking. Exact stripped code and EOS 151645 within 4 tokens.",
+  "direct_checks": [
+    "fixed",
+    "short6",
+    "up01",
+    "replay"
+  ],
+  "forecast": "On the 25 other fitted languages, rank expected downside by negating the old normalized reversal margin delta. Hit if lowest mean delta (gold minus best rival over full vocabulary at first token) is negative and within predicted top 1/5. Ties resolve by ascending column ID for both. No peer or correctness prediction.",
+  "inputs": {
+    "lexicon-column-audit/run1/A/directions.npz": "6760d8cbe047dc65eb1eb886be0b58aaedc301cf00d89b1fccf4405104868fb9",
+    "lexicon-replication/bindings.json": "c21566f2ca7e2c4ec202b3f1032ab94833c1336d880ab793102e7fcd4176fd56",
+    "lexicon-replication/key.json": "81b554518ac98fcc89883ae077d636d1a9257c286b991d5f90f87393636830cf",
+    "lexicon-replication/questions.json": "05766e8e4489e063386a385b6d344841c1c375e3baa63587331100b96fc6e3f2",
+    "lexicon-replication/run1/8b/candidates.json": "47853429b15a34d139bf56de1f7ee82c1bebdc423d760dfde91bdbf466b0b6c9",
+    "lexicon-replication/run1/8b/routes.json": "bec70ea31a8e05b058f9c235364c6921e28b9d4d4c8cbcb6f1af8dce8aeb3209",
+    "lexicon-replication/run1/8b/seal.json": "95cb9b6fd91729d1a3161913631449d137bafa4a4479dfea9621c39ce4eaddae",
+    "lexicon-replication/run1/8b/tokens.json": "9211be7c2a171fc4a292f5bd6960b379aee709f14d7422867e7bf664b4b67401",
+    "lexicon-replication/source.json": "c577c902d5a323dbed857cd327abcefafb19f560f100d956ed20a9506009dda7",
+    "lexicon-replication/train.json": "cc559215a6a5806880500e4be7170603bc41f76026ccf31aad9df1537bdd6e95"
+  },
+  "intervention": "Constant last-prompt L30 MLP down projection output offset. No routing. Triple one coefficient before normalizing the sum back to NORM.",
+  "layer": 30,
+  "mode": "Lift · Qwen3-8B · Study 17",
+  "norm": 48.06128796604462,
+  "order": [
+    "native",
+    "zero",
+    "fixed",
+    "short6",
+    "long6",
+    "up01",
+    "up02",
+    "up03",
+    "up04",
+    "up05",
+    "up06",
+    "up07",
+    "up08",
+    "up09",
+    "up10",
+    "up11",
+    "up12",
+    "up13",
+    "up14",
+    "up15",
+    "up16",
+    "up17",
+    "up18",
+    "up19",
+    "up20",
+    "up21",
+    "up22",
+    "up23",
+    "up24",
+    "up25",
+    "up26",
+    "replay"
+  ],
+  "primary": "Report all 26. Count successes over eligible (fixed mixture misses >=1 of 2). Both own answers must become correct and all 102 other generated token lists identical to fixed. Report loss-free repairs separately. Compare other-column boosts per pair.",
+  "prior": "d70389cca4e6e43fd7515b0eabe7940d7b7b185037d7aa10fd2fd3b0b0f0e06f",
+  "prompts": "a4f7947100dc3a8a5215de7537bd83aaa7be28fb121af8e9343a501316a38d58",
+  "secondary": "Historical H prompts A,C only. Compare omitting shortest vs longest 6 original columns, renormalized, on historical and fresh panels. No up arms on H. Repeated labels and two templates. Historical comparisons exploratory.",
+  "source": {
+    "directions/__init__.py": "64f9c12ac993d3606f8f36f970421f75cf2602ec16f1df67ee09df3ef3944bee",
+    "lift/__init__.py": "1e7dcbf0587f0325a5a50f0d9506a9e439c8de57f8f234820b22ecf628b39dbb",
+    "lift/__main__.py": "a917092adfbbb18cd2df244e2ef16dad5afa0b46e5c47bb97ab978623be479ac",
+    "lift/metal.py": "988500f2ebaa86443ad533c6cf5954ad49d6efafd353816d9bb477849276f36f",
+    "live/__init__.py": "b252c32cc54141e4e33392340fe13427478711d9c268d8b8b5b8c8299f692850",
+    "matrix/__init__.py": "e0b21f6a38d258adfbd8bf4ef8a479eca596795baf01e41196d549de628641e2",
+    "run.py": "b6276a28769b00f122487ed2254345dd7a00500b9ffdaf65e16a12beaf4afe9d",
+    "scope/__init__.py": "2c0ff1427f8a499807156a1eea8ee1c16dea4bb552200f786444ed44cf7e2c27",
+    "scope/metal.py": "2661ccbc7de7c65edf553061fa6a472214e1075e16a4f2439b2593e2fe52b85a"
+  },
+  "v_sha256": "897ea6fcdc1390ce8c5fb9f611f52cf6967489dda142325b716d1cd38ece496a",
+  "vectors": {
+    "fixed": {
+      "norm": 48.061287969306676,
+      "sha256": "d52367b2d8294cacc22b16e3ec75bc893c07e9dbf8cc0582c6523835623dc1bf"
+    },
+    "long6": {
+      "norm": 48.061287994342685,
+      "sha256": "e75d3c833fd004f5d204f28f1ca3b22bb33d452ef52caa4cb49f26aff13f9dc7"
+    },
+    "short6": {
+      "norm": 48.06128803466814,
+      "sha256": "838bd91bfa141a33ce784a9e01dfb9dea49017679c1b2b2d59e972bba388756e"
+    },
+    "up01": {
+      "norm": 48.06128791705135,
+      "sha256": "a696c4b74dcd911388dca943dd3305e2269990f75d285db48ad855eb1e69eadd"
+    },
+    "up02": {
+      "norm": 48.06128792150459,
+      "sha256": "22635d2a57ce802317a389a9067cee98cd247d03a48f35d3028b55e9e2c740aa"
+    },
+    "up03": {
+      "norm": 48.0612879042554,
+      "sha256": "3034566d628dd0338f69749950ddf5544289a56c90583c48a07b39b23bd07ebd"
+    },
+    "up04": {
+      "norm": 48.06128793756789,
+      "sha256": "c303ed96c0e16215b7a3fb82b3fa257be93984a70d3cc3f916e698fc0fe1f977"
+    },
+    "up05": {
+      "norm": 48.061287963672534,
+      "sha256": "636e8bdec68d1645698f38f4f33fc7db66ff45b328939ab20e0eb2db026601b7"
+    },
+    "up06": {
+      "norm": 48.0612879555956,
+      "sha256": "cb6ef59bbe20aa27f2d026e456aa6c4254d8f848afff64dd0497ee8c60f16946"
+    },
+    "up07": {
+      "norm": 48.06128794103026,
+      "sha256": "a60cfc4f4402369d3179217c2ac2050d60da1adfd6acca591fe69b848756d099"
+    },
+    "up08": {
+      "norm": 48.06128794048505,
+      "sha256": "3d71e0e2ffbeabf5cf9380775b501c8e8760123f58833633c9484d7351304ac2"
+    },
+    "up09": {
+      "norm": 48.061288020582744,
+      "sha256": "6a9a5d53e4d63b2c8ad992925227151d53fb3b727dfa9f805a9127ec61e78a7b"
+    },
+    "up10": {
+      "norm": 48.061287936293105,
+      "sha256": "8147e9cc7b5130e02b12d29e71ceb3cd9285da49e8b3ae71806b3cc0f3794b08"
+    },
+    "up11": {
+      "norm": 48.061287975458434,
+      "sha256": "bff33106613ac4e631642e48e99397eaffa986250a9174fafdb860af3b245bdc"
+    },
+    "up12": {
+      "norm": 48.06128787250775,
+      "sha256": "dc603a595a1f0556f53a18f34fc02c322aebff9f1d34848abc0622e3623eef48"
+    },
+    "up13": {
+      "norm": 48.06128799293441,
+      "sha256": "3fa46905bad79b9dcb2c49360f91c1d37b4c8b6ee0557ca438db86ffb00b6bb6"
+    },
+    "up14": {
+      "norm": 48.061287999952775,
+      "sha256": "12957ceba9dec5a1c6718fa0fab25a0ec3949cc0fbdd82df211f82fd3f2d1526"
+    },
+    "up15": {
+      "norm": 48.06128799190682,
+      "sha256": "bfb44b461dc98940a339fa76471420948438747889d02566421964ee2430be5f"
+    },
+    "up16": {
+      "norm": 48.06128793939924,
+      "sha256": "6ba9fbb1b0abaf13abe849007fcaecb3cffd8f0b1f9797e977cdd55e4c96956d"
+    },
+    "up17": {
+      "norm": 48.06128797189699,
+      "sha256": "091a110c9b5a64a44b701bd76513cba357266b43c20ceb80949889bf3a1a7c48"
+    },
+    "up18": {
+      "norm": 48.061287975529275,
+      "sha256": "fd3a1b0a9c3d9910ade8888d9183afcc515220b973ca32dd8144f77ede6bcf5e"
+    },
+    "up19": {
+      "norm": 48.06128799930929,
+      "sha256": "476535ad39d5dfc5cf5a8c598699796a8d7cba1cfa1472b1a6ee972a6264116c"
+    },
+    "up20": {
+      "norm": 48.06128796779701,
+      "sha256": "bac4bd06e8bcbcf1ceb31a00841e21e620e6f9d95391cb86c785bb34920e83ae"
+    },
+    "up21": {
+      "norm": 48.06128799793832,
+      "sha256": "e469e445866e3b591bf49cae628c86aa8e2b76805840745e72e7288191c28066"
+    },
+    "up22": {
+      "norm": 48.06128797524164,
+      "sha256": "fe1a9db4dc094ad324136f7d02adef75772d403cb0734d1233f4f2d02cd0dede"
+    },
+    "up23": {
+      "norm": 48.0612879540653,
+      "sha256": "0acd467ba67d4d3b505c6be82819d0d1339184288570c4b57bf579d4f4fae07c"
+    },
+    "up24": {
+      "norm": 48.0612879832779,
+      "sha256": "589182604848a7b06ddbef3be6238f54949491f5812d83273029a64d13b53352"
+    },
+    "up25": {
+      "norm": 48.0612879581652,
+      "sha256": "28063110d03c82b2eb024df811274c7be67643fcc458f51aa750c2a852f85d7d"
+    },
+    "up26": {
+      "norm": 48.06128797893416,
+      "sha256": "65c9a4ba331bcabe9668d904958700c8083d03aa9ddedf7366a0c9d02e729e90"
+    }
+  }
+}

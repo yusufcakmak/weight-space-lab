@@ -1,0 +1,27 @@
+column,language,before,after,other_changes,other_losses,worst_column,forecast_rank
+01,Basa,1,1,8,3,07,11
+02,Church Slavic,1,2,6,3,15,6
+03,Filipino,2,2,8,4,23,1
+04,Haitian,1,2,8,2,10,2
+05,Interlingue,0,2,5,3,01,3
+06,Kirghiz,2,2,6,1,10,1
+07,Lamba,2,2,10,5,14,14
+08,North Ndebele,1,1,3,2,22,3
+09,Low German,2,2,3,3,02,4
+10,Nepal Bhasa,1,2,7,4,07,10
+11,Chichewa,0,2,9,5,07,17
+12,Oromo,2,2,1,1,15,4
+13,Ossetian,2,2,6,2,06,5
+14,Panjabi,2,2,3,1,10,1
+15,Quechua,2,2,5,2,09,3
+16,Rajasthani,2,2,5,4,09,6
+17,Samaritan Aramaic,2,2,9,7,07,10
+18,Sinhala,2,2,3,2,19,1
+19,Sindhi,1,2,7,5,21,1
+20,Somali,1,1,4,1,12,4
+21,Sundanese,1,1,8,5,19,1
+22,Tatar,1,2,8,4,10,2
+23,Tagalog,1,1,7,3,06,9
+24,Venda,1,1,5,4,07,20
+25,Volapük,2,2,3,2,04,5
+26,Yoruba,1,1,4,3,07,3

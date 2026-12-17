@@ -6,6 +6,7 @@
 
 | Study | Question |
 |---|---|
+| [Selective repair · Lift](../docs/field-guide/) | Can strengthening one direction repair two answers without changing the other 102? |
 | [Direction controls](direction-controls/) | When two mixtures differ, does keeping a language’s column help generate its code? |
 | [Reserve](reserve/) | Can protected weight edits keep their repairs across two model families? |
 | [Balance](balance/) | What does a warning cost in missed repairs? |
