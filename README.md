@@ -1,5 +1,7 @@
 # Weight Space Lab
 
+[Research by Yusuf Çakmak](https://yusufcakmak.github.io/weight-space-lab/author/) · [Nine findings and their limits](https://yusufcakmak.github.io/weight-space-lab/research/) · [Replicate a result](https://yusufcakmak.github.io/weight-space-lab/replicate/) · [Cite this repository](CITATION.cff)
+
 **Can we fix one answer in a language model and predict which other answers will change?**
 
 We’re building a framework for **weight-space programming**. The goal is to specify a correction, identify the answers that must stay intact, and decide whether a small change to an existing model is worth applying. If the change fails, we want to undo it and verify that the original behavior returns.
@@ -50,4 +52,4 @@ Qwen’s four repairs covered two locations. A simpler projection matched its ta
 
 Run `python3 studies/reserve/recount.py` from the repository root to check the [saved answers](studies/reserve/records.json) without loading a model.
 
-Independent research by [Yusuf Çakmak](https://x.com/yukocan). Replications and counterexamples are welcome.
+Independent research by [Yusuf Çakmak](https://x.com/yukocan). [Report a replication or counterexample](https://github.com/yusufcakmak/weight-space-lab/issues/new?template=replication.md). For a specific result, cite the individual study and its evidence revision.

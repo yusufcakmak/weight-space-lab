@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this repository for the software and name the individual study and evidence revision for a specific result."
+type: software
+title: "Weight Space Lab"
+authors:
+  - family-names: "Çakmak"
+    given-names: "Yusuf"
+    website: "https://yusufcakmak.github.io/weight-space-lab/author/"
+repository-code: "https://github.com/yusufcakmak/weight-space-lab"
+url: "https://yusufcakmak.github.io/weight-space-lab/"
+abstract: "Research software and recorded comparisons for studying model editing, activation interventions and their side effects on paired language model answers."
+keywords:
+  - weight-space programming
+  - model editing
+  - activation steering
+  - reproducibility

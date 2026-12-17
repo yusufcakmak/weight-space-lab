@@ -1,5 +1,7 @@
 # Research archive
 
+[Research notes and BibTeX](https://yusufcakmak.github.io/weight-space-lab/research/) · [Replication guide](https://yusufcakmak.github.io/weight-space-lab/replicate/) · [Yusuf Çakmak](https://yusufcakmak.github.io/weight-space-lab/author/)
+
 [Lab overview](../README.md) · [Study index](#experiment-index) · [Rebuild the site](#reproduce-the-numbers)
 
 ## Recent studies
