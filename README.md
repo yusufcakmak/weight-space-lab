@@ -4,7 +4,15 @@
 
 We’re building a framework for **weight-space programming**. The goal is to specify a correction, identify the answers that must stay intact, and decide whether a small change to an existing model is worth applying. If the change fails, we want to undo it and verify that the original behavior returns.
 
-**[Start with the field guide](https://yusufcakmak.github.io/weight-space-lab/field-guide/)** · How a rank-one edit works, what a 26 × 26 intervention map measures and why seven improved language pairs still failed our side-effect test. [Medium](https://medium.com/@yusufcakmak/what-is-weight-space-programming-c0fc6eed8e7f) · [Data and CPU recount](docs/field-guide/) · [PDF](https://yusufcakmak.github.io/weight-space-lab/field-guide/Weight-Space-Programming.pdf)
+## [What is weight-space programming?](https://medium.com/@yusufcakmak/what-is-weight-space-programming-c0fc6eed8e7f)
+
+In this illustrated guide, we write a rule that changes a model’s weights directly. Then we test what else changes when we use it.
+
+1. **[Move one point](https://yusufcakmak.github.io/weight-space-lab/field-guide/#space).** Change one of two weights by hand, then build a [rank-one edit](https://yusufcakmak.github.io/weight-space-lab/field-guide/#rank).
+2. **[Compare the methods](https://yusufcakmak.github.io/weight-space-lab/field-guide/#research-map).** See how editing relates to steering and fine-tuning, then follow [a gate’s decision](https://yusufcakmak.github.io/weight-space-lab/field-guide/#gate) on two nearly identical questions.
+3. **[Predict the damage](https://yusufcakmak.github.io/weight-space-lab/field-guide/#matrix).** Explore the 26 × 26 map. Our shortlist included the largest score drop in 17 of 26 runs. A [retrospective check](https://yusufcakmak.github.io/weight-space-lab/field-guide/#forecast) found it covered only 18 of 81 newly wrong answers across runs.
+
+[Read on Medium](https://medium.com/@yusufcakmak/what-is-weight-space-programming-c0fc6eed8e7f) · [Explore the interactive guide](https://yusufcakmak.github.io/weight-space-lab/field-guide/) · [Download the PDF](https://yusufcakmak.github.io/weight-space-lab/field-guide/Weight-Space-Programming.pdf) · [Recount the results](docs/field-guide/)
 
 ## Why we check every answer
 

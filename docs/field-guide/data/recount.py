@@ -58,3 +58,23 @@ print("Eligible",eligible,"both correct",pairs,"strict",strict,"no new errors",l
 print("Other-column successes",other_pairs,"of",25*eligible)
 print("Repeated losses",losses,"of which partners",peers)
 print("Forecast top 1",one,"top 5",five,"tied minima",ties)
+
+# Exploratory follow-up. Count only correct-to-wrong changes, never the boosted
+# language itself. Each boost gets one list of five fitted languages (ten prompts).
+def forecast_coverage():
+    loss_ids = {"covered": [],"missed": [],"outside": []}
+    for i in cols:
+        predicted = sorted((j for j in cols if j != i), key=lambda j: (-m[i][j], j))[:5]
+        for q in sorted(a):
+            if q[1:] == i or not good(q,"fixed") or good(q,"up"+i):
+                continue
+            bucket = ("outside" if q[0] in "BD" else
+                      "covered" if q[1:] in predicted else "missed")
+            loss_ids[bucket].append(i+"/"+q)
+    return {**{k:len(v) for k,v in loss_ids.items()}, "events":loss_ids}
+
+audit = forecast_coverage()
+assert sum(len(v) for v in audit["events"].values())==losses
+assert audit == json.loads((base/"forecast-audit.json").read_text())
+assert (audit["covered"],audit["missed"],audit["outside"]) == (18,34,29)
+print("Post hoc loss coverage", audit["covered"],"of",losses,"Ranked lower",audit["missed"],"Outside",audit["outside"])

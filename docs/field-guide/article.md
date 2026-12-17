@@ -16,7 +16,7 @@ Imagine a network with just two weights. You can plot its entire configuration a
 
 ## What makes it programming?
 
-In ordinary training, we supply examples and a measure of error. An optimizer uses that error to adjust the weights. In weight-space programming, we try to express the desired computation as a rule for setting or modifying the weights themselves. A person can write that rule. A language model can write it too.
+Ordinary training starts with examples and a measure of error. An optimizer uses that error to adjust the weights. In weight-space programming, we try to express the desired computation as a rule for setting or modifying the weights themselves. A person can write that rule. A language model can write it too.
 
 Take the point B from the previous diagram. Suppose our network multiplies each input by its weight and adds the results. We want three times the first input plus twice the second.
 
@@ -66,19 +66,21 @@ A constant activation offset behaves differently. It adds the same vector even w
 
 ## A map of the research
 
-**Write a program.** [WeightCode](https://arxiv.org/abs/2611.25476) uses a frozen language model to write executable programs that install computations in trained networks. [WeightLoop](https://arxiv.org/abs/2611.07319) asks how a scientific predictor could incorporate feedback from experiments. When reading either, look for the information the editor could see before the final evaluation.
+When two papers both promise to change a model, ask what their code actually touches. Start with the question you want to answer.
 
-**Edit an association.** [ROME](https://arxiv.org/abs/2202.05262) investigates where factual associations are mediated and tests a rank-one change. [MEMIT](https://arxiv.org/abs/2210.07229) extends the problem to many associations. The question I take from these papers is whether a fact still works when the subject appears in unfamiliar wording.
+![Six research questions, from programming weights to modeling networks. Our lab tests changes to other answers.](figures/research-map.png)
 
-**Learn an adapter.** [LoRA](https://arxiv.org/abs/2106.09685) freezes the base weights and trains low-rank factors. A useful way to package a change can still have broad effects. Rank describes the update, while locality describes its behavior.
+*Fig. 5 · A reading guide grouped by purpose. The categories overlap. The bottom row shows the question we ask across methods.*
 
-**Combine edits.** [Task arithmetic](https://arxiv.org/abs/2212.04089) subtracts a starting checkpoint from a fine-tuned one to obtain a task vector. Adding two such differences raises an empirical question. Does each task survive the other?
+**Can we write a rule?** [WeightCode](https://arxiv.org/abs/2611.25476) uses a frozen language model to write executable weight programs. [WeightLoop](https://arxiv.org/abs/2611.07319) explores updates informed by scientific experiments.
 
-**Steer a running model.** [Activation Addition](https://arxiv.org/abs/2308.10248) builds a direction from contrasting activations. Our learned directions come from different supervision, but the same distinction applies. The signal lives in a forward pass.
+**Can we change a fact?** [ROME](https://arxiv.org/abs/2202.05262) investigates where factual associations are mediated and tests a rank-one edit. [MEMIT](https://arxiv.org/abs/2210.07229) scales the question to many associations.
 
-**Learn about models.** [Theta](https://weightspacelabs.ai/theta/) learns to encode and decode network weights. Its [released artifacts](https://huggingface.co/collections/weightspacelabs/theta) invite a different experiment. Could a representation of a model help predict how an edit will behave? Our code questions give no head-to-head comparison.
+**Can we reuse a change?** [LoRA](https://arxiv.org/abs/2106.09685) trains low-rank factors with base weights frozen. [Task arithmetic](https://arxiv.org/abs/2212.04089) combines differences between fine-tuned and starting checkpoints.
 
-> Try reading each paper with three columns in your notes. What changed? What information paid for the change? What did the evaluation protect?
+**Can we steer one run?** [Activation Addition](https://arxiv.org/abs/2308.10248) builds a direction from contrasting activations. Our directions use different supervision.
+
+**Can we learn from weights?** [Theta](https://weightspacelabs.ai/theta/) encodes and decodes networks. Its [released models](https://huggingface.co/collections/weightspacelabs/theta) invite a new question. Could a representation of a model predict how it responds to an edit? Our tests do not compare performance with Theta.
 
 ## We protected a score. An answer still broke.
 
@@ -90,7 +92,7 @@ A **logit** is a raw model score. A **margin** is the lead of one score over ano
 
 ![Protected margin movement falls to 1.8477. 56 correct after protection, 58 unconstrained, 51 native.](figures/atlas.png)
 
-*Fig. 5 · 64 held-out English requests. Smaller movement is better on the left. More correct answers are better on the right. Source · Atlas Margin, Study 09.*
+*Fig. 6 · 64 held-out English requests. Smaller movement is better on the left. More correct answers are better on the right. Source · Atlas Margin, Study 09.*
 
 The protected update reduced average absolute movement by **52.4%** relative to the unconstrained update. It repaired seven answers and broke two. Reverse the answer codes and accuracy went from 17/32 to 16/32.
 
@@ -108,27 +110,25 @@ We fitted the intervention on 26 languages, including Basa. Each appeared in two
 
 ![Targets 52 for both. Controls 9 always on, 40 with gate.](figures/scope.png)
 
-*Fig. 6 · Qwen3.5-4B. Each bar counts exact answers out of 52. Both configurations applied the same intervention on target questions. The difference was whether the system could skip it.*
+*Fig. 7 · Qwen3.5-4B. Each bar counts exact answers out of 52. Both configurations applied the same intervention on target questions. The difference was whether the system could skip it.*
 
 **Both scored 52/52 on targets.** With the intervention always on, 31 of 40 previously correct controls broke. An external check skipped the intervention on all 52 controls. It preserved the 40 correct answers and all 12 existing mistakes.
 
 ## What the gate protected
 
-There were two decisions in the system. An external check, or **gate**, decided whether to intervene. If the gate opened, the model’s internal signal selected one of 26 learned directions. We added that direction at the last prompt token.
+An external check, or **gate**, used the requested language and a list of known names to decide whether to intervene. Only then did the model’s internal signal choose a **direction**, a list of numbers to add to an activation. We stored the 26 directions as columns in a matrix fitted separately for each model.
 
-A **direction** is a list of numbers telling us how to change an activation. We stored each direction as one column of a matrix. We fitted a separate matrix for each model. The gate and the choice of column made this a different mechanism from the fixed linear update in Atlas.
+![The external gate enables the intervention for Basa and bypasses it for Hawaiian. Forcing the edit changes haw to hau.](figures/gate.png)
 
-We tried 26 new scenes to see whether the distinction held up. Here is one of them.
+*Fig. 8 · Follow the question down either branch. The gate decides whether to act. The model chooses the column when the gate opens.*
 
 ![The original stays bas. The translation goes from haw to hau when forced, and stays haw with a gate.](figures/scene.png)
 
-*Fig. 7 · A follow-up scene from the [scope audit](https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/scope-audit). The dialogue paraphrases the questions. The codes are recorded answers from Qwen3.5-4B.*
+*Fig. 9 · Recorded Qwen3.5-4B answers from the [scope audit](https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/scope-audit). We paraphrased the questions for the diagram.*
 
-This is why I like pairs. The model already knows `haw` here. A success on Basa can hide the fact that we turned a correct answer about Hawaiian into the code for Hausa.
+The model could already answer `haw`. Forcing the intervention produced `hau`, the code for Hausa. Across 26 new scenes, forcing the intervention repaired ten answers and broke fourteen. The gate kept the ten repairs and avoided those fourteen losses.
 
-In this follow-up, across 26 new scenes, forcing the intervention repaired ten answers and broke fourteen. The check preserved those ten repairs and avoided all fourteen losses. It also had access to a list of known names.
-
-For a product that only needs these codes, I would start with a table and a good way to identify the requested language. On the original targets, combining directions tied the selected-direction method on both Qwen models. This experiment gave us a way to study interference. It did not establish a reason to replace lookup.
+For a catalog this small, I would start with a lookup table. On the original targets a dense combination of directions also tied the selected-direction method on both models. What does that shared signal carry?
 
 ## The right code won. The model typed something else.
 
@@ -138,7 +138,7 @@ On the original 52 target requests, exact answers rose from **20 to 43**. An equ
 
 ![Closed ranking wins 46 to 50. Exact answers 20 to 43.](figures/scores.png)
 
-*Fig. 8 · The restricted test scores the expected code followed by the stop token against 25 alternatives. A tie does not count as a strict win. Source · [Direction controls](https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/direction-controls).*
+*Fig. 10 · The restricted test scores the expected code followed by the stop token against 25 alternatives. A tie does not count as a strict win. Source · [Direction controls](https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/direction-controls).*
 
 For Haitian the expected code was `hat`. It ranked first among the 26 before and after the intervention. The actual answer changed from `htk` to `hti`. Eight of the nine remaining wrong answers fell outside the candidate list.
 
@@ -152,7 +152,7 @@ Start with the shared sum. Reverse the sign of one column and restore the origin
 
 ![Normalized reversal. Mean change in first-token lead, by direction and language.](figures/matrix.png)
 
-*Fig. 9 · Read down a column to compare interventions on the same language. Red means a smaller lead, blue a larger one. The scale uses square-root shading to reveal small changes. Values are logit differences relative to the full mixture. Qwen3-8B reversal study.*
+*Fig. 11 · Read down a column to compare interventions on the same language. Red means a smaller lead, blue a larger one. The scale uses square-root shading to reveal small changes. Values are logit differences relative to the full mixture. Qwen3-8B reversal study.*
 
 In **25 of 26** columns the largest drop came from reversing that language’s own direction. Volapük was the exception. Changing only the length of the original mixture to match each unnormalized reversal gave **1 of 26**.
 
@@ -188,7 +188,7 @@ Twelve languages already had both answers correct with the shared vector. That l
 
 ![Seven successful target pairs. Two to five other correct answers lost per intervention.](figures/lift.png)
 
-*Fig. 10 · Of 26 languages, 12 started at 2/2 and could not qualify. Seven of the other 14 reached 2/2. Each row is a different model intervention. No single configuration delivered the seven improvements together.*
+*Fig. 12 · Of 26 languages, 12 started at 2/2 and could not qualify. Seven of the other 14 reached 2/2. Each row is a different model intervention. No single configuration delivered the seven improvements together.*
 
 **Zero of 14 passed.** Even if we allowed other outputs to change as long as no correct answer broke, the result was still zero.
 
@@ -203,19 +203,27 @@ For Interlingue, we wanted `ile`. We got `int` and `ieu`. Increasing the Interli
 
 ![Three gains, three losses and another wrong answer.](figures/ledger.png)
 
-*Fig. 11 · Every changed answer for this intervention, selected for illustration after scoring. Boundary spaces are trimmed for display. The comparison is against the shared vector. Lift, column 05.*
+*Fig. 13 · Every changed answer for this intervention, selected for illustration after scoring. Boundary spaces are trimmed for display. The comparison is against the shared vector. Lift, column 05.*
 
 The total number correct stayed exactly the same. Someone tracking only accuracy could have reported that nothing happened.
 
-### Could we have predicted the damage?
+We could see all seven changes after the run. How many would we have known to inspect beforehand?
 
-Before running these prompts, we made a deliberately simple forecast. If reversing a direction had helped another language’s margin, assume strengthening it would hurt that margin. Rank the other 25 fitted languages by that predicted downside.
+## Could we have predicted the damage?
 
-The largest observed drop landed first on our list in **6/26** runs and within the first five in **17/26**. A uniformly random list would include any one specified language in its first five 20% of the time. Three observed minima were tied. We used the lower column number to resolve ties.
+Before running the new prompts, we made a simple forecast. If reversing one direction had helped another language’s first-token margin, we guessed that strengthening it would hurt that margin. We ranked the other 25 fitted languages by expected harm.
 
-This forecast covers average first-token margins on fitted languages only. It could never warn us about Xhosa or Bikol in the example above. Across the 26 runs, partner requests accounted for 29 of 81 off-target losses, counting repeated losses each time.
+![The largest drop ranked first 6 times and in the top five 17 times. Of 81 answer losses, 18 were in the first five, 34 below them and 29 outside the fitted set.](figures/forecast.png)
 
-A practical warning system would have to identify losses on actual answers, cover partners and justify its false alarms.
+*Fig. 14 · Panel A tests a forecast fixed before generation. Panel B is an exploratory recount of the same outputs. It asks how many correct answers actually broke inside the five flagged languages.*
+
+**Did the list find the biggest drop?** In 6 of 26 runs it ranked first. In 17 it ranked in the first five, including those six. A uniformly random list of five among 25 would include any one specified language 20% of the time. Three observed minima were tied. We used the lower column number to break ties.
+
+**Would those warnings have caught the mistakes?** After seeing the results, we checked both questions for each of the five flagged languages per run. Of 81 off-target losses, 18 fell there. Another 34 were ranked lower. The other 29 involved partners the forecast could never flag. We count a loss again if it recurred under another boost.
+
+**Take Interlingue.** Basa ranked third on the warning list and had the biggest average margin drop. Its correct answer stayed correct. Its wrong answer changed from `ba` to `aa`. That counts as a hit in panel A and contributes zero new errors in panel B.
+
+[Check the forecast and loss records](https://github.com/yusufcakmak/weight-space-lab/blob/main/docs/field-guide/data/forecast-audit.json)
 
 ## Why batch layout matters
 
@@ -223,7 +231,7 @@ A practical warning system would have to identify losses on actual answers, cove
 
 ![Effect of grouping and omission.](figures/batch.png)
 
-*Fig. 12 · Exact answers out of 52. The first two rows use the same historical target questions. The last row uses the new wording and pairings. This comparison is exploratory.*
+*Fig. 15 · Exact answers out of 52. The first two rows use the same historical target questions. The last row uses the new wording and pairings. This comparison is exploratory.*
 
 On the original questions, regrouping the inputs for computation moved the unedited result from 20 to 19. North Ndebele changed from `nde` to `nbl`. With the six longest columns removed, Venda changed from `vep` to `ven`. The full mixture kept all 52 token sequences identical across the two layouts.
 
