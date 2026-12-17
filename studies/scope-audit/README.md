@@ -6,6 +6,14 @@
 
 A cataloguer lists Basa as the original language and Hawaiian as the translation. Ask for the original and all three configurations answer `bas`. Ask for the translation and the native model answers `haw`. With the intervention always on, it answers `hau`. With the external check, it answers `haw`.
 
+## Cite the dataset
+
+Çakmak, Y. (2026). Which answers did the switch protect? A paired scope audit on Qwen3.5-4B (180c1a06c) [Data set]. Zenodo. [DOI 10.5281/zenodo.25328152](https://zenodo.org/records/25328152)
+
+[Download the archive from Zenodo](https://zenodo.org/records/25328152) · [BibTeX](../../docs/scope-audit/cite.bib) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+The archive covers this follow-up and includes the Study 17 reference files used by the recount. Extract it and run the two commands at the end of this page from the archive root to check the saved outputs offline.
+
 ## Switch the requested role
 
 We kept the two names in each of 26 new English scenes and asked separately for each language’s ISO 639-2 terminology code. One name belongs to the 26 fitted mappings. The other lies outside that set. Across the 26 scenes, each name appears in only one pair. The codes are real [Library of Congress records](https://www.loc.gov/standards/iso639-2/php/code_list.php). An AI assistant wrote these synthetic prompts without seeing model outcomes. It knew which role to request. No user traffic was sampled.

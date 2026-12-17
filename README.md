@@ -24,6 +24,8 @@ In [Study 17](experiments/lexicon-replication/), we asked Qwen3.5-4B for a langu
 
 **[Which parts of a shared vector matter?](studies/direction-controls/)** On Qwen3-8B, the original 20/52 and shared-vector 43/52 both repeated. In three paired omission checks, all 14 disagreements favored keeping the relevant language column. They cover 12 prompts from 10 languages. [See where ranking the correct code still failed to produce it.](studies/direction-controls/#what-moved-when-the-answer-stayed-wrong)
 
+**[Paired scope audit](studies/scope-audit/)** · In a follow-up with 26 new pairs, the gate preserved all 17 previously correct controls. A lookup using the same selector matched all 52 gated answers. [Download 936 outputs and recount scripts](https://zenodo.org/records/25328152) · DOI `10.5281/zenodo.25328152`
+
 ## Explore the work
 
 | Start here | What you’ll find |

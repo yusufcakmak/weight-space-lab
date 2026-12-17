@@ -14,3 +14,13 @@ keywords:
   - model editing
   - activation steering
   - reproducibility
+references:
+  - type: data
+    authors:
+      - family-names: "Çakmak"
+        given-names: "Yusuf"
+    title: "Which answers did the switch protect? A paired scope audit on Qwen3.5-4B"
+    version: "180c1a06c"
+    year: 2026
+    doi: "10.5281/zenodo.25328152"
+    url: "https://zenodo.org/records/25328152"
