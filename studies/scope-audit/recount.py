@@ -248,6 +248,28 @@ def both(group, condition):
     return sum(all(condition(r) for r in group if r["pair"] == p) for p in PAIRS)
 
 
+def skipped_pairs(groups):
+    """Align explicit and shorter requests by role and mapping."""
+    a, b = ({r["id"][2:]: r for r in groups[p]} for p in ("E", "O"))
+    require(len(a) == len(b) == len(groups["E"]) == len(groups["O"]) == 52
+            and a.keys() == b.keys(), "Unpaired E/O requests")
+    changes, misses = collections.Counter(), {}
+    for uid in sorted(a):
+        pair = a[uid], b[uid]
+        require(a[uid]["gold"] == b[uid]["gold"] and
+                a[uid]["wanted"] == b[uid]["wanted"] and
+                all(r["state"] == "skipped" for r in pair), "Mismatched requests")
+        before, after = ("".join(str(int(exact(r[arm], r["gold"]))) for r in pair)
+                         for arm in ("native", "forced"))
+        changes[before + "->" + after] += 1
+        if after in {"01", "10"}:
+            misses[uid] = dict(before=before, after=after, gold=b[uid]["gold"],
+                               shorter_before=b[uid]["native"]["text"].strip(),
+                               shorter_after=b[uid]["forced"]["text"].strip(),
+                               explicit_after=a[uid]["forced"]["text"].strip())
+    return dict(transitions=dict(changes), disagreements=misses)
+
+
 def recount():
     manifest, rows, source, csv_rows = read_evidence()
     approved = dict(source["targets"])
@@ -278,7 +300,7 @@ def recount():
               if exact(r["native"], r["gold"]) and not exact(r["forced"], r["gold"])]
     passed = (paired["routes"] == 26 and panels["target"]["gated"] > panels["target"]["native"]
               and all(panels[p]["lost_by_gate"] == 0 for p in ROLES))
-    return dict(rows=len(rows), panels=panels, challenge_pairs=paired, challenge_pass=passed,
+    return dict(skipped_pairs=skipped_pairs(groups), rows=len(rows), panels=panels, challenge_pairs=paired, challenge_pass=passed,
                 challenge_lookup=shortcut, challenge_losses=breakdown(losses, approved),
                 lookup26_gated_matches=matched, shifted_key=shifted,
                 study17_4b=historical_losses(csv_rows, approved, table))
@@ -293,6 +315,7 @@ def report(result):
               f" {r['skipped']:5} {r['ties']:4} {r['sole_eligible']:5}")
     print("Gains and losses compare forced with native. Off* counts explicit selections only.")
     print("Sole is a role-blind lookup using the only eligible name and the requested answer type.")
+    print("E/O transitions", result["skipped_pairs"]["transitions"])
     print("Challenge, both roles correct out of 26 pairs", result["challenge_pairs"])
     print("Challenge criterion passed", result["challenge_pass"])
     for size, stats in result["challenge_lookup"].items():

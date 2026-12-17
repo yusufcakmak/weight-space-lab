@@ -38,6 +38,18 @@ class ScopeEvidence(unittest.TestCase):
             self.assertEqual(r["ties"], 0)
             self.assertEqual(r["rows"], r["selected_off"] + r["on"] + r["skipped"] + r["ties"])
 
+    def test_skipped_transitions(self):
+        r = self.report["skipped_pairs"]
+        self.assertEqual(r["transitions"], {"11->11": 24, "10->11": 7, "01->11": 1,
+                                           "00->11": 16, "10->10": 2, "00->10": 2})
+        self.assertEqual(set(r["disagreements"]), {"A19", "C14", "C19", "C22"})
+
+    def test_skipped_alignment_rejects_mismatched_answers(self):
+        groups = {p: [dict(r) for r in self.rows if r["panel"] == p] for p in ("E", "O")}
+        groups["E"][0]["gold"] = "invalid"
+        with self.assertRaises(ValueError):
+            audit.skipped_pairs(groups)
+
     def test_challenge(self):
         self.assertTrue(self.report["challenge_pass"])
         self.assertEqual(self.report["challenge_pairs"],

@@ -6,6 +6,7 @@
 
 | Study | Question |
 |---|---|
+| [Direction controls](direction-controls/) | When two mixtures differ, does keeping a language’s column help generate its code? |
 | [Reserve](reserve/) | Can protected weight edits keep their repairs across two model families? |
 | [Balance](balance/) | What does a warning cost in missed repairs? |
 | [Scope audit](scope-audit/) | Which controls explain the apparent protection? |

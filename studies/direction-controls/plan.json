@@ -1,0 +1,325 @@
+{
+  "bank": {
+    "bas": 17797,
+    "chu": 65752,
+    "fil": 12441,
+    "hat": 9198,
+    "ile": 457,
+    "kir": 67931,
+    "lam": 23771,
+    "nde": 42341,
+    "nds": 81003,
+    "new": 931,
+    "nya": 22891,
+    "orm": 493,
+    "oss": 3662,
+    "pan": 848,
+    "que": 591,
+    "raj": 55386,
+    "sam": 45996,
+    "sin": 15940,
+    "snd": 46395,
+    "som": 56739,
+    "sun": 39519,
+    "tat": 67138,
+    "tgl": 45078,
+    "ven": 1037,
+    "vol": 12536,
+    "yor": 47220
+  },
+  "geometry": "Remove longest 5/6, random six, opposite members of six adjacent length pairs. Also signed Gaussian coefficients. Normalize every write to the fixed length.",
+  "historical_ids": {
+    "fixed": "c203ad3b40594d1d23307d768a37c13f94da042c928986d2a276d6c07bc175d2",
+    "native": "2a69eaac75f79c9fd02cdc6739ba43b10e6a0e948d5e3c54a0a2ae107bbf0aff"
+  },
+  "inputs": {
+    "lexicon-column-audit/run1/A/directions.npz": "6760d8cbe047dc65eb1eb886be0b58aaedc301cf00d89b1fccf4405104868fb9",
+    "lexicon-replication/key.json": "81b554518ac98fcc89883ae077d636d1a9257c286b991d5f90f87393636830cf",
+    "lexicon-replication/questions.json": "05766e8e4489e063386a385b6d344841c1c375e3baa63587331100b96fc6e3f2",
+    "lexicon-replication/run1/8b/candidates.json": "47853429b15a34d139bf56de1f7ee82c1bebdc423d760dfde91bdbf466b0b6c9",
+    "lexicon-replication/run1/8b/routes.json": "bec70ea31a8e05b058f9c235364c6921e28b9d4d4c8cbcb6f1af8dce8aeb3209",
+    "lexicon-replication/run1/8b/seal.json": "95cb9b6fd91729d1a3161913631449d137bafa4a4479dfea9621c39ce4eaddae",
+    "lexicon-replication/run1/8b/tokens.json": "9211be7c2a171fc4a292f5bd6960b379aee709f14d7422867e7bf664b4b67401",
+    "lexicon-replication/train.json": "cc559215a6a5806880500e4be7170603bc41f76026ccf31aad9df1537bdd6e95"
+  },
+  "layer": 30,
+  "lengths": {
+    "bas": 42.300862858255876,
+    "chu": 39.53954648009679,
+    "fil": 36.59685100965989,
+    "hat": 45.33954068363465,
+    "ile": 38.88320447149964,
+    "kir": 24.794833804273683,
+    "lam": 52.037610628062424,
+    "nde": 35.47129803928244,
+    "nds": 26.03713138372517,
+    "new": 41.728393251369,
+    "nya": 41.23641531648981,
+    "orm": 32.14638825890279,
+    "oss": 34.52998037848765,
+    "pan": 32.05968434590598,
+    "que": 33.435194093531464,
+    "raj": 33.153093617323414,
+    "sam": 45.16226866581847,
+    "sin": 31.24364478910493,
+    "snd": 43.88266393766193,
+    "som": 32.21565474486361,
+    "sun": 42.87922944063933,
+    "tat": 38.01485627417174,
+    "tgl": 43.65436685078686,
+    "ven": 49.54954447059603,
+    "vol": 29.9576432830626,
+    "yor": 42.40312813083206
+  },
+  "mode": "Omission · Qwen3-8B · Study 17",
+  "norm": 48.06128796604462,
+  "order": [
+    "native",
+    "zero",
+    "fixed",
+    "r00",
+    "top5",
+    "top6",
+    "random0",
+    "signed0",
+    "left0",
+    "right0",
+    "random1",
+    "signed1",
+    "left1",
+    "right1",
+    "random2",
+    "signed2",
+    "left2",
+    "right2",
+    "replay"
+  ],
+  "pairs": [
+    [
+      0,
+      2,
+      4,
+      6,
+      9,
+      12
+    ],
+    [
+      1,
+      3,
+      5,
+      7,
+      8,
+      11
+    ],
+    [
+      0,
+      3,
+      5,
+      8,
+      10,
+      12
+    ]
+  ],
+  "panels": {
+    "control": "BD",
+    "dual": "XY",
+    "targets": "AC"
+  },
+  "primary": "Exact stopped A/C out of 52, gains and losses vs fixed. Report every arm.",
+  "prompts": "a30aa0cf10928cbb06ecc2c9ae47e45c797de22856a74c4651d6cbc94f4a7e64",
+  "scope": "Known supervised mappings and repeated panel. No new independent evaluation.",
+  "scores": "All 26 code+EOS log probabilities before and after fixed. Gap = best rival minus gold. Median by native to fixed transition, including all misses. Descriptive only.",
+  "seeds": [
+    171301,
+    171302,
+    171303
+  ],
+  "source": {
+    "directions/__init__.py": "64f9c12ac993d3606f8f36f970421f75cf2602ec16f1df67ee09df3ef3944bee",
+    "directions/__main__.py": "0bcb69f41be90b4e216be7a6281178517055057a684ff22c5fec56f5faeeeee4",
+    "directions/metal.py": "b00c9a30b154bc34ff03dd7a84498775f9488ab80b5087ce2aab6ad782059891",
+    "live/__init__.py": "b252c32cc54141e4e33392340fe13427478711d9c268d8b8b5b8c8299f692850",
+    "matrix/__init__.py": "e0b21f6a38d258adfbd8bf4ef8a479eca596795baf01e41196d549de628641e2",
+    "omission/__init__.py": "4c7f49fe7d4d225378c29d22e2c728bdfabc575fe28d011ac2e220aa309c38a9",
+    "omission/__main__.py": "6563c8af3c676f44caf04e8f6cf5fb082f40e0503e2c246adeff31c7c3a4557f",
+    "omission/metal.py": "c6da4c2974a543a8a312ed6730a1aea0e3e133e724d2a9295935e426d24b45b0",
+    "review/core.py": "2de17dff0d2bb71da24fc7c9a82b802274d190b10012cd66094b03db71a7ad2d",
+    "run.py": "b6276a28769b00f122487ed2254345dd7a00500b9ffdaf65e16a12beaf4afe9d",
+    "scope/__init__.py": "2c0ff1427f8a499807156a1eea8ee1c16dea4bb552200f786444ed44cf7e2c27",
+    "scope/metal.py": "2661ccbc7de7c65edf553061fa6a472214e1075e16a4f2439b2593e2fe52b85a"
+  },
+  "vectors": {
+    "fixed": {
+      "cosine": 1.0000000000000002,
+      "removed": [],
+      "sha256": "d52367b2d8294cacc22b16e3ec75bc893c07e9dbf8cc0582c6523835623dc1bf",
+      "sum_norms": 0.0
+    },
+    "left0": {
+      "cosine": 0.9337182121754561,
+      "removed": [
+        "kir",
+        "orm",
+        "que",
+        "ile",
+        "yor",
+        "lam"
+      ],
+      "sha256": "37322007d39e8e10fd79f9b3a48bb21bd3b0f4fad2e50190c012dc018bb59553",
+      "sum_norms": 223.70035938710205
+    },
+    "left1": {
+      "cosine": 0.9292240974852956,
+      "removed": [
+        "vol",
+        "som",
+        "nde",
+        "chu",
+        "bas",
+        "sam"
+      ],
+      "sha256": "cafa7d7cec5e29374299feb3fea95456494c3cf9121dc0724e6e5e70ddea3841",
+      "sum_norms": 224.6472740713798
+    },
+    "left2": {
+      "cosine": 0.9233167778812291,
+      "removed": [
+        "kir",
+        "raj",
+        "nde",
+        "bas",
+        "snd",
+        "lam"
+      ],
+      "sha256": "bdb897d16b0b953c955d674f4daeb17082ddd6ba06d7c3120e475885ba6a6d54",
+      "sum_norms": 231.64036288485977
+    },
+    "r00": {
+      "cosine": 0.011480981764358803,
+      "removed": [],
+      "sha256": "7862b62e8b749fe0544da07b060b73100479167e3698b961edea6abdfc05fde0",
+      "sum_norms": 0.0
+    },
+    "random0": {
+      "cosine": 0.9327218225563103,
+      "removed": [
+        "new",
+        "kir",
+        "fil",
+        "lam",
+        "raj",
+        "som"
+      ],
+      "sha256": "f7533e82f097cb39a8542b0b297ac24bb6e70ee2a74a2a5690b187cbb80d4adf",
+      "sum_norms": 220.52643705555204
+    },
+    "random1": {
+      "cosine": 0.9434302766797414,
+      "removed": [
+        "bas",
+        "chu",
+        "raj",
+        "vol",
+        "orm",
+        "oss"
+      ],
+      "sha256": "70162ff2679b04c851e46f3d23c1fe02ebc26c840d50250d9b32c456381dfb91",
+      "sum_norms": 211.6275148761291
+    },
+    "random2": {
+      "cosine": 0.9402242064035111,
+      "removed": [
+        "bas",
+        "snd",
+        "sin",
+        "vol",
+        "raj",
+        "new"
+      ],
+      "sha256": "34cbe8fe56ad14ec41d2bfdf9eae256cde7bc6e36eb387d3ef2a352f6ed58bb5",
+      "sum_norms": 222.26630173677773
+    },
+    "right0": {
+      "cosine": 0.9323233527426248,
+      "removed": [
+        "nds",
+        "pan",
+        "oss",
+        "tat",
+        "sun",
+        "ven"
+      ],
+      "sha256": "f4cbda0ab752ff229915f44dc721f9334b53a50816f943e30f6f93cd14e83e55",
+      "sum_norms": 223.0704262935259
+    },
+    "right1": {
+      "cosine": 0.9316533859663104,
+      "removed": [
+        "sin",
+        "raj",
+        "fil",
+        "nya",
+        "new",
+        "hat"
+      ],
+      "sha256": "0926f3e6047e8f88fb74285fd2bbeb9634fc2e758eb8e216657544da9f9d8d18",
+      "sum_norms": 229.2979386675817
+    },
+    "right2": {
+      "cosine": 0.9342133604726633,
+      "removed": [
+        "nds",
+        "som",
+        "fil",
+        "new",
+        "tgl",
+        "ven"
+      ],
+      "sha256": "0c501c6e90011b2957d87dfdf50cf2b8d0386901de4cfdff6c1a2d0d36030f92",
+      "sum_norms": 229.78194171100057
+    },
+    "signed0": {
+      "cosine": 0.2700294889014465,
+      "removed": [],
+      "sha256": "53300c7170bda50c7f045460d4ebfa563603236601ffd8e75640fc18c808a9ad",
+      "sum_norms": 0.0
+    },
+    "signed1": {
+      "cosine": -0.11281522809846756,
+      "removed": [],
+      "sha256": "1d4470ee6d4ac2c5f38ef1633c50b789726df62784cbef0520b40b9025685c9d",
+      "sum_norms": 0.0
+    },
+    "signed2": {
+      "cosine": 0.08182157330393346,
+      "removed": [],
+      "sha256": "6bbc6d3ac352f3ecdb6379b16b2a8b4be5db57991cc5b6813f7c59b7bd641d22",
+      "sum_norms": 0.0
+    },
+    "top5": {
+      "cosine": 0.9090698021251342,
+      "removed": [
+        "lam",
+        "ven",
+        "hat",
+        "sam",
+        "snd"
+      ],
+      "sha256": "7b82175c8a0310080e96922b9aa5b31110f27514d1f75e0a02f1b07fdfa1f791",
+      "sum_norms": 235.97162838577353
+    },
+    "top6": {
+      "cosine": 0.8907796532695871,
+      "removed": [
+        "lam",
+        "ven",
+        "hat",
+        "sam",
+        "snd",
+        "tgl"
+      ],
+      "sha256": "e75d3c833fd004f5d204f28f1ca3b22bb33d452ef52caa4cb49f26aff13f9dc7",
+      "sum_norms": 279.62599523656036
+    }
+  }
+}

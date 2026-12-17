@@ -1,5 +1,7 @@
 # Earlier experiments
 
+**17 December 2026 · Evidence update.** The [paired scope recount](studies/scope-audit/#when-the-two-requests-disagree) separates new disagreements from losses in the archived 4B answers. The [8B follow-up](studies/direction-controls/) adds fresh generation and code-plus-stop probabilities. Both preserve the original scoring rules and historical records.
+
 These are historical summaries. Each row uses its own prompts and scoring rules. The [Zoro study](experiments/zoro/README.md) and [three Meridian panels](README.md) include recorded answers and replay code. The earlier pilots below are historical context.
 
 | Original experiment ID | Observation | Why we followed up |

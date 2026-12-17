@@ -41,6 +41,19 @@ These five panels are a separate experiment. We knew the previous gate decisions
 
 The literal trigger skipped the name-selection step for every E and O question. The old 33 versus 25 contrast compares two wordings with the intervention off. Forcing it on lets us compare answers to the same text. O omits the standard, so its intended key is less explicit. One native O answer hit the token limit and remains in the denominator. All other generations stopped normally. N and G share the same decisions and user text. Both lost Basa and Lamba and repaired Volapük. They repeat the same failures. No second independent replication is implied.
 
+## When the two requests disagree
+
+In a retrospective check, we paired E and O by language and role. Before forcing the intervention, only E was correct in nine pairs and only O in one. Eight of these ten disagreements became double successes. Two persisted. Two more appeared when E improved on a pair where both answers had been wrong. Neither form lost a correct answer.
+
+| Request | Key | O original | O forced | E forced | Disagreement |
+|---|---|---|---|---|---|
+| C14 | pan | panjabi | panjabi | pan | Persisted |
+| C22 | tat | tatar | tgl | tat | Persisted |
+| A19 | snd | SIN | bas | snd | New |
+| C19 | snd | bre | ile | snd | New |
+
+Both Sindhi requests failed in O. Panjabi and Tatar each failed in one role. The shorter request also omits the standard, so this cannot isolate a single lexical cause. Run the recount with `--json` for all transitions under `skipped_pairs`. The two digits encode correctness in E and O, respectively.
+
 ## An earlier example in context
 
 We also recounted the [original 3,120-row export](../../docs/study-17/comparison.csv). Among the 31 new 4B control errors in the always-on condition, only one produced the other language’s code, the opening Lamba example. Another 26 produced a different fitted code, and four fell outside the fitted set. The original study also tested the reversed role and two eligible languages. Its main target score alone cannot establish role sensitivity. The failure counts are unchanged.

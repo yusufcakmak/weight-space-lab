@@ -10,6 +10,8 @@ In [Study 17](experiments/lexicon-replication/), we asked Qwen3.5-4B for a langu
 
 [![Study 17 on Qwen3.5-4B. Both methods scored 52/52 on targets. Controls scored 9/52 with the change always on and 40/52 with a gate. Each square represents a recorded answer.](docs/study-17/figure-matrix.png)](https://yusufcakmak.github.io/weight-space-lab/study-17/)
 
+**[Which parts of a shared vector matter?](studies/direction-controls/)** On Qwen3-8B, the original 20/52 and shared-vector 43/52 both repeated. In three paired omission checks, all 14 disagreements favored keeping the relevant language column. They cover 12 prompts from 10 languages. [See where ranking the correct code still failed to produce it.](studies/direction-controls/#what-moved-when-the-answer-stayed-wrong)
+
 ## Explore the work
 
 | Start here | What you’ll find |
