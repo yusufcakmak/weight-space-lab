@@ -1,28 +1,42 @@
 # What is weight-space programming?
 
-**Weight-space programming is a way to give a neural network a specific behavior by writing code that directly reads, constructs or changes its internal numbers.** Those numbers are called weights. Together, they determine how the network transforms an input into an output.
+**Weight-space programming means writing code that directly sets or changes the weights of a neural network to make it perform a specific task.** Weights are the numbers a network uses to turn inputs into outputs.
 
-### Why call it a space?
+![One orange node connects to several others across a lattice of teal glass beads.](figures/cover.png)
+
+*Concept illustration created with AI. The network is schematic.*
+
+## Why call it a space?
 
 Imagine a network with just two weights. You can plot its entire configuration as a point on a sheet of paper. Change one weight and the point moves along one axis. A network with billions of weights works the same way mathematically. We just lose the ability to draw all the axes.
 
-### What makes it programming?
+![The point moves horizontally from (1, 2) to (3, 2). Only the first weight changes.](figures/space.png)
 
-In ordinary training, we supply examples and a measure of error. An optimizer uses that error to adjust the weights. In weight-space programming, we try to express a desired computation as a rule for setting or modifying the weights themselves. A person can write that rule. A language model can write it too.
+*Fig. 1 · In this toy network, each axis represents a weight. The dots are two versions of the same network. Neither dot is a training example.*
 
-The hard part is specifying what should stay the same. A number that helps the model answer one question can also influence thousands of others.
+## What makes it programming?
+
+In ordinary training, we supply examples and a measure of error. An optimizer uses that error to adjust the weights. In weight-space programming, we try to express the desired computation as a rule for setting or modifying the weights themselves. A person can write that rule. A language model can write it too.
+
+Take the point B from the previous diagram. Suppose our network multiplies each input by its weight and adds the results. We want three times the first input plus twice the second.
+
+![For a two-weight linear model, fit examples or assign the coefficients. With weights 3 and 2 the input (2, 1) gives 8.](figures/program.png)
+
+*Fig. 2 · A teaching example with two inputs and no bias term. The left path assumes the optimizer finds an exact fit. The right path uses the known formula. Both can reach the same point B.*
+
+The hard part is specifying what should stay the same. Changing the first weight from 1 to 3 leaves the output for (0, 1) untouched. For (2, 1), it changes the answer from 4 to 8. In a large model, we rarely know in advance which requests will behave like each of those inputs.
 
 I run [Weight Space Lab](https://yusufcakmak.github.io/weight-space-lab/), an independent research project. Our question is **can we predict which other answers will change before we apply an edit?**
 
-This guide starts with the difference between a prompt, an activation and a weight. Then we’ll build a two-number edit by hand, place it alongside published work and follow a series of experiments on Qwen. At the end you can inspect the answers and check the counts yourself.
+We’ll start with three places a change can live, work through one small edit, then test the idea on Qwen. You can inspect the individual answers and check the counts yourself.
 
-## Where does a change live?
+## Prompts, activations and weights
 
 A **token** is a unit of text, sometimes a whole word and sometimes a fragment. As a model processes tokens, each layer transforms a list of numbers into another list. The numbers it computes during that particular run are called **activations**. The weights provide the rules those layers use.
 
 ![Prompt, activation, weight. Three sites of intervention.](figures/places.png)
 
-*Fig. 1 · Three places to intervene. The highlighted box shows what changes in each case. This is a schematic illustration.*
+*Fig. 3 · Three places to intervene. The highlighted box shows what changes in each case. This is a schematic illustration.*
 
 **Change the prompt.** Supply a missing fact in the question. The model can use it while the fact remains in context.
 
@@ -34,23 +48,23 @@ In [Sparks of Weight-Space Programming](https://rikiyat.github.io/blog/weight-sp
 
 Our work uses supervision. We first tested an effective weight update. Later, we used temporary activation changes to investigate selectivity. Those two kinds of evidence answer different questions.
 
-## The smallest edit I can explain in a minute
+## How a rank-one edit works
 
-Let x be a list of inputs and W a table of weights. A linear layer multiplies them to produce Wx. I want to add a signal when two features disagree. I can write a tiny rule. Subtract the second feature from the first, then multiply the difference by a fixed arrow.
+Let x be a list of inputs and W a table of weights. A linear layer multiplies them to produce Wx. I want to add a signal when two features disagree. Here is the rule. Subtract the second feature from the first, then multiply the difference by a fixed vector.
 
 ![Different inputs can receive exactly the same rank-one update.](figures/rank.png)
 
-*Fig. 2 · A worked example with invented numbers. The reader is u = (1, −1) and the write direction is v = (0, 2). These are teaching values.*
+*Fig. 4 · A worked example with invented numbers. The reader is u = (1, −1) and the write direction is v = (0, 2). These are teaching values.*
 
 The compact formula is **ΔW = vuᵀ**. Applying the edited layer gives **Wx + v(uᵀx)**. The inner product uᵀx produces a single number. It decides how far to move along v. Every possible change points along the same line, which is what rank one means here.
 
 For input (3, 1) the difference is 2 and the extra output is (0, 4). For (2, 2) it vanishes. Now try (9, 7). The input looks different, yet our rule gives it exactly the same push as (3, 1).
 
-That last pair is the problem in miniature. Any unrelated request that shares the feature can trigger the edit. A tiny file tells you how many numbers you stored. It tells you very little about how many inputs will respond.
+That last pair shows how side effects arise. Any unrelated request that shares the feature can trigger the edit. A tiny file tells you how many numbers you stored. It tells you very little about how many inputs will respond.
 
 A constant activation offset behaves differently. It adds the same vector even when the inner product would have been zero. This distinction matters when we get to the heatmap.
 
-## Who is working on which part of the problem?
+## A map of the research
 
 **Write a program.** [WeightCode](https://arxiv.org/abs/2611.25476) uses a frozen language model to write executable programs that install computations in trained networks. [WeightLoop](https://arxiv.org/abs/2611.07319) asks how a scientific predictor could incorporate feedback from experiments. When reading either, look for the information the editor could see before the final evaluation.
 
@@ -76,7 +90,7 @@ A **logit** is a raw model score. A **margin** is the lead of one score over ano
 
 ![Protected margin movement falls to 1.8477. 56 correct after protection, 58 unconstrained, 51 native.](figures/atlas.png)
 
-*Fig. 3 · 64 held-out English requests. Smaller movement is better on the left. More correct answers are better on the right. Source · Atlas Margin, Study 09.*
+*Fig. 5 · 64 held-out English requests. Smaller movement is better on the left. More correct answers are better on the right. Source · Atlas Margin, Study 09.*
 
 The protected update reduced average absolute movement by **52.4%** relative to the unconstrained update. It repaired seven answers and broke two. Reverse the answer codes and accuracy went from 17/32 to 16/32.
 
@@ -94,11 +108,11 @@ We fitted the intervention on 26 languages, including Basa. Each appeared in two
 
 ![Targets 52 for both. Controls 9 always on, 40 with gate.](figures/scope.png)
 
-*Fig. 4 · Qwen3.5-4B. Each bar counts exact answers out of 52. Both configurations applied the same intervention on target questions. The difference was whether the system could skip it.*
+*Fig. 6 · Qwen3.5-4B. Each bar counts exact answers out of 52. Both configurations applied the same intervention on target questions. The difference was whether the system could skip it.*
 
 **Both scored 52/52 on targets.** With the intervention always on, 31 of 40 previously correct controls broke. An external check skipped the intervention on all 52 controls. It preserved the 40 correct answers and all 12 existing mistakes.
 
-## What protected those answers?
+## What the gate protected
 
 There were two decisions in the system. An external check, or **gate**, decided whether to intervene. If the gate opened, the model’s internal signal selected one of 26 learned directions. We added that direction at the last prompt token.
 
@@ -108,7 +122,7 @@ We tried 26 new scenes to see whether the distinction held up. Here is one of th
 
 ![The original stays bas. The translation goes from haw to hau when forced, and stays haw with a gate.](figures/scene.png)
 
-*Fig. 5 · A follow-up scene from the [scope audit](https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/scope-audit). The dialogue paraphrases the questions. The codes are recorded answers from Qwen3.5-4B.*
+*Fig. 7 · A follow-up scene from the [scope audit](https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/scope-audit). The dialogue paraphrases the questions. The codes are recorded answers from Qwen3.5-4B.*
 
 This is why I like pairs. The model already knows `haw` here. A success on Basa can hide the fact that we turned a correct answer about Hawaiian into the code for Hausa.
 
@@ -124,7 +138,7 @@ On the original 52 target requests, exact answers rose from **20 to 43**. An equ
 
 ![Closed ranking wins 46 to 50. Exact answers 20 to 43.](figures/scores.png)
 
-*Fig. 6 · The restricted test scores the expected code followed by the stop token against 25 alternatives. A tie does not count as a strict win. Source · [Direction controls](https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/direction-controls).*
+*Fig. 8 · The restricted test scores the expected code followed by the stop token against 25 alternatives. A tie does not count as a strict win. Source · [Direction controls](https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/direction-controls).*
 
 For Haitian the expected code was `hat`. It ranked first among the 26 before and after the intervention. The actual answer changed from `htk` to `hti`. Eight of the nine remaining wrong answers fell outside the candidate list.
 
@@ -138,7 +152,7 @@ Start with the shared sum. Reverse the sign of one column and restore the origin
 
 ![Normalized reversal. Mean change in first-token lead, by direction and language.](figures/matrix.png)
 
-*Fig. 7 · Read down a column to compare interventions on the same language. Red means a smaller lead, blue a larger one. The scale uses square-root shading to reveal small changes. Values are logit differences relative to the full mixture. Qwen3-8B reversal study.*
+*Fig. 9 · Read down a column to compare interventions on the same language. Red means a smaller lead, blue a larger one. The scale uses square-root shading to reveal small changes. Values are logit differences relative to the full mixture. Qwen3-8B reversal study.*
 
 In **25 of 26** columns the largest drop came from reversing that language’s own direction. Volapük was the exception. Changing only the length of the original mixture to match each unnormalized reversal gave **1 of 26**.
 
@@ -146,7 +160,7 @@ A striking diagonal can be easy to overread. In the original, unnormalized rever
 
 **Can we run this idea in the other direction and repair a mistake?**
 
-## How would you test a repair?
+## Designing the repair test
 
 For the new test I kept the 26 fitted mappings, rotated the original partner list by seven places and wrote two English scenes per pair. Each scene gave us two questions. In one, the model needed the fitted language. In the other, it needed the partner. We applied each intervention to every question, without an external gate.
 
@@ -174,7 +188,7 @@ Twelve languages already had both answers correct with the shared vector. That l
 
 ![Seven successful target pairs. Two to five other correct answers lost per intervention.](figures/lift.png)
 
-*Fig. 8 · Of 26 languages, 12 started at 2/2 and could not qualify. Seven of the other 14 reached 2/2. Each row is a different model intervention. No single configuration delivered the seven improvements together.*
+*Fig. 10 · Of 26 languages, 12 started at 2/2 and could not qualify. Seven of the other 14 reached 2/2. Each row is a different model intervention. No single configuration delivered the seven improvements together.*
 
 **Zero of 14 passed.** Even if we allowed other outputs to change as long as no correct answer broke, the result was still zero.
 
@@ -183,13 +197,13 @@ There was a signal worth keeping. Across 350 comparisons using a different langu
 
 [Inspect the exact cases](https://github.com/yusufcakmak/weight-space-lab/blob/main/docs/field-guide/data/answers.json) · [Explore all 26 interventions](https://yusufcakmak.github.io/weight-space-lab/field-guide/#lift)
 
-## Interlingue gained two answers and lost three elsewhere
+## One repair under the microscope
 
 For Interlingue, we wanted `ile`. We got `int` and `ieu`. Increasing the Interlingue coefficient fixed both. The two Beja controls stayed unchanged. B05 was correct and D05 still said `kea` instead of `bej`. What happened on the other 100 questions?
 
 ![Three gains, three losses and another wrong answer.](figures/ledger.png)
 
-*Fig. 9 · Every changed answer for this intervention, selected for illustration after scoring. Boundary spaces are trimmed for display. The comparison is against the shared vector. Lift, column 05.*
+*Fig. 11 · Every changed answer for this intervention, selected for illustration after scoring. Boundary spaces are trimmed for display. The comparison is against the shared vector. Lift, column 05.*
 
 The total number correct stayed exactly the same. Someone tracking only accuracy could have reported that nothing happened.
 
@@ -203,13 +217,13 @@ This forecast covers average first-token margins on fitted languages only. It co
 
 A practical warning system would have to identify losses on actual answers, cover partners and justify its false alarms.
 
-## Same weights, same questions, one different answer
+## Why batch layout matters
 
 [Abdul asked](https://abdul-m.medium.com/the-six-longest-being-exactly-the-omitted-six-means-the-test-cant-separate-which-languages-from-660ad559f0be) how to separate a direction’s length from the identity of the language it belonged to. We ran a simple diagnostic. Remove the six shortest or the six longest columns and rescale each remaining sum to the same length.
 
 ![Effect of grouping and omission.](figures/batch.png)
 
-*Fig. 10 · Exact answers out of 52. The first two rows use the same historical target questions. The last row uses the new wording and pairings. This comparison is exploratory.*
+*Fig. 12 · Exact answers out of 52. The first two rows use the same historical target questions. The last row uses the new wording and pairings. This comparison is exploratory.*
 
 On the original questions, regrouping the inputs for computation moved the unedited result from 20 to 19. North Ndebele changed from `nde` to `nbl`. With the six longest columns removed, Venda changed from `vep` to `ven`. The full mixture kept all 52 token sequences identical across the two layouts.
 
@@ -217,7 +231,7 @@ I restored the original batch layout in a separate follow-up. All original targe
 
 The shortest and longest groups contain different languages. Similar totals cannot settle whether length matters. The useful lesson was procedural. Keep the batch layout with the prompt, model hash and decoder settings, especially when a claim turns on one answer.
 
-## What would convince me to keep a change?
+## A checklist for the next edit
 
 Imagine an assistant for a train operator. The last departure from a station moves to 10:10 p.m. for one weekend. It should update the departure, preserve the arrival, use the temporary timetable on Saturday and return to the regular one on Monday. If a live timetable is available, retrieval is the first baseline I would test.
 
@@ -252,7 +266,7 @@ These scripts recount saved evidence. They cannot independently verify the sourc
 
 **Limits.** These are real language codes in synthetic English requests. The 26 fitted codes each take one token on this model. Their partners take two. Questions reuse mappings and templates. Lift covers one checkpoint and one strength. Generalization to other facts, languages of instruction, model families and persistent writes remains open.
 
-## Where to start, depending on your question
+## Further reading by research question
 
 **Can a model read another model’s weights?** Start with [Takehi and colleagues’ illustrated experiments](https://rikiyat.github.io/blog/weight-space-programming/). Then read [Exploring Weight-Space Programming](https://arxiv.org/abs/2611.09382) for a more systematic view of what varies across tasks. Track which examples allow access to a Python environment and what feedback the editor receives.
 

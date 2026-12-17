@@ -1,6 +1,6 @@
 # What is weight-space programming?
 
-An independent technical guide by Yusuf Çakmak. Open the [interactive edition](https://yusufcakmak.github.io/weight-space-lab/field-guide/) for the matrix and the 26 individual boosts. The [PDF](Weight-Space-Programming.pdf) is the static reading copy. The [Markdown](article.md) and ten [PNG figures](figures/) are for editing.
+An independent technical guide by Yusuf Çakmak. Open the [interactive edition](https://yusufcakmak.github.io/weight-space-lab/field-guide/) for the matrix and the 26 individual boosts. The [PDF](Weight-Space-Programming.pdf) is the static reading copy. The [Markdown](article.md) and twelve PNG figures and an [AI-generated cover](figures/) are for editing.
 
 [Read on Medium](https://medium.com/@yusufcakmak/what-is-weight-space-programming-c0fc6eed8e7f) · [X discussion](https://x.com/yukocan/status/2133509737006207110)
 
