@@ -4,7 +4,7 @@
 
 We’re building a framework for **weight-space programming**. The goal is to specify a correction, identify the answers that must stay intact, and decide whether a small change to an existing model is worth applying. If the change fails, we want to undo it and verify that the original behavior returns.
 
-**[Start with the field guide](https://yusufcakmak.github.io/weight-space-lab/field-guide/)** · How a rank-one edit works, what a 26 × 26 intervention map measures and why seven improved language pairs still failed our side-effect test. [Data and CPU recount](docs/field-guide/) · [PDF](https://yusufcakmak.github.io/weight-space-lab/field-guide/Weight-Space-Programming.pdf)
+**[Start with the field guide](https://yusufcakmak.github.io/weight-space-lab/field-guide/)** · How a rank-one edit works, what a 26 × 26 intervention map measures and why seven improved language pairs still failed our side-effect test. [Medium](https://medium.com/@yusufcakmak/what-is-weight-space-programming-c0fc6eed8e7f) · [Data and CPU recount](docs/field-guide/) · [PDF](https://yusufcakmak.github.io/weight-space-lab/field-guide/Weight-Space-Programming.pdf)
 
 ## Why we check every answer
 

@@ -2,6 +2,8 @@
 
 An independent technical guide by Yusuf Çakmak. Open the [interactive edition](https://yusufcakmak.github.io/weight-space-lab/field-guide/) for the matrix and the 26 individual boosts. The [PDF](Weight-Space-Programming.pdf) is the static reading copy. The [Markdown](article.md) and ten [PNG figures](figures/) are for editing.
 
+[Read on Medium](https://medium.com/@yusufcakmak/what-is-weight-space-programming-c0fc6eed8e7f) · [X discussion](https://x.com/yukocan/status/2133509737006207110)
+
 ## Study design
 
 On a fixed Qwen3-8B MLX 4-bit model we tripled one learned coefficient at a time and normalized the mixture. Each temporary intervention was applied to 104 questions with the external gate disabled. Fourteen of the 26 languages had at least one miss under the full mixture. Seven reached two correct answers under their own boosts. Every one of those seven introduced new errors elsewhere. The preselected strict endpoint was **0/14**.

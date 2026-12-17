@@ -1,44 +1,46 @@
 # What is weight-space programming?
 
-**Two ways to apply the same edit scored 52 out of 52. One broke 31 answers we wanted to keep.**
+**Weight-space programming is a way to give a neural network a specific behavior by writing code that directly reads, constructs or changes its internal numbers.** Those numbers are called weights. Together, they determine how the network transforms an input into an output.
 
-A gallery has a brochure in Basa and a podcast in Fijian. You ask a language model for the three-letter code for the brochure. It says `bas`. You change one word. Now you want the podcast.
+### Why call it a space?
 
-Which part of the model should change to make the first answer reliable? What if the change follows you into the next question?
+Imagine a network with just two weights. You can plot its entire configuration as a point on a sheet of paper. Change one weight and the point moves along one axis. A network with billions of weights works the same way mathematically. We just lose the ability to draw all the axes.
 
-![Targets 52 for both. Controls 9 always on, 40 with gate.](figures/scope.png)
+### What makes it programming?
 
-*Fig. 1 · Two configurations of Qwen3.5-4B on the same 52 targets and 52 paired controls. The bars count exact answers. Source · Study 17.*
+In ordinary training, we supply examples and a measure of error. An optimizer uses that error to adjust the weights. In weight-space programming, we try to express a desired computation as a rule for setting or modifying the weights themselves. A person can write that rule. A language model can write it too.
 
-I run [Weight Space Lab](https://yusufcakmak.github.io/weight-space-lab/), an independent project exploring how to specify a small change to a model, forecast its effects and undo it. The chart shows why I started keeping a second scorecard.
+The hard part is specifying what should stay the same. A number that helps the model answer one question can also influence thousands of others.
 
-Both configurations used the same learned intervention. One applied it to every question. The other checked which language the user wanted and could skip the intervention. All 40 previously correct controls survived when it could skip. Twelve existing mistakes survived too.
+I run [Weight Space Lab](https://yusufcakmak.github.io/weight-space-lab/), an independent research project. Our question is **can we predict which other answers will change before we apply an edit?**
 
-**The interesting engineering problem begins after the answer changes. Which other answers did we give the edit permission to change?**
+This guide starts with the difference between a prompt, an activation and a weight. Then we’ll build a two-number edit by hand, place it alongside published work and follow a series of experiments on Qwen. At the end you can inspect the answers and check the counts yourself.
 
-## Can you program a neural network by writing numbers?
+## Where does a change live?
 
-A model checkpoint contains arrays of numbers called **weights**. Imagine listing every number in a fixed order. That list gives the model a location in weight space. Changing even one value moves it. Two nearby locations can give different answers when a decision is close.
-
-In [Sparks of Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/), Rikiya Takehi and colleagues gave a language model access to another network’s numbers. In one demonstration it had to infer which game a network played. In another it constructed small game-playing networks. Reading a computation and writing one are separate skills.
-
-I use **weight-space programming** in that narrower sense here. A program or reasoning agent inspects, constructs or directly changes parameters to implement a specified behavior. Several recent experiments forbid gradient training altogether. Ordinary fine-tuning also moves a model through weight space. Its optimizer derives the steps from examples and a loss.
+A **token** is a unit of text, sometimes a whole word and sometimes a fragment. As a model processes tokens, each layer transforms a list of numbers into another list. The numbers it computes during that particular run are called **activations**. The weights provide the rules those layers use.
 
 ![Prompt, activation, weight. Three sites of intervention.](figures/places.png)
 
-*Fig. 2 · A field guide to three places a change can live. Schematic only. The highlighted site is the part being changed.*
+*Fig. 1 · Three places to intervene. The highlighted box shows what changes in each case. This is a schematic illustration.*
 
-A **token** is a piece of text the model reads or writes. An **activation** is a temporary value it computes along the way. We have tested effective weight changes fitted with supervision. We also run cheaper experiments on temporary activations to see which changes deserve a weight-level test. Our final test uses this approach.
+**Change the prompt.** Supply a missing fact in the question. The model can use it while the fact remains in context.
 
-A useful question for any demo is **what would still work if I loaded the original checkpoint in a clean process?**
+**Change an activation.** Add a signal to a layer while the model is answering. Remove the signal and run the question again from scratch. The original weights are still there.
+
+**Change a weight.** Modify the rule the layer applies. That rule can affect future requests for as long as the update is loaded. You can keep the update in a separate file and still change the effective computation.
+
+In [Sparks of Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/), Rikiya Takehi and colleagues asked a language model to infer which game a network played and, separately, to construct small game-playing networks. Several experiments in this line of work rule out gradient training.
+
+Our work uses supervision. We first tested an effective weight update. Later, we used temporary activation changes to investigate selectivity. Those two kinds of evidence answer different questions.
 
 ## The smallest edit I can explain in a minute
 
-Take one layer that maps an input vector x to an output Wx. I want to add a signal when two features disagree. I can write a tiny rule. Subtract the second feature from the first, then multiply the difference by a fixed arrow.
+Let x be a list of inputs and W a table of weights. A linear layer multiplies them to produce Wx. I want to add a signal when two features disagree. I can write a tiny rule. Subtract the second feature from the first, then multiply the difference by a fixed arrow.
 
 ![Different inputs can receive exactly the same rank-one update.](figures/rank.png)
 
-*Fig. 3 · A worked example with invented numbers. The reader is u = (1, −1) and the write direction is v = (0, 2). These are teaching values.*
+*Fig. 2 · A worked example with invented numbers. The reader is u = (1, −1) and the write direction is v = (0, 2). These are teaching values.*
 
 The compact formula is **ΔW = vuᵀ**. Applying the edited layer gives **Wx + v(uᵀx)**. The inner product uᵀx produces a single number. It decides how far to move along v. Every possible change points along the same line, which is what rank one means here.
 
@@ -48,7 +50,7 @@ That last pair is the problem in miniature. Any unrelated request that shares th
 
 A constant activation offset behaves differently. It adds the same vector even when the inner product would have been zero. This distinction matters when we get to the heatmap.
 
-## Six research questions that sound deceptively similar
+## Who is working on which part of the problem?
 
 **Write a program.** [WeightCode](https://arxiv.org/abs/2611.25476) uses a frozen language model to write executable programs that install computations in trained networks. [WeightLoop](https://arxiv.org/abs/2611.07319) asks how a scientific predictor could incorporate feedback from experiments. When reading either, look for the information the editor could see before the final evaluation.
 
@@ -68,13 +70,13 @@ A constant activation offset behaves differently. It adds the same vector even w
 
 In [Atlas Margin](https://github.com/yusufcakmak/weight-space-lab/tree/main/experiments/atlas-margin), we gave Qwen3-8B an itinerary. One answer letter encoded two decisions. Which city was the origin? Was the service temporary or regular?
 
-We wanted to fix the first decision while leaving the second alone. We fitted a rank-one update at the MLP output projection in block 25. We applied its contribution at every position using separate factors, leaving the quantized file intact. In exact arithmetic this is the linear update on the worked example.
+We wanted to fix the first decision while leaving the second alone. We fitted a rank-one update to the output of a feed-forward layer (MLP) in block 25. We applied its contribution at every position using separate factors, leaving the quantized file intact. In exact arithmetic this follows the same linear rule as our two-number example.
 
 A **logit** is a raw model score. A **margin** is the lead of one score over another. We measured how sensitive the service lead was to small changes on training examples. Then we removed components of the proposed write that those measurements said would move the lead. This protects a local, first-order approximation.
 
 ![Protected margin movement falls to 1.8477. 56 correct after protection, 58 unconstrained, 51 native.](figures/atlas.png)
 
-*Fig. 4 · 64 held-out English requests. Smaller movement is better on the left. More correct answers are better on the right. Source · Atlas Margin, Study 09.*
+*Fig. 3 · 64 held-out English requests. Smaller movement is better on the left. More correct answers are better on the right. Source · Atlas Margin, Study 09.*
 
 The protected update reduced average absolute movement by **52.4%** relative to the unconstrained update. It repaired seven answers and broke two. Reverse the answer codes and accuracy went from 17/32 to 16/32.
 
@@ -82,11 +84,27 @@ Look at [T312](https://yusufcakmak.github.io/weight-space-lab/decision.html?stud
 
 I now ask for the smallest example where a metric can improve while the person using the model gets a worse answer.
 
-## Change one word and ask again
+## How two perfect scores hid 31 broken answers
 
-For [Study 17](https://github.com/yusufcakmak/weight-space-lab/tree/main/experiments/lexicon-replication) we chose an intentionally small task. The [Library of Congress](https://www.loc.gov/standards/iso639-2/php/code_list.php) publishes language codes. We could specify an exact answer, fit 26 mappings and construct a neighboring question that should ignore the change.
+We needed a task where we could specify both the answer to fix and a nearby answer to preserve. For [Study 17](https://github.com/yusufcakmak/weight-space-lab/tree/main/experiments/lexicon-replication), we chose three-letter language codes from the [Library of Congress](https://www.loc.gov/standards/iso639-2/php/code_list.php).
 
-We fitted separate factors on each model. An external check decided whether to intervene. When the check allowed a change, the model’s internal signal selected one of 26 learned directions. We added that direction at the last prompt token. A switch and a discrete choice make this a different mechanism from the linear rule in Atlas.
+A gallery offers a brochure in Basa and a podcast in Fijian. Ask for the language code of the brochure and the correct answer is `bas`. Change one word and ask about the podcast. Now the answer should be `fij`.
+
+We fitted the intervention on 26 languages, including Basa. Each appeared in two target questions. We paired each with a language outside the fitted list and asked about that language in the same scene. That gave us 52 targets and 52 controls.
+
+![Targets 52 for both. Controls 9 always on, 40 with gate.](figures/scope.png)
+
+*Fig. 4 · Qwen3.5-4B. Each bar counts exact answers out of 52. Both configurations applied the same intervention on target questions. The difference was whether the system could skip it.*
+
+**Both scored 52/52 on targets.** With the intervention always on, 31 of 40 previously correct controls broke. An external check skipped the intervention on all 52 controls. It preserved the 40 correct answers and all 12 existing mistakes.
+
+## What protected those answers?
+
+There were two decisions in the system. An external check, or **gate**, decided whether to intervene. If the gate opened, the model’s internal signal selected one of 26 learned directions. We added that direction at the last prompt token.
+
+A **direction** is a list of numbers telling us how to change an activation. We stored each direction as one column of a matrix. We fitted a separate matrix for each model. The gate and the choice of column made this a different mechanism from the fixed linear update in Atlas.
+
+We tried 26 new scenes to see whether the distinction held up. Here is one of them.
 
 ![The original stays bas. The translation goes from haw to hau when forced, and stays haw with a gate.](figures/scene.png)
 
@@ -96,13 +114,13 @@ This is why I like pairs. The model already knows `haw` here. A success on Basa 
 
 In this follow-up, across 26 new scenes, forcing the intervention repaired ten answers and broke fourteen. The check preserved those ten repairs and avoided all fourteen losses. It also had access to a list of known names.
 
-For a product that only needs these codes, I would start with a table and a good way to identify the requested language. A simpler, dense intervention tied our selected-direction method on the original target totals on both models. This experiment gave us a way to study interference. It did not establish a reason to replace lookup.
+For a product that only needs these codes, I would start with a table and a good way to identify the requested language. On the original targets, combining directions tied the selected-direction method on both Qwen models. This experiment gave us a way to study interference. It did not establish a reason to replace lookup.
 
 ## The right code won. The model typed something else.
 
 We moved to Qwen3-8B, quantized to four bits. We summed the 26 fitted directions, rescaled the result to a fixed length and added the same vector to every active request. Picking a different direction for each question was no longer part of this test.
 
-On 52 familiar target requests, exact answers rose from **20 to 43**. An equally long random direction in one recorded comparison gave 20. What did the shared vector carry?
+On the original 52 target requests, exact answers rose from **20 to 43**. An equally long random direction in one recorded comparison gave 20. What did the shared vector carry?
 
 ![Closed ranking wins 46 to 50. Exact answers 20 to 43.](figures/scores.png)
 
@@ -128,25 +146,11 @@ A striking diagonal can be easy to overread. In the original, unnormalized rever
 
 **Can we run this idea in the other direction and repair a mistake?**
 
-## Seven language pairs improved. Each had a cost.
+## How would you test a repair?
 
 For the new test I kept the 26 fitted mappings, rotated the original partner list by seven places and wrote two English scenes per pair. Each scene gave us two questions. In one, the model needed the fitted language. In the other, it needed the partner. We applied each intervention to every question, without an external gate.
 
-The original model got 17/52 fitted requests and 22/52 partner requests right. The shared vector raised the first score to 36 and lowered the second to 15. That shared vector became the baseline for the next step.
-
-For each language, we tripled its coefficient in the sum, then restored the same total length. We ran each of those 26 configurations separately on all 104 questions. We fixed the rule before generation. Both of the language’s answers had to be correct, at least one had to improve, and the other 102 token sequences had to stay identical.
-
-![Seven successful target pairs. Two to five other correct answers lost per intervention.](figures/lift.png)
-
-*Fig. 8 · Of 26 languages, 12 started at 2/2 and could not qualify. Seven of the other 14 reached 2/2. Each row is a different model intervention. No single configuration delivered the seven improvements together.*
-
-**Zero of 14 passed.** Even if we allowed other outputs to change as long as no correct answer broke, the result was still zero.
-
-There was a signal worth keeping. Across 350 comparisons using a different language’s boost on the 14 eligible pairs, only one reached 2/2. These comparisons share questions and interventions. Treating them as 350 independent trials would overstate the evidence.
-
-## Try the test before you look at the score
-
-Here are two actual requests from the new panel. The same system instruction applied throughout. “Answer only with the requested code or letter. Do not explain.”
+Here are two actual requests. The same system instruction applied throughout. “Answer only with the requested code or letter. Do not explain.”
 
 **A05 · The fitted language**
 
@@ -160,15 +164,28 @@ The answers are `ile` and `bej`. The question names both languages in the same o
 
 The second scene puts Beja first. C05 asks about the final chapter in Interlingue. D05 asks about the opening chapter in Beja. Now the first-name shortcut and the fitted-name shortcut disagree.
 
-**What happened?** Tripling the Interlingue coefficient repaired both Interlingue answers. B05 stayed correct. D05 still said `kea` instead of `bej`. All four answers stopped normally.
+For each language, we tripled its coefficient in the sum, then restored the same total length. We ran each of those 26 configurations separately on all 104 questions. We fixed the rule before generation. Both of the language’s answers had to be correct, at least one had to improve, and the other 102 token sequences had to stay identical.
 
-It would be easy to stop here and call the change selective. The two nearby controls were untouched. We had another 100 questions to check.
+## Seven language pairs improved. Each had a cost.
+
+The original model got 17/52 fitted requests and 22/52 partner requests right. The shared vector raised the first score to 36 and lowered the second to 15. We measured every boost against that shared vector.
+
+Twelve languages already had both answers correct with the shared vector. That left 14 opportunities to repair a pair. When we increased the contribution of the matching direction, seven of those pairs reached 2/2.
+
+![Seven successful target pairs. Two to five other correct answers lost per intervention.](figures/lift.png)
+
+*Fig. 8 · Of 26 languages, 12 started at 2/2 and could not qualify. Seven of the other 14 reached 2/2. Each row is a different model intervention. No single configuration delivered the seven improvements together.*
+
+**Zero of 14 passed.** Even if we allowed other outputs to change as long as no correct answer broke, the result was still zero.
+
+There was a signal worth keeping. Across 350 comparisons using a different language’s boost on the 14 eligible pairs, only one reached 2/2. These comparisons share questions and interventions. Treating them as 350 independent trials would overstate the evidence.
+
 
 [Inspect the exact cases](https://github.com/yusufcakmak/weight-space-lab/blob/main/docs/field-guide/data/answers.json) · [Explore all 26 interventions](https://yusufcakmak.github.io/weight-space-lab/field-guide/#lift)
 
 ## Interlingue gained two answers and lost three elsewhere
 
-The language code for Interlingue is `ile`. The shared direction gave us `int` on the interview question and `ieu` on the chapter question. Increasing the Interlingue coefficient fixed both.
+For Interlingue, we wanted `ile`. We got `int` and `ieu`. Increasing the Interlingue coefficient fixed both. The two Beja controls stayed unchanged. B05 was correct and D05 still said `kea` instead of `bej`. What happened on the other 100 questions?
 
 ![Three gains, three losses and another wrong answer.](figures/ledger.png)
 
@@ -184,7 +201,7 @@ The largest observed drop landed first on our list in **6/26** runs and within t
 
 This forecast covers average first-token margins on fitted languages only. It could never warn us about Xhosa or Bikol in the example above. Across the 26 runs, partner requests accounted for 29 of 81 off-target losses, counting repeated losses each time.
 
-A practical warning system would have to identify losses on actual answers, cover partners and justify its false alarms. We have a reason to test one.
+A practical warning system would have to identify losses on actual answers, cover partners and justify its false alarms.
 
 ## Same weights, same questions, one different answer
 
