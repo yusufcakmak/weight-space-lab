@@ -34,6 +34,8 @@ Start with the [interactive field guide](https://yusufcakmak.github.io/weight-sp
 
 ### Verify the public archive
 
+Run `make setup PYTHON=python3.12` once, then `make verify` from the project root. This uses a dedicated `.venv` with NumPy 1.26.4. For the individual commands below, activate it with `source .venv/bin/activate`.
+
 The [evidence workflow](.github/workflows/evidence.yml) checks the site, the scope tests and all seven recounts on Python 3.11 and 3.12. Six recounts use the standard library. [Read vs. Repair](studies/read-vs-repair/) also requires NumPy 1.22 or later. The workflow uses 1.26.4. Run these commands in an isolated environment from the repository root.
 
 ```sh
