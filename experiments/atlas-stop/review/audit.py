@@ -1,7 +1,7 @@
 """Independent recount. Python 3.11+. No import from a study's scorer or inference code."""
 from pathlib import Path
 from functools import cache
-from hashlib import file_digest, sha256
+from hashlib import sha256
 import json, os, sys, re, csv, collections, itertools
 assert __debug__
 here=Path(__file__).resolve().parent
@@ -15,7 +15,11 @@ if deep:
     assert tok.eos_token_id==151645
 @cache
 def sha(p):
-    with p.open('rb') as f:return file_digest(f,'sha256').hexdigest()
+    digest = sha256()
+    with p.open('rb') as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
 def read(p):return json.loads(p.read_text())
 def clean(s):return re.sub(r'[\W_]+','',s.casefold())
 def decode(t):return tok.decode(t,skip_special_tokens=False).strip()

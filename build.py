@@ -33,6 +33,50 @@ def factors(name):
     assert abs(norm-1) < 0.00001
     return result
 
+def read_site_data(text):
+    """Require one JSON assignment. Reject unrelated JavaScript and duplicate keys."""
+    prefix = "const lab = "
+    if not text.startswith(prefix) or not text.rstrip().endswith(";"):
+        raise ValueError("Expected one const lab assignment")
+
+    def unique(pairs):
+        obj = dict(pairs)
+        if len(pairs) != len(obj):
+            raise ValueError("Duplicate JSON key")
+        return obj
+
+    def reject(value):
+        raise ValueError("Non-finite number: " + value)
+
+    return json.loads(text.rstrip()[len(prefix):-1], object_pairs_hook=unique,
+                      parse_constant=reject)
+
+
+def check_site_data(expected, actual, path="lab"):
+    """Allow rounding only for floating-point values. Keep counts and types exact."""
+    def fail():
+        raise ValueError(f"Site data mismatch at {path}. Rebuild with python build.py")
+
+    if type(actual) is not type(expected):
+        fail()
+    if isinstance(expected, dict):
+        if expected.keys() != actual.keys():
+            fail()
+        for key, value in expected.items():
+            check_site_data(value, actual[key], f"{path}.{key}")
+    elif isinstance(expected, list):
+        if len(expected) != len(actual):
+            fail()
+        for i, value in enumerate(expected):
+            check_site_data(value, actual[i], f"{path}[{i}]")
+    elif isinstance(expected, float):
+        if not (math.isfinite(actual) and math.isclose(
+                expected, actual, rel_tol=1e-12, abs_tol=1e-12)):
+            fail()
+    elif expected != actual:
+        fail()
+
+
 def build():
     if not __debug__:
         raise ValueError("Run without -O to enable assertions")
@@ -91,7 +135,7 @@ if __name__=="__main__":
     body = "const lab = "+json.dumps(build(), ensure_ascii=False, separators=(",",":"))+";\n"
     dest = ROOT / "docs" / "data.js"
     if "--check" in sys.argv:
-        assert dest.read_text()==body, "Run python build.py to update the site"
+        check_site_data(read_site_data(body), read_site_data(dest.read_text(encoding="utf8")))
     else:
         dest.write_text(body, encoding="utf8")
     from catalog import publish

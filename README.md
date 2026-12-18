@@ -32,6 +32,23 @@ These studies use different tasks and checkpoints. The [research archive](studie
 
 Start with the [interactive field guide](https://yusufcakmak.github.io/weight-space-lab/field-guide/) for a worked example of a rank-one edit. In the [interactive lab](https://yusufcakmak.github.io/weight-space-lab/), you can compare individual responses before and after an intervention.
 
+### Verify the public archive
+
+The [evidence workflow](.github/workflows/evidence.yml) checks the site, the scope tests and all seven recounts on Python 3.11 and 3.12. Six recounts use the standard library. [Read vs. Repair](studies/read-vs-repair/) also requires NumPy 1.22 or later. The workflow uses 1.26.4. Run these commands in an isolated environment from the repository root.
+
+```sh
+python -m unittest discover -s tests
+python build.py --check
+python studies/scope-audit/test_recount.py
+for name in balance direction-controls reserve scope-audit span52 tag-transfer; do
+  python "studies/$name/recount.py" || exit 1
+done
+python -m pip install "numpy==1.26.4"
+python studies/read-vs-repair/recount.py
+```
+
+The site check tolerates floating-point differences up to a relative or absolute tolerance of 1e-12 in data.js. Types, labels, counts, order within arrays and source hashes remain strict. All checks use saved evidence.
+
 To check the [Span52 results](studies/span52/) and nine earlier evaluations, run this command from the repository root with Python 3.10 or later.
 
 ```sh
