@@ -10,6 +10,6 @@ verify:
 	$(PY) -B -m unittest discover -s tests
 	$(PY) -B build.py --check
 	$(PY) -B studies/scope-audit/test_recount.py
-	@set -e; for name in balance direction-controls reserve scope-audit span52 tag-transfer read-vs-repair; do \
+	@set -e; for name in balance direction-controls pageswap reserve scope-audit span52 tag-transfer read-vs-repair; do \
 	    echo "Recounting $$name"; $(PY) -B studies/$$name/recount.py; \
 	done

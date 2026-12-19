@@ -8,6 +8,7 @@
 
 | Study | Question |
 |---|---|
+| [PageSwap](pageswap/) | Does a published page-swap adapter beat a prompt on its own task? |
 | [Span52, Band and Router](span52/) | Can a second intervention complete a code, and can a dictionary match it? |
 | [Triage through Sindhi](span52/#earlier-warning-tests) | How many useful repairs did the warnings block? |
 | [Selective repair · Lift](../docs/field-guide/) | Can strengthening one direction repair two answers without changing the other 102? |
@@ -17,6 +18,19 @@
 | [Scope audit](scope-audit/) | Which controls explain the apparent protection? |
 | [Read vs. repair](read-vs-repair/) | Can we edit a label that we can identify? |
 | [Tag transfer](tag-transfer/) | What transfers when the labels change? |
+
+## Does a published weight permutation beat a prompt?
+
+**[PageSwap-001 · Two published page-swap adapters on Qwen3-8B](pageswap/)**
+
+We froze five criteria before inference. Both adapters beat five matched random adapters, then lost to a three-shot prompt on every target panel. Each broke five of 57 correct Span52 controls.
+
+| Held-out items | Random adapters | Adapter | Three-shot prompt | Rule program |
+|---|---:|---:|---:|---:|
+| SQL /48 | 0 | 30 | 38 | 48 |
+| Math /62 | 0 | 36 | 51 | 62 |
+
+A separate A-A run with identical batches reproduced native on all 420 rows after restoring either adapter. The method under test is [PTE-TUNING](https://github.com/alesha-pro/weird-silicon/tree/063d4e43b0018a066648b13bc0c42a55a02f220c/02-pte-tuning) by alesha-pro. [Read the result](https://yusufcakmak.github.io/weight-space-lab/pageswap/) · [Methods and limits](pageswap/) · [CPU recount](pageswap/recount.py)
 
 ## Can a weight edit fix the right answer and leave the rest alone?
 

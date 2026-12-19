@@ -22,13 +22,38 @@
 <div class="tools"><button id="lang" aria-label="Türkçe">TR</button><a href="https://github.com/yusufcakmak/weight-space-lab">GitHub ↗</a></div></div></header>
 <main class="shell">
 <div id="home">
-<div style="display:flex;flex-wrap:wrap;gap:8px 24px;margin:20px 0 0;font-size:15px;color:#89ebc9"><a href="author/" rel="author" data-tr="Araştırmacı · Yusuf Çakmak">Research by Yusuf Çakmak</a><a href="research/" data-tr="9 araştırma notu →">9 research notes →</a><a href="replicate/" data-tr="Bir sonucu tekrarla →">Replicate a result →</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:8px 24px;margin:20px 0 0;font-size:15px;color:#89ebc9"><a href="author/" rel="author" data-tr="Araştırmacı · Yusuf Çakmak">Research by Yusuf Çakmak</a><a href="research/" data-tr="10 araştırma notu →">10 research notes →</a><a href="replicate/" data-tr="Bir sonucu tekrarla →">Replicate a result →</a></div>
 <a href="field-guide/" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.65rem;margin:20px 0 0;padding:18px 22px;background:#102d37;color:white;border-radius:10px;text-decoration:none;line-height:1.4">
 <span style="font-weight:650" data-tr="Weight-space programming nedir? · İnteraktif rehber">What is weight-space programming? · An interactive field guide</span>
 <span style="color:#89ebc9" data-tr="Deneyleri ve kaynakları incele →">Explore the tests and sources →</span></a>
+<section id="pageswapLead" aria-label="PageSwap study">
+<div><div class="label" data-tr="19 ARALIK 2026 &nbsp; / &nbsp; PAGESWAP–001">19 DEC 2026 &nbsp; / &nbsp; PAGESWAP–001</div>
+<h1 data-tr="2.919 ağırlık takası mı, üç örnek mi?">2,919 weight swaps or three examples?</h1>
+<p data-tr="Yayınlanmış iki sayfa takası adaptörünü Qwen3-8B üzerinde, ölçütleri çıkarımdan önce dondurarak sınadık. İki adaptör de aynı boyuttaki beş rastgele adaptörü yendi. Değişmemiş ağırlıklarla üç örnekli bir istem her hedef panelde daha çok doğru yanıt verdi. Her adaptör daha önce doğru olan beş kontrol yanıtını bozdu.">We tested two published page-swap adapters on Qwen3-8B against criteria frozen before inference. Both beat five matched random adapters. A three-shot prompt on unchanged weights got more answers right on every target panel. Each adapter broke five previously correct control answers.</p>
+<div class="s17links"><a href="pageswap/" data-tr="Sonucu incele →">Read the result →</a><a href="https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/pageswap" data-tr="Yanıtlar ve yeniden sayım ↗">Answers and recount ↗</a></div>
+<small data-tr="Önceden dondurulmuş 5 ölçüt · 420 istek · 10 rastgele adaptör · Aynı toplu işlerle A-A tekrarı 420/420">5 frozen criteria · 420 requests · 10 random adapters · A-A replay with identical batches 420/420</small></div>
+<figure class="pageswapScore">
+<figcaption data-tr="Ayrılmış test sorularında doğru yanıt">Correct on held-out test items</figcaption>
+<table><thead><tr><th></th><th>SQL /48</th><th data-tr="Matematik /62">Math /62</th></tr></thead><tbody>
+<tr><td data-tr="Rastgele adaptörler">Random adapters</td><td>0</td><td>0</td></tr>
+<tr><td data-tr="Yayınlanmış adaptör">Published adapter</td><td>30</td><td>36</td></tr>
+<tr><td data-tr="Üç örnekli istem">Three-shot prompt</td><td><b>38</b></td><td><b>51</b></td></tr>
+<tr><td data-tr="Kural programı">Rule program</td><td>48</td><td>62</td></tr>
+</tbody></table>
+<p data-tr="Yöntem: alesha-pro, PTE-TUNING, MIT lisansı. Sonuç tek bir 4-bit checkpoint içindir; adaptörler BF16 ağırlıklarla eğitildi.">Method under test: <a href="https://github.com/alesha-pro/weird-silicon/tree/063d4e43b0018a066648b13bc0c42a55a02f220c/02-pte-tuning">PTE-TUNING</a> by alesha-pro. One 4-bit checkpoint; the adapters were trained on BF16 weights.</p>
+</figure></section>
+<style>#pageswapLead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;margin:28px 0 0;padding:clamp(28px,4vw,48px) 0;border-bottom:1px solid #22414a}
+#pageswapLead h1{margin:14px 0}#pageswapLead small{display:block;margin-top:16px;opacity:.8}
+.pageswapScore{margin:0;padding:22px 24px;background:#102d37;border-radius:10px}
+.pageswapScore figcaption{font-size:14px;color:#89ebc9;margin-bottom:10px}
+.pageswapScore table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.pageswapScore th,.pageswapScore td{padding:9px 6px;border-bottom:1px solid #22414a;text-align:right}
+.pageswapScore th:first-child,.pageswapScore td:first-child{text-align:left}
+.pageswapScore p{font-size:14px;margin:14px 0 0;opacity:.85}
+@media(max-width:760px){#pageswapLead{grid-template-columns:1fr}}</style>
 <section id="balanceLead" aria-label="Balance study">
-<div><div class="label" data-tr="ARAŞTIRMA &nbsp; / &nbsp; BALANCE–001">RESEARCH &nbsp; / &nbsp; BALANCE–001</div>
-<h1 data-tr="61 hatayı gördük. Hangi düzeltmeleri kaybedebilirdik?">We flagged 61 regressions. What did we risk losing?</h1>
+<div><div class="label" data-tr="ÖNCEKİ ARAŞTIRMA &nbsp; / &nbsp; BALANCE–001">EARLIER RESEARCH &nbsp; / &nbsp; BALANCE–001</div>
+<h2 data-tr="61 hatayı gördük. Hangi düzeltmeleri kaybedebilirdik?">We flagged 61 regressions. What did we risk losing?</h2>
 <p data-tr="Yalnızca bozulma riskine baksaydık 117 düzeltmenin 85’ini engelleyecektik. Düzeltme olasılığını da hesaba katınca simülasyonda 117’sini de koruduk. İki kural da 62 kaybın 61’ini belirledi.">Ranking by harm alone would have blocked 85 of 117 repairs. Accounting for possible repairs kept all 117 in replay. Both rules flagged 61 of 62 losses.</p>
 <div class="s17links"><a href="balance/" data-tr="Kararları incele →">Replay the decisions →</a><a href="https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/balance" data-tr="Veriler ve yöntem ↗">Data and methods ↗</a></div>
 <small data-tr="İki Qwen modeli · 104 yapay soru · Basit bir kural aynı skoru aldı. 832 uyarının 771’inde doğruluk değişmedi.">Two Qwen checkpoints · 104 synthetic questions · A simple rule tied. Correctness stayed unchanged on 771 of 832 warnings.</small></div>

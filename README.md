@@ -18,12 +18,13 @@ Across both code lengths, the model answered **99 of 104** target questions corr
 
 **What did the model contribute?** A dictionary given the same selections answered all 104 targets correctly. The experiment shows that timing can change how the model completes an answer. Whether an edit can support a new inference without that selector remains open.
 
-## Three questions guide the work
+## Four questions guide the work
 
 | Research question | What the experiments taught us |
 | :--- | :--- |
 | Can we undo a weight edit? | In Atlas Margin, seven answers improved and two broke. Removing the edit restored the original token sequences on all 144 prompts. |
 | Can we anticipate damage? | In Balance, a warning rule caught 61 of 62 regressions. Only 61 of its 832 warnings corresponded to real losses. A simpler rule tied those totals. |
+| Does a published method beat a prompt? | In PageSwap, two published page-swap adapters beat matched random swaps but lost to a three-shot prompt on every target panel, and each broke five correct controls. |
 | Does protection transfer across models? | In Reserve, protection kept all four Qwen3.5-4B repairs and lost all twelve SmolLM2-360M repairs. The four Qwen repairs covered just two locations. |
 
 These studies use different tasks and checkpoints. The [research archive](studies/) explains each comparison, including the cases where a simpler method worked just as well.
@@ -36,13 +37,13 @@ Start with the [interactive field guide](https://yusufcakmak.github.io/weight-sp
 
 Run `make setup PYTHON=python3.12` once, then `make verify` from the project root. This uses a dedicated `.venv` with NumPy 1.26.4. For the individual commands below, activate it with `source .venv/bin/activate`.
 
-The [evidence workflow](.github/workflows/evidence.yml) checks the site, the scope tests and all seven recounts on Python 3.11 and 3.12. Six recounts use the standard library. [Read vs. Repair](studies/read-vs-repair/) also requires NumPy 1.22 or later. The workflow uses 1.26.4. Run these commands in an isolated environment from the repository root.
+The [evidence workflow](.github/workflows/evidence.yml) checks the site, the scope tests and all eight recounts on Python 3.11 and 3.12. Seven recounts use the standard library. [Read vs. Repair](studies/read-vs-repair/) also requires NumPy 1.22 or later. The workflow uses 1.26.4. Run these commands in an isolated environment from the repository root.
 
 ```sh
 python -m unittest discover -s tests
 python build.py --check
 python studies/scope-audit/test_recount.py
-for name in balance direction-controls reserve scope-audit span52 tag-transfer; do
+for name in balance direction-controls pageswap reserve scope-audit span52 tag-transfer; do
   python "studies/$name/recount.py" || exit 1
 done
 python -m pip install "numpy==1.26.4"
