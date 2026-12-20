@@ -8,6 +8,7 @@
 
 | Study | Question |
 |---|---|
+| [Calibration](calibration/) | Does our harness reproduce ROME’s published CounterFact results? |
 | [PageSwap](pageswap/) | Does a published page-swap adapter beat a prompt on its own task? |
 | [Span52, Band and Router](span52/) | Can a second intervention complete a code, and can a dictionary match it? |
 | [Triage through Sindhi](span52/#earlier-warning-tests) | How many useful repairs did the warnings block? |
@@ -18,6 +19,19 @@
 | [Scope audit](scope-audit/) | Which controls explain the apparent protection? |
 | [Read vs. repair](read-vs-repair/) | Can we edit a label that we can identify? |
 | [Tag transfer](tag-transfer/) | What transfers when the labels change? |
+
+## Does our harness reproduce a published editing result?
+
+**[Calibration-001 · ROME Table 4 on GPT-2 XL](calibration/)**
+
+Before making editing claims of our own, we required our CPU pipeline to reproduce both GPT-2 XL rows of ROME’s CounterFact table. The tolerances were fixed before each run. The unedited model was within 0.95 points of the paper on all six metrics across 7,419 records. For 400 seeded ROME edits, every 90% interval of (ours − paper) fell inside its margin.
+
+| | ES | PS | NS | S |
+|---|---:|---:|---:|---:|
+| Unedited, ours / paper | 22.12 / 22.2 | 24.65 / 24.7 | 78.21 / 78.1 | 30.44 / 30.5 |
+| ROME, ours / paper | 99.75 / 100.0 | 95.50 / 96.4 | 75.30 / 75.4 | 88.82 / 89.2 |
+
+Every edit was rolled back and checked by hash. Twenty pre-edit checks matched the unedited run exactly. The final verifier stopped on a key-order bug in our own code. A corrected verifier, written and tested before we read the results, checks the edit order recorded during the run. [Read the result](https://yusufcakmak.github.io/weight-space-lab/calibration/) · [Protocol and deviation](calibration/) · [CPU recount](calibration/recount.py)
 
 ## Does a published weight permutation beat a prompt?
 
