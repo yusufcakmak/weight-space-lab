@@ -51,6 +51,25 @@
 .pageswapScore th:first-child,.pageswapScore td:first-child{text-align:left}
 .pageswapScore p{font-size:14px;margin:14px 0 0;opacity:.85}
 @media(max-width:760px){#pageswapLead{grid-template-columns:1fr}}</style>
+<section id="calibLead" aria-label="Calibration study">
+<div><div class="label" data-tr="20 ARALIK 2026 &nbsp; / &nbsp; KALİBRASYON–001">20 DEC 2026 &nbsp; / &nbsp; CALIBRATION–001</div>
+<h2 data-tr="Ölçüm aracımız yayınlanmış bir sonucu tekrarlıyor mu?">Does our harness reproduce a published result?</h2>
+<p data-tr="Kendi düzenleme iddialarımızdan önce, CPU üzerindeki ölçüm hattımızın ROME makalesindeki iki GPT-2 XL satırını tekrarlamasını şart koştuk. Toleranslar koşulardan önce donduruldu. Düzenlenmemiş modelde altı metriğin hepsi makaleden en fazla 0,95 puan saptı. 400 ROME düzenlemesinde her %90 aralık kendi sınırının içinde kaldı ve her düzenleme geri alındı.">Before making editing claims of our own, we required our CPU pipeline to reproduce both GPT-2 XL rows of the ROME paper, with tolerances frozen before the runs. On the unedited model all six metrics landed within 0.95 points of the paper. Across 400 ROME edits every 90% interval stayed inside its margin, and every edit was rolled back.</p>
+<div class="s17links"><a href="calibration/" data-tr="Sonucu incele →">Read the result →</a><a href="https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/calibration" data-tr="Puanlar ve yeniden sayım ↗">Scores and recount ↗</a></div>
+<small data-tr="GPT-2 XL · CounterFact · 7.419 kayıt · 400 düzenleme · Bu bir araç kalibrasyonu, yeni bir düzenleme bulgusu değil">GPT-2 XL · CounterFact · 7,419 records · 400 edits · A check of our instrument, not a new editing finding</small></div>
+<figure class="pageswapScore">
+<figcaption data-tr="ROME, Tablo 4 ile karşılaştırma">Compared with ROME, Table 4</figcaption>
+<table><thead><tr><th></th><th data-tr="Düzenlenmemiş">Unedited</th><th>ROME</th></tr></thead><tbody>
+<tr><td data-tr="Düzenleme başarısı ES">Efficacy ES</td><td>22.12 / 22.2</td><td>99.75 / 100.0</td></tr>
+<tr><td data-tr="Yeniden ifade PS">Paraphrase PS</td><td>24.65 / 24.7</td><td>95.50 / 96.4</td></tr>
+<tr><td data-tr="Komşu korunumu NS">Neighborhood NS</td><td>78.21 / 78.1</td><td>75.30 / 75.4</td></tr>
+<tr><td data-tr="Harmonik skor S">Harmonic S</td><td><b>30.44</b> / 30.5</td><td><b>88.82</b> / 89.2</td></tr>
+</tbody></table>
+<p data-tr="Her hücre: bizim / makale. Yöntem: Meng ve ark. 2022, kod commit 0874014. Tek bir CPU koşusu, yalnızca olasılık metrikleri.">Each cell: ours / paper. Reference: <a href="https://arxiv.org/abs/2202.05262">Meng et al. 2022</a>, code commit <code>0874014</code>. One CPU run, probability metrics only.</p>
+</figure></section>
+<style>#calibLead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(28px,4vw,48px) 0;border-bottom:1px solid #22414a}
+#calibLead .label{font-size:12px}#calibLead h2{margin:14px 0}#calibLead small{display:block;margin-top:16px;opacity:.8}
+@media(max-width:760px){#calibLead{grid-template-columns:1fr}}</style>
 <section id="balanceLead" aria-label="Balance study">
 <div><div class="label" data-tr="ÖNCEKİ ARAŞTIRMA &nbsp; / &nbsp; BALANCE–001">EARLIER RESEARCH &nbsp; / &nbsp; BALANCE–001</div>
 <h2 data-tr="61 hatayı gördük. Hangi düzeltmeleri kaybedebilirdik?">We flagged 61 regressions. What did we risk losing?</h2>

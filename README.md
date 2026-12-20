@@ -2,11 +2,37 @@
 
 **Can we change what a language model knows and predict which other answers will change with it?**
 
+**[Website](https://yusufcakmak.github.io/weight-space-lab/) · [Interactive field guide](https://yusufcakmak.github.io/weight-space-lab/field-guide/) · [Research notes](https://yusufcakmak.github.io/weight-space-lab/research/) · [Replicate a result](https://yusufcakmak.github.io/weight-space-lab/replicate/)**
+
 Weight Space Lab is an independent research project by Yusuf Çakmak. We study *weight-space programming*, the idea that we can specify a change in a model’s behavior and translate it into a small update to its parameters. Our goal is to make those updates selective, measurable and reversible.
 
 We also study temporary changes to the signals inside a running model. They let us test where and when an intervention matters before we try to encode it in the weights.
 
-## When the first token is right
+## Latest findings
+
+### Calibration · Does our harness reproduce a published result? · 20 Dec 2026
+
+Before making editing claims of our own, we required our CPU pipeline to reproduce both GPT-2 XL rows of [ROME](https://arxiv.org/abs/2202.05262)’s CounterFact table. The tolerances were fixed before each run. **It did.**
+
+| Ours / paper | ES | PS | NS | S |
+|---|---:|---:|---:|---:|
+| Unedited, 7,419 records | 22.12 / 22.2 | 24.65 / 24.7 | 78.21 / 78.1 | 30.44 / 30.5 |
+| ROME, 400 edits | 99.75 / 100.0 | 95.50 / 96.4 | 75.30 / 75.4 | 88.82 / 89.2 |
+
+All six unedited metrics were within 0.95 points of the paper, against a tolerance of 1.5. For the edits, every 90% interval of (ours − paper) stayed inside its margin. Every edit was rolled back and checked by hash. This calibrates our instrument. It is not a new editing result. [Read the result](https://yusufcakmak.github.io/weight-space-lab/calibration/) · [Protocol and deviation](studies/calibration/) · [CPU recount](studies/calibration/recount.py)
+
+### PageSwap · Does a published weight permutation beat a prompt? · 19 Dec 2026
+
+We tested two published page-swap adapters for Qwen3-8B against five criteria frozen before inference. **Both beat five matched random adapters, then lost to a three-shot prompt on every target panel.** Each broke five previously correct control answers.
+
+| Held-out items | Random adapters | Adapter | Three-shot prompt | Rule program |
+|---|---:|---:|---:|---:|
+| SQL /48 | 0 | 30 | 38 | 48 |
+| Math /62 | 0 | 36 | 51 | 62 |
+
+The method under test is [PTE-TUNING](https://github.com/alesha-pro/weird-silicon/tree/063d4e43b0018a066648b13bc0c42a55a02f220c/02-pte-tuning) by alesha-pro. [Read the result](https://yusufcakmak.github.io/weight-space-lab/pageswap/) · [Methods and limits](studies/pageswap/) · [CPU recount](studies/pageswap/recount.py)
+
+## Earlier · When the first token is right
 
 A document has an introduction in Galician and a conclusion in Sindhi. We ask Qwen3-8B for the three-letter language code of the introduction. It starts with `gl`, then drifts into an explanation. The correct answer is `glg`.
 
@@ -32,7 +58,7 @@ These studies use different tasks and checkpoints. The [research archive](studie
 
 ## Inspect the evidence
 
-Start with the [interactive field guide](https://yusufcakmak.github.io/weight-space-lab/field-guide/) for a worked example of a rank-one edit. In the [interactive lab](https://yusufcakmak.github.io/weight-space-lab/), you can compare individual responses before and after an intervention.
+New here? Start with the **[interactive field guide](https://yusufcakmak.github.io/weight-space-lab/field-guide/)**, which works through a rank-one edit step by step. In the **[interactive lab](https://yusufcakmak.github.io/weight-space-lab/)**, you can compare individual responses before and after an intervention. Every study has a page in the [research notes](https://yusufcakmak.github.io/weight-space-lab/research/).
 
 ### Verify the public archive
 
