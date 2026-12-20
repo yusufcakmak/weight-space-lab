@@ -1,6 +1,6 @@
 """Recount Calibration-001 from the exported scores, with the standard library only.
 
-Checks the evidence digests, rebuilds the exact bytes of the verified run files,
+Checks the evidence digests, rebuilds the exact bytes of the verified score files,
 rederives the record sets and the arm B sample, checks every rollback and every
 pre-edit check, recomputes every metric and both acceptance rules, and asserts
 the numbers published in README.md and on the site.
@@ -71,6 +71,26 @@ def check_digests():
     for line in lines:
         digest, name = line.split("  ")
         require(sha((EVIDENCE / name).read_bytes()) == digest, f"{name} digest")
+
+
+def same(expected, actual, path):
+    """Exact structure, counts and flags. Floats may differ only by roundoff. The runs used
+    Python 3.12, whose sum() of floats is compensated. Python 3.11 and earlier, or another libm
+    for math.exp, can move the last bits of a mean."""
+    require(type(actual) is type(expected), f"{path}: type")
+    if isinstance(expected, dict):
+        require(expected.keys() == actual.keys(), f"{path}: keys")
+        for k in expected:
+            same(expected[k], actual[k], f"{path}.{k}")
+    elif isinstance(expected, list):
+        require(len(expected) == len(actual), f"{path}: length")
+        for i, (e, a) in enumerate(zip(expected, actual)):
+            same(e, a, f"{path}[{i}]")
+    elif isinstance(expected, float):
+        require(math.isfinite(actual) and math.isclose(expected, actual, rel_tol=1e-12, abs_tol=1e-12),
+                f"{path}: {actual!r} differs from the run's {expected!r} by more than roundoff")
+    else:
+        require(expected == actual, f"{path}: {actual!r} differs from the run's {expected!r}")
 
 
 def record_scores(rows):
@@ -193,8 +213,10 @@ def main():
     sb = summarize({k: record_scores(v) for k, v in arm_b.items()}, z90, z95)
     result_a = dict(summary=sa, acceptance=accept_a(sa, ref["unedited"], rules["tolerance_a"]))
     result_b = dict(summary=sb, acceptance=accept_b(sb, ref["rome"], rules["margin_b"]))
-    require(sha(encode(result_a)) == A["manifest"]["summary-a"], "Arm A summary differs from the run")
-    require(sha(encode(result_b)) == B["manifest"]["summary-b"], "Arm B summary differs from the run")
+    for name, result, manifest in (("summary-a", result_a, A["manifest"]), ("summary-b", result_b, B["manifest"])):
+        written = load(f"{name}.json")
+        require(sha(encode(written)) == manifest[name], f"{name}.json differs from the verified run")
+        same(written, json.loads(encode(result)), name)
     require(result_a["acceptance"]["ok"] and result_b["acceptance"]["ok"], "Acceptance")
     before = summarize({str(k): record_scores(arm_a[str(k)]) for k in sample}, z90, z95)
 

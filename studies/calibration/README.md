@@ -53,13 +53,14 @@ The script uses only the standard library and needs no model. In this order, it:
 2. rebuilds the exact bytes of the verified run files and checks them against the run manifests;
 3. rederives the eligible records and the seeded arm B sample;
 4. checks every rollback and every pre-edit check;
-5. recomputes all metrics and both acceptance rules, and asserts every number on this page.
+5. recomputes all metrics and both acceptance rules, compares them with the run's own summaries up to floating-point roundoff, and asserts every number on this page.
 
 Add `--counterfact path/to/counterfact.json` to also rebuild the scored prompts from [CounterFact](https://rome.baulab.info/data/dsets/counterfact.json) and check them against the digests both plans froze.
 
 - [`arm-a.json`](evidence/arm-a.json) maps each record to 13 pairs of (new, true) mean NLL on the unedited model, in prompt order. The values are float32 and are written as the shortest decimals that round-trip.
 - [`arm-b.json`](evidence/arm-b.json) holds the same pairs after each record's ROME edit.
 - [`audit.json`](evidence/audit.json) holds the hash of the target tensor before, during and after each edit, the edit norm, the time taken, and the 20 pre-edit checks.
+- [`summary-a.json`](evidence/summary-a.json) and [`summary-b.json`](evidence/summary-b.json) are the summaries the two runs wrote, with the acceptance decisions.
 - [`run.json`](evidence/run.json) records:
   - the reference rows, pins and record sets;
   - the sample, edit order and acceptance rules;
