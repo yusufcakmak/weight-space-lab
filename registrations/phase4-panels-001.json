@@ -1,0 +1,110 @@
+{
+  "alias_review": {
+    "candidates": {
+      "close": 2257,
+      "inside": 292
+    },
+    "pairs": 100,
+    "same": 0,
+    "sha256": "0ea498a27dc479127fa2ab4a96a5e2b48d57a3c02baedf8d310b6ea65d22d202"
+  },
+  "audit": {
+    "clusters": 24478,
+    "cross_source_clusters": 476,
+    "manifest_sha256": "25eadae4938ffed5850359026bf538caebd68dbb167b9261da13dba739856104",
+    "retired": 7502,
+    "run": "panels-audit-005"
+  },
+  "blind_reserve_in_pool": 134,
+  "caps": {
+    "counterfact": 8032,
+    "mquake": 588,
+    "ripple-popular": 438,
+    "ripple-random": 990,
+    "ripple-recent": 1015
+  },
+  "clusters": {
+    "calibration": 3785,
+    "development": 3786,
+    "pool": 10399
+  },
+  "code": {
+    "__init__.py": "2c76e955cf0d8bbee3c928b5c450ddfc432561e12f2e9c8d7dee83b84655c99b",
+    "__main__.py": "8ae49ebe1384b517b31173de332acbdff82ac5bc589c27a0e67191584cca8150",
+    "seal.py": "efbf658400b504f5b5ac73ea3360bb8255871eaa1e4ebd76a63da28dd32bca38"
+  },
+  "commits": {
+    "mquake": "fb43dadc2d8cd19d08ce81c63d957b59deb3f3cd",
+    "rippleedits": "54f3b88af4895a3aacb580ec63ce7ae857185040"
+  },
+  "counts": {
+    "calibration": {
+      "counterfact": 3290,
+      "mquake": 1943,
+      "ripple-popular": 239,
+      "ripple-random": 484,
+      "ripple-recent": 541
+    },
+    "development": {
+      "counterfact": 3095,
+      "mquake": 469,
+      "ripple-popular": 208,
+      "ripple-random": 448,
+      "ripple-recent": 392
+    },
+    "pool": {
+      "counterfact": 8032,
+      "mquake": 588,
+      "ripple-popular": 438,
+      "ripple-random": 990,
+      "ripple-recent": 1015
+    }
+  },
+  "eligible": {
+    "counterfact": 13387,
+    "mquake": 980,
+    "ripple-popular": 731,
+    "ripple-random": 1650,
+    "ripple-recent": 1692
+  },
+  "files": {
+    "sealed/test-pool-key.json": "4b7721634b666c510765e7bdfc519ca481426debf17be834d71c0a46909adac6",
+    "sealed/test-pool-prompts.json": "29289bdfb2ac5874074d751b61ed08ff8c98b50e25ba178dc8a4c5cf8e590d4c",
+    "splits/calibration-key.json": "6ea2593ad1155c19d66ce2c9abecc9f5154607096a1fa8d3f0a406c1711e7d9e",
+    "splits/calibration-prompts.json": "152422adb3892a8fe12e949ba87431f0285f4d356e804a2ec5d7f50d1c5b278c",
+    "splits/development-key.json": "052f792c6bfd4592a2f1a0ded764baab29e78a15887bcd0b12d76a2eb790c341",
+    "splits/development-prompts.json": "1ee300d4668ec9d799acf3646593b1cbc600ca1593d7a875ff6d0a0b0cffdc33"
+  },
+  "mode": "Phase 4 · split and seal registration",
+  "rules": {
+    "final_test": "for each source, the shortest prefix of the pool order, in whole clusters, that reaches the size fixed by the power analysis; later pool clusters are never used",
+    "leakage": "clusters share no subject entity; retired records join no split",
+    "order": "sha256(seed|first case ID of the cluster)",
+    "pool": "test-eligible clusters, blind-reserve clusters first, then hash order, while every source stays within its cap",
+    "pool_share": 0.6,
+    "rest": "other test-eligible and all development-only clusters, alternating development and calibration in hash order",
+    "seed": "wsf-phase4-panels-2026-12-20"
+  },
+  "sources": {
+    "counterfact": {
+      "git_blob": null,
+      "sha256": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f"
+    },
+    "mquake": {
+      "git_blob": "6cf0904341e9910ce702641c5a24547ce23ff1e2",
+      "sha256": "f82091cbb668cef8f2537f79f1768af1840184450b347ff8c344336090ddc71e"
+    },
+    "popular": {
+      "git_blob": "67a707cc7fb57d83456fe62f767c968d51e4f2e0",
+      "sha256": "fe668f11871d3e1df8039be89124d5d39a443db0e9d1ded623d190f9e6a3296e"
+    },
+    "random": {
+      "git_blob": "9da7717ed33c09da181c2dd93fe765c31f97aac2",
+      "sha256": "f99e625e6b00225498d4843f4e3a688b391cdd98e6f9ee85608f72a1e28c2d40"
+    },
+    "recent": {
+      "git_blob": "cbfd85c428ba5d1c5d227ec91717a0b855033759",
+      "sha256": "bc71807ea72280e2587bd1974fc79ae7e23aa24b1d5887bcdced40d448910547"
+    }
+  }
+}
