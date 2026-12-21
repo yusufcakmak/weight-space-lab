@@ -1,0 +1,102 @@
+{
+  "code": {
+    "__init__.py": "2c76e955cf0d8bbee3c928b5c450ddfc432561e12f2e9c8d7dee83b84655c99b",
+    "__main__.py": "d2e052c19d82e33dfb2ba07df1cad8f952d086fd5ef40b2f7f48f0853e376abe",
+    "anchor.py": "3a3f731fae1445d4ce24e192483b64f3a7727ae3a15bd020421022bffca28790",
+    "anchorcpu.py": "1fc721e936ad09e3b326394ab2de64c16286d2117827c6908be094ec4a6a200a",
+    "anchorrun.py": "cb23804d651dc5990e91cde3de4e34fd23356acf87166aaab3f5ef90897e7c1d",
+    "cpu.py": "ec2df83f821c41a25b8c826c38bcdd2902c342eb4c8f4a339920e010a1b26c4a",
+    "devrun.py": "2c9761e07c6dec733794cb07cbf356c94332c83c560040597b3df4b4b855757d",
+    "protocol.py": "d5ecf04584bd2fb4663d384e1c5a9cc6d91c14ffe84f8dbadedde6603bf6d551",
+    "seal.py": "efbf658400b504f5b5ac73ea3360bb8255871eaa1e4ebd76a63da28dd32bca38"
+  },
+  "data": {
+    "built": 1142,
+    "cases": {
+      "ripple-popular": 239,
+      "ripple-random": 484,
+      "ripple-recent": 541
+    },
+    "files": {
+      "calibration-key.json": "6ea2593ad1155c19d66ce2c9abecc9f5154607096a1fa8d3f0a406c1711e7d9e",
+      "calibration-prompts.json": "152422adb3892a8fe12e949ba87431f0285f4d356e804a2ec5d7f50d1c5b278c"
+    },
+    "split": "calibration",
+    "unbuilt": {
+      "no subject": 122
+    }
+  },
+  "date": "2026-12-21",
+  "decision": {
+    "avg_tolerance": 10.0,
+    "each_tolerance": 15.0,
+    "min_cases": 20,
+    "min_scored": 3,
+    "share": [
+      2,
+      3
+    ],
+    "table": "paper"
+  },
+  "editor": "ROME through the calibrated port, arm B hyperparameters and context templates",
+  "extra_tokens": 30,
+  "first_attempt": {
+    "data": "development",
+    "result": "failed",
+    "run": "panels-dev-002",
+    "splits": {
+      "popular": "failed: average gap -14.8",
+      "random": "failed: no Compositionality II case",
+      "recent": "held"
+    }
+  },
+  "framework_commit": "ff28808ba04dddec73c6f55fa82b68be66d11a42",
+  "mode": "Phase 4 · RippleEdits anchor, attempt 2 · calibration · GPT-2 XL · CPU FP32 · authors' code rules",
+  "model": "GPT-2 XL, CPU FP32, greedy",
+  "paper": {
+    "ripple-popular": {
+      "Avg": 48.7,
+      "Compositionality_I": 46.4,
+      "Compositionality_II": 21.8,
+      "Forgetfulness": 100.0,
+      "Logical_Generalization": 5.7,
+      "Relation_Specificity": 18.5,
+      "Subject_Aliasing": 100.0
+    },
+    "ripple-random": {
+      "Avg": 45.5,
+      "Compositionality_I": 31.6,
+      "Compositionality_II": 44.4,
+      "Forgetfulness": 9.9,
+      "Logical_Generalization": 53.6,
+      "Relation_Specificity": 38.9,
+      "Subject_Aliasing": 94.9
+    },
+    "ripple-recent": {
+      "Avg": 57.5,
+      "Compositionality_I": 35.6,
+      "Compositionality_II": 46.8,
+      "Forgetfulness": 100.0,
+      "Logical_Generalization": 20.2,
+      "Relation_Specificity": 55.4,
+      "Subject_Aliasing": 86.8
+    }
+  },
+  "plan_sha256": "68a8c579d01af80bb50bca3b73019abf0fbfc640ccc2365b8a714bd9890a3dbf",
+  "purpose": "Second attempt to reproduce the RippleEdits GPT-2 XL ROME rows (Cohen et al., TACL 2024, Tables 3-5). The first attempt, on development data under the paper's rules, failed its frozen rule and stays reported as failed.",
+  "registration": "phase4-anchor-002",
+  "rippleedits_commit": "54f3b88af4895a3aacb580ec63ce7ae857185040",
+  "rome_contexts_sha256": "5526020aa5c908c2fc1311508d748e1fe79e3cfb1a6c71ec997e15d465277085",
+  "rules": {
+    "anchor": "holds if every split is assessable and passes",
+    "case": "per criterion, the mean over the case's executed tests",
+    "edited": "a case is edited if its request is built and it executes at least one test",
+    "length": "new tokens = prompt characters + 30 - prompt tokens, at least 1; greedy; stop at EOS",
+    "match": "every target group, any string in the group, case-sensitive substring of the prompt plus the continuation, for condition queries, test queries and the edit check",
+    "mean": "over cases whose edit succeeded and that executed the criterion",
+    "scored": "a criterion is scored on a split if it has at least 20 such cases",
+    "screen": "a test runs only if the unedited model passes every condition query",
+    "split": "assessable with at least 3 scored criteria; passes if the mean over scored criteria is within 10.0 points of the paper's mean over the same criteria and at least 2/3 of them, rounded up, are within 15.0 points",
+    "test": "a test passes if any test query passes (OR)"
+  }
+}

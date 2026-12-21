@@ -40,3 +40,19 @@ The MQuAKE and RippleEdits files are also pinned by git blob hash.
 **Final test set.** For each source, the final test set is the shortest prefix of that order, in whole clusters, that reaches the size the power analysis fixes on development data. Later pool clusters are never used.
 
 **What this lets anyone check.** When the final study is published, the released test files must hash to the `files` digests here. If they do, the test cases were fixed on 20 December 2026, before any method was designed. A local seal cannot prove that no one looked at the files. The commit date of this registration is the public part of the evidence.
+
+## Phase 4 RippleEdits anchor, second attempt · 21 December 2026
+
+[`phase4-anchor-002.json`](phase4-anchor-002.json) fixes a second attempt to reproduce the RippleEdits GPT-2 XL ROME rows (Cohen et al., TACL 2024, Tables 3–5). It is committed before the run.
+
+**The first attempt failed and stays failed.** It used 200 development cases per split and the paper's rules. Recent held; random had no Compositionality II case; popular missed the average by 14.8 points, with Preservation resting on 5 cases.
+
+**What this attempt changes.**
+
+- **Data.** Every RippleEdits case of the calibration split, which the first attempt never touched: 541 recent, 484 random, 239 popular.
+- **Rules.** Those of the authors' evaluation code at commit `54f3b88`: generation to the prompt's character count plus 30 tokens, and matching on the prompt plus the continuation, for condition queries too.
+- **Cell size.** A criterion counts only with at least 20 succeeded-edit cases. A split needs at least three such criteria. Otherwise it is not assessable, and the anchor does not hold.
+
+**What it keeps.** The paper's values and the tolerances: our mean over the scored criteria within 10 points of the paper's mean over the same criteria, and at least two thirds of them within 15 points. With six criteria this is the first attempt's 4 of 6. The anchor holds only if all three splits pass.
+
+**What anyone can check.** The published result must come from a plan whose SHA-256 is `plan_sha256` here, run by the framework commit named here.
