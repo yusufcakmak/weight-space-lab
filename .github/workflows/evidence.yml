@@ -23,11 +23,12 @@ jobs:
         run: |
           python -m unittest discover -s tests -p 'test_*.py'
           python build.py --check
-      - name: Recount the eight standard-library studies and test scope auditing
+      - name: Recount the standard-library studies and test scope auditing
         run: |
           python studies/scope-audit/test_recount.py
-          for study in balance calibration direction-controls pageswap reserve scope-audit span52 tag-transfer; do
-            python "studies/$study/recount.py"
+          for path in studies/*/recount.py; do
+            if [ "$path" = studies/read-vs-repair/recount.py ]; then continue; fi
+            python "$path"
           done
       - name: Recount the NumPy study
         run: |

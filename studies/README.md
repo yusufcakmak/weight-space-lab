@@ -6,8 +6,11 @@
 
 ## Recent studies
 
+[View benchmark registrations](../registrations/) for the planned evaluation pool and calibration rules. The studies below report completed measurements.
+
 | Study | Question |
 |---|---|
+| [Protected write](protected-write/) | Does a fixed layer update keep its effect on other phrasings of the same twelve facts? |
 | [Calibration](calibration/) | Does our harness reproduce ROME’s published CounterFact results? |
 | [PageSwap](pageswap/) | Does a published page-swap adapter beat a prompt on its own task? |
 | [Span52, Band and Router](span52/) | Can a second intervention complete a code, and can a dictionary match it? |

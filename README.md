@@ -1,25 +1,45 @@
 # Weight Space Lab
 
-**Can we change what a language model knows and predict which other answers will change with it?**
+**Can we change one answer in a language model and predict which other answers will change with it?**
 
-**[Website](https://yusufcakmak.github.io/weight-space-lab/) · [Interactive field guide](https://yusufcakmak.github.io/weight-space-lab/field-guide/) · [Research notes](https://yusufcakmak.github.io/weight-space-lab/research/) · [Replicate a result](https://yusufcakmak.github.io/weight-space-lab/replicate/)**
+Weight Space Lab is an independent research project by [Yusuf Çakmak](https://yusufcakmak.github.io/weight-space-lab/author/). We study *weight-space programming*, translating a desired change in behavior into a small, reversible change to a model’s parameters. We also test temporary interventions during generation to learn which signals matter.
 
-Weight Space Lab is an independent research project by Yusuf Çakmak. We study *weight-space programming*, the idea that we can specify a change in a model’s behavior and translate it into a small update to its parameters. Our goal is to make those updates selective, measurable and reversible.
+[Explore individual answers](https://yusufcakmak.github.io/weight-space-lab/) · [Learn the concepts](https://yusufcakmak.github.io/weight-space-lab/field-guide/) · [Browse studies](studies/) · [Replicate a result](https://yusufcakmak.github.io/weight-space-lab/replicate/)
 
-We also study temporary changes to the signals inside a running model. They let us test where and when an intervention matters before we try to encode it in the weights.
+## Where the research stands
 
-## Latest findings
+| Question | What the evidence supports |
+|---|---|
+| Can we reproduce a published edit? | [CounterFact calibration](studies/calibration/) matched the GPT-2 XL reference within predefined margins. The first [RippleEdits check](registrations/) failed. A second protocol is registered separately. |
+| Can a single matrix preserve twelve changes? | [Protected write](studies/protected-write/) missed the limits on both models. Even a uniform reduction in edit strength produced less distortion on the reserved inputs. |
+| Can we anticipate damage? | [Balance](studies/balance/) flagged 61 of 62 regressions. Just 61 of 832 warnings corresponded to real losses. A simpler rule tied those totals. |
+| Can we protect gains across model families? | [Reserve](studies/reserve/) kept all four Qwen repairs and lost all twelve SmolLM2 repairs. The four Qwen repairs covered two locations. |
+
+The public archive contains selected evidence, scoring code and [registrations](registrations/). The development framework and checkpoints are private. The next benchmark pool is sealed. No result on that pool is reported here.
+
+## When an edit fails on a new phrasing
+
+In [Protected write](studies/protected-write/), we asked one matrix to reproduce an earlier edit on 72 inputs and leave 120 other inputs alone. The fit looked close. On 72 other phrasings of the same facts, the change diverged sharply from the reference.
+
+| Model | Distortion on fitted inputs | Distortion on reserved inputs | Limit on reserved inputs |
+|---|---:|---:|---:|
+| Qwen3.5-4B | 1.65% | 152.62% | 10% |
+| SmolLM2-360M | 2.99% | 334.41% | 10% |
+
+**We rejected this update before generating answers.** Distortion measures the size of the difference between two layer changes relative to the reference change. It can exceed 100%. The earlier reference used all 144 target inputs. This is a development check on reused identities. [Inspect the measurements](studies/protected-write/evidence.json) · [Recalculate the decision](studies/protected-write/recount.py)
+
+## Comparison studies
 
 ### Calibration · Does our harness reproduce a published result? · 20 Dec 2026
 
-Before making editing claims of our own, we required our CPU pipeline to reproduce both GPT-2 XL rows of [ROME](https://arxiv.org/abs/2202.05262)’s CounterFact table. The tolerances were fixed before each run. **It did.**
+Before making editing claims of our own, we required our CPU pipeline to reproduce both GPT-2 XL rows of [ROME](https://arxiv.org/abs/2202.05262)’s CounterFact table. Both rows met the tolerances we fixed before each run.
 
 | Ours / paper | ES | PS | NS | S |
 |---|---:|---:|---:|---:|
 | Unedited, 7,419 records | 22.12 / 22.2 | 24.65 / 24.7 | 78.21 / 78.1 | 30.44 / 30.5 |
 | ROME, 400 edits | 99.75 / 100.0 | 95.50 / 96.4 | 75.30 / 75.4 | 88.82 / 89.2 |
 
-All six unedited metrics were within 0.95 points of the paper, against a tolerance of 1.5. For the edits, every 90% interval of (ours − paper) stayed inside its margin. Every edit was rolled back and checked by hash. This calibrates our instrument. It is not a new editing result. [Read the result](https://yusufcakmak.github.io/weight-space-lab/calibration/) · [Protocol and deviation](studies/calibration/) · [CPU recount](studies/calibration/recount.py)
+ES, PS and NS measure success on the edit, its paraphrases and neighboring facts. S is their harmonic mean. All six unedited metrics were within 0.95 points of the paper, against a tolerance of 1.5. For the edits, every 90% interval of (ours − paper) stayed inside its margin. Every edit was rolled back and checked by hash. This validates the measurement procedure for this comparison. [Read the result](https://yusufcakmak.github.io/weight-space-lab/calibration/) · [Protocol and deviation](studies/calibration/) · [CPU recount](studies/calibration/recount.py)
 
 ### PageSwap · Does a published weight permutation beat a prompt? · 19 Dec 2026
 
@@ -32,7 +52,7 @@ We tested two published page-swap adapters for Qwen3-8B against five criteria fr
 
 The method under test is [PTE-TUNING](https://github.com/alesha-pro/weird-silicon/tree/063d4e43b0018a066648b13bc0c42a55a02f220c/02-pte-tuning) by alesha-pro. [Read the result](https://yusufcakmak.github.io/weight-space-lab/pageswap/) · [Methods and limits](studies/pageswap/) · [CPU recount](studies/pageswap/recount.py)
 
-## Earlier · When the first token is right
+## When the first token is right
 
 A document has an introduction in Galician and a conclusion in Sindhi. We ask Qwen3-8B for the three-letter language code of the introduction. It starts with `gl`, then drifts into an explanation. The correct answer is `glg`.
 
@@ -44,48 +64,18 @@ Across both code lengths, the model answered **99 of 104** target questions corr
 
 **What did the model contribute?** A dictionary given the same selections answered all 104 targets correctly. The experiment shows that timing can change how the model completes an answer. Whether an edit can support a new inference without that selector remains open.
 
-## Five questions guide the work
+## Verify the archive
 
-| Research question | What the experiments taught us |
-| :--- | :--- |
-| Does our harness reproduce a published result? | In Calibration, our pipeline matched both GPT-2 XL rows of ROME’s CounterFact table within tolerances fixed before the runs, across 7,419 records and 400 edits that were each rolled back. |
-| Can we undo a weight edit? | In Atlas Margin, seven answers improved and two broke. Removing the edit restored the original token sequences on all 144 prompts. |
-| Can we anticipate damage? | In Balance, a warning rule caught 61 of 62 regressions. Only 61 of its 832 warnings corresponded to real losses. A simpler rule tied those totals. |
-| Does a published method beat a prompt? | In PageSwap, two published page-swap adapters beat matched random swaps but lost to a three-shot prompt on every target panel, and each broke five correct controls. |
-| Does protection transfer across models? | In Reserve, protection kept all four Qwen3.5-4B repairs and lost all twelve SmolLM2-360M repairs. The four Qwen repairs covered just two locations. |
-
-These studies use different tasks and checkpoints. The [research archive](studies/) explains each comparison, including the cases where a simpler method worked just as well.
-
-## Inspect the evidence
-
-New here? Start with the **[interactive field guide](https://yusufcakmak.github.io/weight-space-lab/field-guide/)**, which works through a rank-one edit step by step. In the **[interactive lab](https://yusufcakmak.github.io/weight-space-lab/)**, you can compare individual responses before and after an intervention. Every study has a page in the [research notes](https://yusufcakmak.github.io/weight-space-lab/research/).
-
-### Verify the public archive
-
-Run `make setup PYTHON=python3.12` once, then `make verify` from the project root. This uses a dedicated `.venv` with NumPy 1.26.4. For the individual commands below, activate it with `source .venv/bin/activate`.
-
-The [evidence workflow](.github/workflows/evidence.yml) checks the site, the scope tests and all nine recounts on Python 3.11 and 3.12. Eight recounts use the standard library. [Read vs. Repair](studies/read-vs-repair/) also requires NumPy 1.22 or later. The workflow uses 1.26.4. Run these commands in an isolated environment from the repository root.
+For one study, run `python3 studies/protected-write/recount.py` from the repository root. It needs only the standard library. To check the full archive with Python 3.12, run
 
 ```sh
-python -m unittest discover -s tests
-python build.py --check
-python studies/scope-audit/test_recount.py
-for name in balance calibration direction-controls pageswap reserve scope-audit span52 tag-transfer; do
-  python "studies/$name/recount.py" || exit 1
-done
-python -m pip install "numpy==1.26.4"
-python studies/read-vs-repair/recount.py
+make setup PYTHON=python3.12
+make verify
 ```
 
-The site check tolerates floating-point differences up to a relative or absolute tolerance of 1e-12 in data.js. Types, labels, counts, order within arrays and source hashes remain strict. All checks use saved evidence.
+The [evidence workflow](.github/workflows/evidence.yml) checks the site, registered file digests, scope audit and all ten recounts on Python 3.11 and 3.12. Nine recounts use the standard library. [Read vs. Repair](studies/read-vs-repair/) also uses NumPy, pinned here to 1.26.4.
 
-To check the [Span52 results](studies/span52/) and nine earlier evaluations, run this command from the repository root with Python 3.10 or later.
-
-```sh
-python3 studies/span52/recount.py
-```
-
-The script checks the exported files and scores the saved answers without downloading a model. Repeating the original inference runs requires the private framework and local checkpoints.
+Recounts operate on saved evidence. Some studies supply individual answers. Others publish summary statistics. Each study explains which checks are possible. The site check accepts only numerical roundoff up to a relative or absolute tolerance of 1e-12 in `data.js`. Labels, counts, types, array order and source digests stay strict.
 
 <details>
 <summary>Reading, citation and replication</summary>
