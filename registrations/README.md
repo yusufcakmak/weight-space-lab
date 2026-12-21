@@ -50,6 +50,7 @@ The MQuAKE and RippleEdits files are also pinned by git blob hash.
 **What this attempt changes.**
 
 - **Data.** Every RippleEdits case of the calibration split, which the first attempt never touched: 541 recent, 484 random, 239 popular.
+  *Correction, 21 December 2026:* "never touched" is too broad. Both attempts build relation phrase templates from the prompt text of development and calibration cases together. The first attempt ran no inference on any calibration case. The registered JSON is unchanged.
 - **Rules.** Those of the authors' evaluation code at commit `54f3b88`: generation to the prompt's character count plus 30 tokens, and matching on the prompt plus the continuation, for condition queries too.
 - **Cell size.** A criterion counts only with at least 20 succeeded-edit cases. A split needs at least three such criteria. Otherwise it is not assessable, and the anchor does not hold.
 
