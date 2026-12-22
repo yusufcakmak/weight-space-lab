@@ -56,3 +56,27 @@ The MQuAKE and RippleEdits files are also pinned by git blob hash.
 **What it keeps.** The paper's values and the tolerances: our mean over the scored criteria within 10 points of the paper's mean over the same criteria, and at least two thirds of them within 15 points. With six criteria this is the first attempt's 4 of 6. The anchor holds only if all three splits pass.
 
 **What anyone can check.** The published result must come from a plan whose SHA-256 is `plan_sha256` here, run by the framework commit named here.
+
+## Null controls on the RippleEdits anchor · 22 December 2026
+
+[`null-controls-001.json`](null-controls-001.json) fixes how two controls are compared with ROME on the anchor run above. It is committed before the anchor's remaining 735 edits are made.
+
+**Question.** How much of ROME's RippleEdits score can a rule earn that never reads the question? The **empty** control answers nothing. The **echo** control repeats the edited object for every query.
+
+**Rule.** The primary split is `recent`. All arms use the cases whose ROME edit succeeded, the same executed tests and the authors' matching rule. Averages are taken over all six criteria and over those with at least 20 cases. Intervals come from a bootstrap over edited subjects at 1 − 0.05/3.
+
+| Claim | Holds if |
+|---|---|
+| P1: echo earns more than half of ROME's average | The lower bound of echo − 0.5 × ROME is above 0 in both averages |
+| P2: echo matches ROME's average | The upper bound of ROME − echo is below 5 points in both averages |
+| P3: ROME beats echo on the open criteria (Logical Generalization, Compositionality I, Relation Specificity) | The lower bound of ROME − echo is above 0 |
+
+P2 fails if ROME's lower bound is above 0 in either average. If P1 fails, we drop the claim that these averages mostly reward repetition.
+
+**What we already knew.**
+
+- Empty and echo were scored on the calibration cases before this rule was written. Echo averaged 58.9 on `recent`.
+- On development data the frozen code gives P1 holds, P2 fails and P3 ROME separates. We expect the same here.
+- Four calibration cases, one of them `recent`, had already been edited in checks of the runner, and part of their score table was displayed before the rule was frozen. The first three cases of each split are therefore left out of this comparison. They stay in the anchor, whose rule was registered earlier.
+
+**The anchor's execution.** The first execution stopped when its parent application closed, after it had started 56 edits. No edited answer was stored or read. The plan and its SHA-256 are unchanged. The run continues in resumable sessions and reuses the 9,854 stored continuations of the unedited model, after a repeat check in a new process.

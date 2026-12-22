@@ -1,0 +1,97 @@
+{
+  "anchor_execution": {
+    "added_checks": [
+      "the frozen A-A prompts are generated again in a new process and must equal the stored continuations",
+      "the first execution's optimization log must equal the new one for every case it finished"
+    ],
+    "checkpoint_sha256": "1b4253318e677cba0ce1e90800551453472aacbe0f6333ac5464b6cd85707a3f",
+    "first_execution": "started 2026-12-21, stopped when its parent application closed after it had started 56 edits; no edited answer was stored or read",
+    "plan_changed": false,
+    "plan_sha256": "68a8c579d01af80bb50bca3b73019abf0fbfc640ccc2365b8a714bd9890a3dbf",
+    "registration": "phase4-anchor-002",
+    "remaining_edits": 735,
+    "reused": "all 9,854 native continuations of the first execution",
+    "runner": "resumable sessions, one stored file per edit",
+    "runner_code": {
+      "__init__.py": "79ebd23f4c04e84b9bec133902fd972e65f743f26f72349a2d2f65a75eaf7220",
+      "__main__.py": "37710bd9f8625cd3f54b6bd4bdbd316b81bb80eb1480625bfac447614bbc06de",
+      "engine.py": "dcc01fc3237de294ab114b8bc6ba37c599e9236f317c4aac14014c7862fbcf3b"
+    }
+  },
+  "consequences": {
+    "P1_fails": "the claim that these averages mostly reward repetition is dropped",
+    "P2_fails": "we do not write that a rule that never reads the question matches ROME",
+    "P3_holds": "we report that ROME does something the echo control cannot",
+    "anchor_fails": "the comparison is still reported, as one about our ROME runs and not about the published table"
+  },
+  "date": "2026-12-22",
+  "expected": {
+    "P1": "holds",
+    "P2": "fails",
+    "P3": "ROME separates"
+  },
+  "framework_commit": "7e941d1df2b1a6311c305c9ee333a4b730947e05",
+  "known_before": {
+    "calibration": "empty and echo scores over all screened calibration cases, including the echo average of 58.9 on recent",
+    "development": {
+      "P1": "holds",
+      "P2": "fails",
+      "P3": "ROME separates",
+      "note": "frozen code on panels-dev-002, whose outcomes were already known"
+    },
+    "exposed_edits": {
+      "edits": 4,
+      "note": "calibration cases edited in the anchor preflight and again in a check of the session runner; part of their score table was displayed before this rule was frozen; the first three cases of each split are left out here and stay in the anchor",
+      "recent": 1
+    }
+  },
+  "plan": {
+    "anchor_plan": "68a8c579d01af80bb50bca3b73019abf0fbfc640ccc2365b8a714bd9890a3dbf",
+    "arms": [
+      "empty",
+      "echo",
+      "rome"
+    ],
+    "code": "652add17b42676412994bd67762e7e2fe456237a68b0405b3208eeffff3c8b48",
+    "criteria": [
+      "Logical_Generalization",
+      "Compositionality_I",
+      "Compositionality_II",
+      "Subject_Aliasing",
+      "Forgetfulness",
+      "Relation_Specificity"
+    ],
+    "draws": 10000,
+    "margin": 5.0,
+    "min_cases": 20,
+    "open_criteria": [
+      "Logical_Generalization",
+      "Compositionality_I",
+      "Relation_Specificity"
+    ],
+    "rules": [
+      "source",
+      "word"
+    ],
+    "seed": 20261222,
+    "seen": 3,
+    "share": 0.5,
+    "split": "ripple-recent",
+    "study": "null-controls-001",
+    "tests": 3,
+    "text": {
+      "P1": "floor: holds if the lower bound of echo - 0.5 x ROME is above 0 in both versions of the average",
+      "P2": "match: the claim that echo matches ROME's average. Fails if the lower bound of ROME - echo is above 0 in either version; otherwise holds if the upper bound is below 5 points in both; otherwise inconclusive. Each version's direction is reported beside it",
+      "P3": "open criteria: ROME separates from echo if the lower bound of ROME - echo, averaged over Logical Generalization, Compositionality I and Relation Specificity, is above 0",
+      "average": "unweighted mean over criteria, in two versions: all six, and those with at least 20 cases",
+      "cohort": "cases of the anchor run whose ROME edit succeeded under the authors' rule; every arm uses the same cases and the same executed tests; the first 3 cases of each split in plan order are left out, because the anchor preflight edited from them before this rule was written",
+      "interval": "percentile bootstrap over edited subjects, two-sided, at 1 - 0.05/3; a draw that leaves a criterion empty is drawn again and counted",
+      "score": "per criterion, the mean over cases of the share of the case's executed tests that pass; a test passes if any of its queries passes",
+      "source": "primary: case-sensitive substring of the prompt plus the answer, the anchor's rule",
+      "word": "sensitivity: case-sensitive whole words of the answer alone"
+    }
+  },
+  "plan_sha256": "ee654c0ccb9feb8f5a1a6ef1a7537d9a2d7d9ce0ed92e4465891e0235c1a5f43",
+  "purpose": "Measure how much of ROME's RippleEdits score two rules that never read the question can earn: an empty answer, and the edited object repeated for every query. No inference; it scores the finished run of phase4-anchor-002.",
+  "registration": "null-controls-001"
+}
