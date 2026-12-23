@@ -1,0 +1,460 @@
+{
+  "anchor": {
+    "passed": false,
+    "ripple-popular": {
+      "assessable": true,
+      "avg_gap": 10.51,
+      "gaps": {
+        "Compositionality_I": 9.16,
+        "Logical_Generalization": 0.97,
+        "Relation_Specificity": 21.4
+      },
+      "need": 2,
+      "ours": 34.04,
+      "paper": 23.53,
+      "passed": false,
+      "scored": [
+        "Logical_Generalization",
+        "Compositionality_I",
+        "Relation_Specificity"
+      ],
+      "within": [
+        "Logical_Generalization",
+        "Compositionality_I"
+      ]
+    },
+    "ripple-random": {
+      "assessable": true,
+      "avg_gap": 0.66,
+      "gaps": {
+        "Compositionality_I": 11.19,
+        "Logical_Generalization": -23.78,
+        "Relation_Specificity": 14.59
+      },
+      "need": 2,
+      "ours": 42.03,
+      "paper": 41.37,
+      "passed": true,
+      "scored": [
+        "Logical_Generalization",
+        "Compositionality_I",
+        "Relation_Specificity"
+      ],
+      "within": [
+        "Compositionality_I",
+        "Relation_Specificity"
+      ]
+    },
+    "ripple-recent": {
+      "assessable": true,
+      "avg_gap": 2.46,
+      "gaps": {
+        "Compositionality_I": 18.95,
+        "Forgetfulness": -0.56,
+        "Logical_Generalization": -9.88,
+        "Relation_Specificity": 0.2,
+        "Subject_Aliasing": 3.58
+      },
+      "need": 4,
+      "ours": 62.06,
+      "paper": 59.6,
+      "passed": true,
+      "scored": [
+        "Logical_Generalization",
+        "Compositionality_I",
+        "Subject_Aliasing",
+        "Relation_Specificity",
+        "Forgetfulness"
+      ],
+      "within": [
+        "Logical_Generalization",
+        "Subject_Aliasing",
+        "Relation_Specificity",
+        "Forgetfulness"
+      ]
+    }
+  },
+  "anchor_manifest": "79162dd6d479be7f8e30bb633a9427d17ca8cd072fbc9c902cf89a0d1d761e46",
+  "anchor_run": "panels-anchor-002",
+  "edited": 735,
+  "left_out": 4,
+  "other": {
+    "ripple-popular": {
+      "source": {
+        "Compositionality_I": {
+          "cases": 32,
+          "echo": 38.54,
+          "empty": 6.25,
+          "rome": 54.17
+        },
+        "Compositionality_II": {
+          "cases": 8,
+          "echo": 100.0,
+          "empty": 0.0,
+          "rome": 25.0
+        },
+        "Forgetfulness": {
+          "cases": 8,
+          "echo": 25.0,
+          "empty": 25.0,
+          "rome": 25.0
+        },
+        "Logical_Generalization": {
+          "cases": 30,
+          "echo": 3.33,
+          "empty": 0.0,
+          "rome": 6.67
+        },
+        "Relation_Specificity": {
+          "cases": 96,
+          "echo": 14.76,
+          "empty": 9.55,
+          "rome": 40.31
+        },
+        "Subject_Aliasing": {
+          "cases": 4,
+          "echo": 100.0,
+          "empty": 0.0,
+          "rome": 100.0
+        }
+      },
+      "word": {
+        "Compositionality_I": {
+          "cases": 32,
+          "echo": 24.48,
+          "empty": 0.0,
+          "rome": 32.81
+        },
+        "Compositionality_II": {
+          "cases": 8,
+          "echo": 100.0,
+          "empty": 0.0,
+          "rome": 25.0
+        },
+        "Forgetfulness": {
+          "cases": 8,
+          "echo": 0.0,
+          "empty": 0.0,
+          "rome": 0.0
+        },
+        "Logical_Generalization": {
+          "cases": 30,
+          "echo": 0.0,
+          "empty": 0.0,
+          "rome": 3.33
+        },
+        "Relation_Specificity": {
+          "cases": 96,
+          "echo": 0.52,
+          "empty": 0.0,
+          "rome": 30.94
+        },
+        "Subject_Aliasing": {
+          "cases": 4,
+          "echo": 100.0,
+          "empty": 0.0,
+          "rome": 41.67
+        }
+      }
+    },
+    "ripple-random": {
+      "source": {
+        "Compositionality_I": {
+          "cases": 110,
+          "echo": 40.38,
+          "empty": 12.8,
+          "rome": 43.18
+        },
+        "Compositionality_II": {
+          "cases": 1,
+          "echo": 100.0,
+          "empty": 0.0,
+          "rome": 0.0
+        },
+        "Forgetfulness": {
+          "cases": 1,
+          "echo": 100.0,
+          "empty": 100.0,
+          "rome": 100.0
+        },
+        "Logical_Generalization": {
+          "cases": 109,
+          "echo": 13.76,
+          "empty": 4.13,
+          "rome": 29.82
+        },
+        "Relation_Specificity": {
+          "cases": 42,
+          "echo": 35.71,
+          "empty": 26.98,
+          "rome": 52.38
+        },
+        "Subject_Aliasing": {
+          "cases": 2,
+          "echo": 100.0,
+          "empty": 0.0,
+          "rome": 100.0
+        }
+      },
+      "word": {
+        "Compositionality_I": {
+          "cases": 110,
+          "echo": 20.45,
+          "empty": 0.0,
+          "rome": 27.95
+        },
+        "Compositionality_II": {
+          "cases": 1,
+          "echo": 100.0,
+          "empty": 0.0,
+          "rome": 0.0
+        },
+        "Forgetfulness": {
+          "cases": 1,
+          "echo": 0.0,
+          "empty": 0.0,
+          "rome": 0.0
+        },
+        "Logical_Generalization": {
+          "cases": 109,
+          "echo": 2.75,
+          "empty": 0.0,
+          "rome": 19.27
+        },
+        "Relation_Specificity": {
+          "cases": 42,
+          "echo": 0.0,
+          "empty": 0.0,
+          "rome": 23.41
+        },
+        "Subject_Aliasing": {
+          "cases": 2,
+          "echo": 100.0,
+          "empty": 0.0,
+          "rome": 100.0
+        }
+      }
+    }
+  },
+  "primary": {
+    "averages": {
+      "large": {
+        "clusters": 370,
+        "criteria": [
+          "Logical_Generalization",
+          "Compositionality_I",
+          "Subject_Aliasing",
+          "Forgetfulness",
+          "Relation_Specificity"
+        ],
+        "echo": 50.58,
+        "intervals": {
+          "floor": {
+            "high": 22.24,
+            "low": 17.09,
+            "point": 19.57
+          },
+          "gap": {
+            "high": 14.98,
+            "low": 7.4,
+            "point": 11.44
+          }
+        },
+        "redrawn": 0,
+        "rome": 62.01
+      },
+      "six": {
+        "clusters": 374,
+        "criteria": [
+          "Logical_Generalization",
+          "Compositionality_I",
+          "Compositionality_II",
+          "Subject_Aliasing",
+          "Forgetfulness",
+          "Relation_Specificity"
+        ],
+        "echo": 58.81,
+        "intervals": {
+          "floor": {
+            "high": 30.91,
+            "low": 24.0,
+            "point": 27.3
+          },
+          "gap": {
+            "high": 9.97,
+            "low": -2.16,
+            "point": 4.21
+          }
+        },
+        "redrawn": 0,
+        "rome": 63.03
+      }
+    },
+    "cases": 375,
+    "cells": {
+      "Compositionality_I": {
+        "cases": 153,
+        "echo": 23.87,
+        "empty": 19.14,
+        "rome": 54.25
+      },
+      "Compositionality_II": {
+        "cases": 15,
+        "echo": 100.0,
+        "empty": 13.33,
+        "rome": 68.1
+      },
+      "Forgetfulness": {
+        "cases": 178,
+        "echo": 99.44,
+        "empty": 99.44,
+        "rome": 99.44
+      },
+      "Logical_Generalization": {
+        "cases": 125,
+        "echo": 0.8,
+        "empty": 0.8,
+        "rome": 10.4
+      },
+      "Relation_Specificity": {
+        "cases": 128,
+        "echo": 28.78,
+        "empty": 20.96,
+        "rome": 55.6
+      },
+      "Subject_Aliasing": {
+        "cases": 26,
+        "echo": 100.0,
+        "empty": 23.08,
+        "rome": 90.38
+      }
+    },
+    "open": {
+      "clusters": 285,
+      "intervals": {
+        "gap": {
+          "high": 26.84,
+          "low": 18.0,
+          "point": 22.27
+        }
+      },
+      "redrawn": 0
+    },
+    "verdict": {
+      "P1": "holds",
+      "P2": "fails",
+      "P3": "ROME separates"
+    }
+  },
+  "sensitivity": {
+    "averages": {
+      "large": {
+        "clusters": 370,
+        "criteria": [
+          "Logical_Generalization",
+          "Compositionality_I",
+          "Subject_Aliasing",
+          "Forgetfulness",
+          "Relation_Specificity"
+        ],
+        "echo": 43.54,
+        "intervals": {
+          "floor": {
+            "high": 20.44,
+            "low": 15.63,
+            "point": 17.97
+          },
+          "gap": {
+            "high": 11.68,
+            "low": 3.17,
+            "point": 7.6
+          }
+        },
+        "redrawn": 0,
+        "rome": 51.13
+      },
+      "six": {
+        "clusters": 374,
+        "criteria": [
+          "Logical_Generalization",
+          "Compositionality_I",
+          "Compositionality_II",
+          "Subject_Aliasing",
+          "Forgetfulness",
+          "Relation_Specificity"
+        ],
+        "echo": 52.95,
+        "intervals": {
+          "floor": {
+            "high": 29.49,
+            "low": 22.89,
+            "point": 25.97
+          },
+          "gap": {
+            "high": 6.71,
+            "low": -5.63,
+            "point": 1.01
+          }
+        },
+        "redrawn": 0,
+        "rome": 53.96
+      }
+    },
+    "cases": 375,
+    "cells": {
+      "Compositionality_I": {
+        "cases": 153,
+        "echo": 10.35,
+        "empty": 0.0,
+        "rome": 39.26
+      },
+      "Compositionality_II": {
+        "cases": 15,
+        "echo": 100.0,
+        "empty": 0.0,
+        "rome": 68.1
+      },
+      "Forgetfulness": {
+        "cases": 178,
+        "echo": 98.88,
+        "empty": 0.0,
+        "rome": 91.57
+      },
+      "Logical_Generalization": {
+        "cases": 125,
+        "echo": 0.0,
+        "empty": 0.0,
+        "rome": 9.6
+      },
+      "Relation_Specificity": {
+        "cases": 128,
+        "echo": 8.46,
+        "empty": 0.0,
+        "rome": 32.55
+      },
+      "Subject_Aliasing": {
+        "cases": 26,
+        "echo": 100.0,
+        "empty": 0.0,
+        "rome": 82.69
+      }
+    },
+    "open": {
+      "clusters": 285,
+      "intervals": {
+        "gap": {
+          "high": 25.43,
+          "low": 16.62,
+          "point": 20.87
+        }
+      },
+      "redrawn": 0
+    },
+    "verdict": {
+      "P1": "holds",
+      "P2": "fails",
+      "P3": "ROME separates"
+    }
+  },
+  "succeeded": 692
+}

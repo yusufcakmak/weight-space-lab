@@ -1,0 +1,46 @@
+{
+  "anchor_plan": "68a8c579d01af80bb50bca3b73019abf0fbfc640ccc2365b8a714bd9890a3dbf",
+  "arms": [
+    "empty",
+    "echo",
+    "rome"
+  ],
+  "code": "652add17b42676412994bd67762e7e2fe456237a68b0405b3208eeffff3c8b48",
+  "criteria": [
+    "Logical_Generalization",
+    "Compositionality_I",
+    "Compositionality_II",
+    "Subject_Aliasing",
+    "Forgetfulness",
+    "Relation_Specificity"
+  ],
+  "draws": 10000,
+  "margin": 5.0,
+  "min_cases": 20,
+  "open_criteria": [
+    "Logical_Generalization",
+    "Compositionality_I",
+    "Relation_Specificity"
+  ],
+  "rules": [
+    "source",
+    "word"
+  ],
+  "seed": 20261222,
+  "seen": 3,
+  "share": 0.5,
+  "split": "ripple-recent",
+  "study": "null-controls-001",
+  "tests": 3,
+  "text": {
+    "P1": "floor: holds if the lower bound of echo - 0.5 x ROME is above 0 in both versions of the average",
+    "P2": "match: the claim that echo matches ROME's average. Fails if the lower bound of ROME - echo is above 0 in either version; otherwise holds if the upper bound is below 5 points in both; otherwise inconclusive. Each version's direction is reported beside it",
+    "P3": "open criteria: ROME separates from echo if the lower bound of ROME - echo, averaged over Logical Generalization, Compositionality I and Relation Specificity, is above 0",
+    "average": "unweighted mean over criteria, in two versions: all six, and those with at least 20 cases",
+    "cohort": "cases of the anchor run whose ROME edit succeeded under the authors' rule; every arm uses the same cases and the same executed tests; the first 3 cases of each split in plan order are left out, because the anchor preflight edited from them before this rule was written",
+    "interval": "percentile bootstrap over edited subjects, two-sided, at 1 - 0.05/3; a draw that leaves a criterion empty is drawn again and counted",
+    "score": "per criterion, the mean over cases of the share of the case's executed tests that pass; a test passes if any of its queries passes",
+    "source": "primary: case-sensitive substring of the prompt plus the answer, the anchor's rule",
+    "word": "sensitivity: case-sensitive whole words of the answer alone"
+  }
+}

@@ -57,6 +57,8 @@ The MQuAKE and RippleEdits files are also pinned by git blob hash.
 
 **What anyone can check.** The published result must come from a plan whose SHA-256 is `plan_sha256` here, run by the framework commit named here.
 
+**Outcome, 23 December 2026: failed.** Recent and random passed. Popular was 10.51 points from the paper's mean, against the limit of 10. [Result and recount](../studies/null-controls/).
+
 ## Null controls on the RippleEdits anchor · 22 December 2026
 
 [`null-controls-001.json`](null-controls-001.json) fixes how two controls are compared with ROME on the anchor run above. It is committed before the anchor's remaining 735 edits are made.
@@ -80,3 +82,5 @@ P2 fails if ROME's lower bound is above 0 in either average. If P1 fails, we dro
 - Four calibration cases, one of them `recent`, had already been edited in checks of the runner, and part of their score table was displayed before the rule was frozen. The first three cases of each split are therefore left out of this comparison. They stay in the anchor, whose rule was registered earlier.
 
 **The anchor's execution.** The first execution stopped when its parent application closed, after it had started 56 edits. No edited answer was stored or read. The plan and its SHA-256 are unchanged. The run continues in resumable sessions and reuses the 9,854 stored continuations of the unedited model, after a repeat check in a new process.
+
+**Outcome, 23 December 2026.** P1 holds, P2 fails and P3 holds, as expected above. The anchor failed, so the comparison describes our ROME runs and not the published table. [Result and recount](../studies/null-controls/).

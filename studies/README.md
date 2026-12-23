@@ -10,6 +10,7 @@
 
 | Study | Question |
 |---|---|
+| [Null controls](null-controls/) | How much of a RippleEdits score can a rule earn without reading the question? |
 | [Protected write](protected-write/) | Does a fixed layer update keep its effect on other phrasings of the same twelve facts? |
 | [Calibration](calibration/) | Does our harness reproduce ROME’s published CounterFact results? |
 | [PageSwap](pageswap/) | Does a published page-swap adapter beat a prompt on its own task? |
@@ -22,6 +23,14 @@
 | [Scope audit](scope-audit/) | Which controls explain the apparent protection? |
 | [Read vs. repair](read-vs-repair/) | Can we edit a label that we can identify? |
 | [Tag transfer](tag-transfer/) | What transfers when the labels change? |
+
+## How much of an editing benchmark can a rule pass without reading the question?
+
+**[Null controls-001 · ROME on RippleEdits, GPT-2 XL](null-controls/)**
+
+A rule that repeats the edited object for every question averages 58.8 points on RippleEdits `recent`. ROME averages 63.0. On Logical Generalization, Compositionality I and Relation Specificity together, ROME is 22.3 points ahead, with an adjusted interval of 18.0 to 26.8. All three verdicts match what we registered.
+
+The run behind these numbers failed to reproduce the published ROME rows: the popular split was 10.51 points from the paper’s mean, against a limit of 10. It was the second registered attempt, and the first also failed. [Read the result](https://yusufcakmak.github.io/weight-space-lab/null-controls/) · [Methods and limits](null-controls/) · [CPU recount](null-controls/recount.py)
 
 ## Does our harness reproduce a published editing result?
 

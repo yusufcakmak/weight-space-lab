@@ -22,7 +22,7 @@
 <div class="tools"><button id="lang" aria-label="Türkçe">TR</button><a href="https://github.com/yusufcakmak/weight-space-lab">GitHub ↗</a></div></div></header>
 <main class="shell">
 <div id="home">
-<div style="display:flex;flex-wrap:wrap;gap:8px 24px;margin:20px 0 0;font-size:15px;color:#89ebc9"><a href="author/" rel="author" data-tr="Araştırmacı · Yusuf Çakmak">Research by Yusuf Çakmak</a><a href="research/" data-tr="11 araştırma notu →">11 research notes →</a><a href="replicate/" data-tr="Bir sonucu tekrarla →">Replicate a result →</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:8px 24px;margin:20px 0 0;font-size:15px;color:#89ebc9"><a href="author/" rel="author" data-tr="Araştırmacı · Yusuf Çakmak">Research by Yusuf Çakmak</a><a href="research/" data-tr="12 araştırma notu →">12 research notes →</a><a href="replicate/" data-tr="Bir sonucu tekrarla →">Replicate a result →</a></div>
 <a href="field-guide/" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.65rem;margin:20px 0 0;padding:18px 22px;background:#102d37;color:white;border-radius:10px;text-decoration:none;line-height:1.4">
 <span style="font-weight:650" data-tr="Weight-space programming nedir? · İnteraktif rehber">What is weight-space programming? · An interactive field guide</span>
 <span style="color:#89ebc9" data-tr="Deneyleri ve kaynakları incele →">Explore the tests and sources →</span></a>
@@ -51,6 +51,25 @@
 .pageswapScore th:first-child,.pageswapScore td:first-child{text-align:left}
 .pageswapScore p{font-size:14px;margin:14px 0 0;opacity:.85}
 @media(max-width:760px){#pageswapLead{grid-template-columns:1fr}}</style>
+<section id="nullLead" aria-label="Null controls study">
+<div><div class="label" data-tr="23 ARALIK 2026 &nbsp; / &nbsp; BOŞ KONTROLLER–001">23 DEC 2026 &nbsp; / &nbsp; NULL CONTROLS–001</div>
+<h2 data-tr="Soruyu okumayan bir kural testten kaç puan alır?">How much can a rule pass without reading the question?</h2>
+<p data-tr="RippleEdits testinde ROME’u, her soruya düzenlenen cevabı tekrarlayan bir kuralla karşılaştırdık. Kural ortalamanın çoğunu aldı ama ROME’a yetişemedi. ROME altı ölçütün üçünde öne geçti. Aynı koşu yayınlanmış tabloyu üretemedi: üç bölümden biri 10 puanlık sınırı 0,51 puan aştı.">On the RippleEdits benchmark we compared ROME with a rule that repeats the edited object for every question. The rule earned most of the average but did not match ROME, which pulled ahead in three of six criteria. The same run did not reproduce the published table: one of three splits missed the 10-point limit by 0.51.</p>
+<div class="s17links"><a href="null-controls/" data-tr="Sonucu incele →">Read the result →</a><a href="https://github.com/yusufcakmak/weight-space-lab/tree/main/studies/null-controls" data-tr="Puanlar ve yeniden sayım ↗">Scores and recount ↗</a></div>
+<small data-tr="GPT-2 XL · 735 düzenleme · Kurallar düzenlemelerden önce herkese açık kaydedildi · Bizim ROME koşularımız için geçerli">GPT-2 XL · 735 edits · Rules registered publicly before the edits · Describes our ROME runs only</small></div>
+<figure class="pageswapScore">
+<figcaption data-tr="RippleEdits recent, 375 düzenleme, puan">RippleEdits recent, 375 edits, points</figcaption>
+<table><thead><tr><th></th><th data-tr="Tekrar kuralı">Echo rule</th><th>ROME</th></tr></thead><tbody>
+<tr><td data-tr="Altı ölçütün ortalaması">Average, six criteria</td><td>58.8</td><td><b>63.0</b></td></tr>
+<tr><td data-tr="En az 20 vakalı beş ölçüt">Five with at least 20 cases</td><td>50.6</td><td><b>62.0</b></td></tr>
+<tr><td data-tr="Mantıksal genelleme">Logical Generalization</td><td>0.8</td><td><b>10.4</b></td></tr>
+<tr><td data-tr="Korunum">Preservation</td><td>99.4</td><td>99.4</td></tr>
+</tbody></table>
+<p data-tr="Test: Cohen ve ark. 2024, kod commit 54f3b88. Tek model, tek düzenleyici, tek CPU koşusu.">Benchmark: <a href="https://github.com/edenbiran/RippleEdits/tree/54f3b88af4895a3aacb580ec63ce7ae857185040">Cohen et al. 2024</a>, code commit <code>54f3b88</code>. One model, one editor, one CPU run.</p>
+</figure></section>
+<style>#nullLead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(28px,4vw,48px) 0;border-bottom:1px solid #22414a}
+#nullLead .label{font-size:12px}#nullLead h2{margin:14px 0}#nullLead small{display:block;margin-top:16px;opacity:.8}
+@media(max-width:760px){#nullLead{grid-template-columns:1fr}}</style>
 <section id="calibLead" aria-label="Calibration study">
 <div><div class="label" data-tr="20 ARALIK 2026 &nbsp; / &nbsp; KALİBRASYON–001">20 DEC 2026 &nbsp; / &nbsp; CALIBRATION–001</div>
 <h2 data-tr="Ölçüm aracımız yayınlanmış bir sonucu tekrarlıyor mu?">Does our harness reproduce a published result?</h2>

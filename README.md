@@ -10,7 +10,8 @@ Weight Space Lab is an independent research project by [Yusuf Çakmak](https://y
 
 | Question | What the evidence supports |
 |---|---|
-| Can we reproduce a published edit? | [CounterFact calibration](studies/calibration/) matched the GPT-2 XL reference within predefined margins. The first [RippleEdits check](registrations/) failed. A second protocol is registered separately. |
+| Can we reproduce a published edit? | [CounterFact calibration](studies/calibration/) matched the GPT-2 XL reference within predefined margins. [RippleEdits](studies/null-controls/#does-our-harness-reproduce-the-rippleedits-table) did not: both registered attempts failed, the second by half a point on one of three splits. |
+| What does a benchmark average show? | On one RippleEdits split, [a rule that never reads the question](studies/null-controls/) averages 58.8 points and ROME 63.0. ROME’s advantage is in three of the six criteria. |
 | Can a single matrix preserve twelve changes? | [Protected write](studies/protected-write/) missed the limits on both models. Even a uniform reduction in edit strength produced less distortion on the reserved inputs. |
 | Can we anticipate damage? | [Balance](studies/balance/) flagged 61 of 62 regressions. Just 61 of 832 warnings corresponded to real losses. A simpler rule tied those totals. |
 | Can we protect gains across model families? | [Reserve](studies/reserve/) kept all four Qwen repairs and lost all twelve SmolLM2 repairs. The four Qwen repairs covered two locations. |
@@ -29,6 +30,18 @@ In [Protected write](studies/protected-write/), we asked one matrix to reproduce
 **We rejected this update before generating answers.** Distortion measures the size of the difference between two layer changes relative to the reference change. It can exceed 100%. The earlier reference used all 144 target inputs. This is a development check on reused identities. [Inspect the measurements](studies/protected-write/evidence.json) · [Recalculate the decision](studies/protected-write/recount.py)
 
 ## Comparison studies
+
+### Null controls · How much can a rule pass without reading the question? · 23 Dec 2026
+
+We scored ROME on the RippleEdits benchmark beside a rule that repeats the edited object for every question. **The rule earns most of ROME’s average, but it does not match ROME.** The three claims and their verdict rules were registered before the run’s 735 edits.
+
+| RippleEdits `recent`, 375 edits | Echo rule | ROME |
+|---|---:|---:|
+| Average, six criteria | 58.8 | 63.0 |
+| Average, five criteria with at least 20 cases | 50.6 | 62.0 |
+| Three open criteria: ROME − echo | | +22.3 [18.0, 26.8] |
+
+**The same run failed to reproduce the published table.** Recent and random passed. Popular was 10.51 points from the paper’s mean, against a limit of 10. The comparison therefore describes our ROME runs, not the published rows. [Read the result](https://yusufcakmak.github.io/weight-space-lab/null-controls/) · [Methods and limits](studies/null-controls/) · [CPU recount](studies/null-controls/recount.py)
 
 ### Calibration · Does our harness reproduce a published result? · 20 Dec 2026
 
@@ -73,7 +86,7 @@ make setup PYTHON=python3.12
 make verify
 ```
 
-The [evidence workflow](.github/workflows/evidence.yml) checks the site, registered file digests, scope audit and all ten recounts on Python 3.11 and 3.12. Nine recounts use the standard library. [Read vs. Repair](studies/read-vs-repair/) also uses NumPy, pinned here to 1.26.4.
+The [evidence workflow](.github/workflows/evidence.yml) checks the site, registered file digests, scope audit and all eleven recounts on Python 3.11 and 3.12. Ten recounts use the standard library. [Read vs. Repair](studies/read-vs-repair/) also uses NumPy, pinned here to 1.26.4.
 
 Recounts operate on saved evidence. Some studies supply individual answers. Others publish summary statistics. Each study explains which checks are possible. The site check accepts only numerical roundoff up to a relative or absolute tolerance of 1e-12 in `data.js`. Labels, counts, types, array order and source digests stay strict.
 

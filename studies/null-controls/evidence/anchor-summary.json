@@ -1,0 +1,239 @@
+{
+  "anchor": {
+    "passed": false,
+    "ripple-popular": {
+      "assessable": true,
+      "avg_gap": 10.51,
+      "gaps": {
+        "Compositionality_I": 9.16,
+        "Logical_Generalization": 0.97,
+        "Relation_Specificity": 21.4
+      },
+      "need": 2,
+      "ours": 34.04,
+      "paper": 23.53,
+      "passed": false,
+      "scored": [
+        "Logical_Generalization",
+        "Compositionality_I",
+        "Relation_Specificity"
+      ],
+      "within": [
+        "Logical_Generalization",
+        "Compositionality_I"
+      ]
+    },
+    "ripple-random": {
+      "assessable": true,
+      "avg_gap": 0.66,
+      "gaps": {
+        "Compositionality_I": 11.19,
+        "Logical_Generalization": -23.78,
+        "Relation_Specificity": 14.59
+      },
+      "need": 2,
+      "ours": 42.03,
+      "paper": 41.37,
+      "passed": true,
+      "scored": [
+        "Logical_Generalization",
+        "Compositionality_I",
+        "Relation_Specificity"
+      ],
+      "within": [
+        "Compositionality_I",
+        "Relation_Specificity"
+      ]
+    },
+    "ripple-recent": {
+      "assessable": true,
+      "avg_gap": 2.46,
+      "gaps": {
+        "Compositionality_I": 18.95,
+        "Forgetfulness": -0.56,
+        "Logical_Generalization": -9.88,
+        "Relation_Specificity": 0.2,
+        "Subject_Aliasing": 3.58
+      },
+      "need": 4,
+      "ours": 62.06,
+      "paper": 59.6,
+      "passed": true,
+      "scored": [
+        "Logical_Generalization",
+        "Compositionality_I",
+        "Subject_Aliasing",
+        "Relation_Specificity",
+        "Forgetfulness"
+      ],
+      "within": [
+        "Logical_Generalization",
+        "Subject_Aliasing",
+        "Relation_Specificity",
+        "Forgetfulness"
+      ]
+    }
+  },
+  "ripple-popular": {
+    "built": 230,
+    "cases": 239,
+    "cells": {
+      "Compositionality_I": {
+        "high": 71.57,
+        "low": 39.54,
+        "mean": 55.56,
+        "n": 33
+      },
+      "Compositionality_II": {
+        "high": 57.08,
+        "low": 0.0,
+        "mean": 25.0,
+        "n": 8
+      },
+      "Forgetfulness": {
+        "high": 57.08,
+        "low": 0.0,
+        "mean": 25.0,
+        "n": 8
+      },
+      "Logical_Generalization": {
+        "high": 15.75,
+        "low": 0.0,
+        "mean": 6.67,
+        "n": 30
+      },
+      "Relation_Specificity": {
+        "high": 48.94,
+        "low": 30.85,
+        "mean": 39.9,
+        "n": 97
+      },
+      "Subject_Aliasing": {
+        "high": 100.0,
+        "low": 100.0,
+        "mean": 100.0,
+        "n": 4
+      }
+    },
+    "edit_success": 137,
+    "edited": 162,
+    "failed": 0,
+    "tests_executed": {
+      "Compositionality_I": 51,
+      "Compositionality_II": 15,
+      "Forgetfulness": 8,
+      "Logical_Generalization": 49,
+      "Relation_Specificity": 182,
+      "Subject_Aliasing": 13
+    },
+    "with_tests": 164
+  },
+  "ripple-random": {
+    "built": 449,
+    "cases": 484,
+    "cells": {
+      "Compositionality_I": {
+        "high": 50.67,
+        "low": 34.91,
+        "mean": 42.79,
+        "n": 111
+      },
+      "Compositionality_II": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 1
+      },
+      "Forgetfulness": {
+        "high": 100.0,
+        "low": 100.0,
+        "mean": 100.0,
+        "n": 1
+      },
+      "Logical_Generalization": {
+        "high": 38.3,
+        "low": 21.33,
+        "mean": 29.82,
+        "n": 109
+      },
+      "Relation_Specificity": {
+        "high": 68.26,
+        "low": 38.72,
+        "mean": 53.49,
+        "n": 43
+      },
+      "Subject_Aliasing": {
+        "high": 100.0,
+        "low": 100.0,
+        "mean": 100.0,
+        "n": 2
+      }
+    },
+    "edit_success": 179,
+    "edited": 194,
+    "failed": 0,
+    "tests_executed": {
+      "Compositionality_I": 197,
+      "Compositionality_II": 1,
+      "Forgetfulness": 1,
+      "Logical_Generalization": 128,
+      "Relation_Specificity": 54,
+      "Subject_Aliasing": 3
+    },
+    "with_tests": 197
+  },
+  "ripple-recent": {
+    "built": 463,
+    "cases": 541,
+    "cells": {
+      "Compositionality_I": {
+        "high": 61.19,
+        "low": 47.91,
+        "mean": 54.55,
+        "n": 154
+      },
+      "Compositionality_II": {
+        "high": 90.75,
+        "low": 45.44,
+        "mean": 68.1,
+        "n": 15
+      },
+      "Forgetfulness": {
+        "high": 100.0,
+        "low": 98.34,
+        "mean": 99.44,
+        "n": 178
+      },
+      "Logical_Generalization": {
+        "high": 15.3,
+        "low": 5.34,
+        "mean": 10.32,
+        "n": 126
+      },
+      "Relation_Specificity": {
+        "high": 63.93,
+        "low": 47.26,
+        "mean": 55.6,
+        "n": 128
+      },
+      "Subject_Aliasing": {
+        "high": 100.0,
+        "low": 79.49,
+        "mean": 90.38,
+        "n": 26
+      }
+    },
+    "edit_success": 376,
+    "edited": 379,
+    "failed": 0,
+    "tests_executed": {
+      "Compositionality_I": 367,
+      "Compositionality_II": 33,
+      "Forgetfulness": 218,
+      "Logical_Generalization": 142,
+      "Relation_Specificity": 161,
+      "Subject_Aliasing": 33
+    },
+    "with_tests": 422
+  }
+}

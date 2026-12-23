@@ -1,0 +1,11 @@
+{
+  "edits": 735,
+  "native_prompts": 9854,
+  "parameters_after": "b259d47a07389c1807eac1a9a3d9f38ae0150e21ff5f8833a6d087698216ae6a",
+  "parameters_before": "b259d47a07389c1807eac1a9a3d9f38ae0150e21ff5f8833a6d087698216ae6a",
+  "planned_edits": 735,
+  "seconds": 39873.7,
+  "sessions": 23,
+  "torch": "2.7.1",
+  "transformers": "4.48.3"
+}
